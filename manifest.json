@@ -1,251 +1,251 @@
 {
- "about": "File de publication RealmGuessr (Buffer, offre gratuite). Une entrée par vidéo, dans l'ordre. status : todo (pas encore dans Buffer), scheduled, sent. tiktok / instagram : id des posts Buffer. Les vidéos sont servies par 'url' (lien public GitHub) ; supprimer le MP4 du dépôt une fois 'sent' sur les deux réseaux.",
- "items": [
-  {
-   "file": "01_clermont_1095_story.mp4",
-   "url": "https://raw.githubusercontent.com/QuentinM13/realmguessr-media/main/v/01_clermont_1095_story.mp4",
-   "due": "2026-12-05T19:47:00+01:00",
-   "end": "article",
-   "caption": "One speech in France. Four years later, crusaders ruled Jerusalem.\n\nOn 27 November 1095, Pope Urban II called for a crusade at Clermont. In July 1099, the crusaders took Jerusalem, and four crusader states appeared: Edessa, Antioch, Jerusalem and Tripoli.\n\nHow to spot a crusader answer in the game: realmguessr.com/articles/crusader-states-1098-1291\n\n#history #geography #maps #crusades #medievalhistory",
-   "tiktok": "6b145c501c202fc1dc12ba08",
-   "instagram": "6b145c5f1c202fc1dc12be2f",
-   "status": "sent"
-  },
-  {
-   "file": "02_hardest_tahert_850.mp4",
-   "url": "https://raw.githubusercontent.com/QuentinM13/realmguessr-media/main/v/02_hardest_tahert_850.mp4",
-   "due": "2026-12-06T13:00:00+01:00",
-   "end": "follow",
-   "caption": "Tahert, 850. Who ruled it? One of the hardest questions in RealmGuessr.\n\nNot the Aghlabids, not the Idrisids: the Rustamids, an Ibadi imamate that ruled from Tahert (today's Tiaret, in Algeria) from 777 to 909.\n\nDid you get it? Yes or no. Follow for more of the hardest questions.\n\n#history #geography #maps #algeria #northafrica",
-   "tiktok": "6b145c701835e1e9e9d6839a",
-   "instagram": "6b145c731c202fc1dc12c4ff",
-   "status": "sent"
-  },
-  {
-   "file": "03_sunday_run_easy_to_impossible.mp4",
-   "url": "https://raw.githubusercontent.com/QuentinM13/realmguessr-media/main/v/03_sunday_run_easy_to_impossible.mp4",
-   "due": "2026-12-06T20:00:00+01:00",
-   "end": "game",
-   "caption": "From easy to impossible: 5 cities, 5 dates. At which level did you stop? 🔥\n\n1 city + 1 date = guess who ruled it → realmguessr.com\n\n#history #geography #maps #quiz #historyquiz\n\nAnswers: Venice 1400 → Republic of Venice · Cairo 1450 → Mamluk Sultanate · Siena 1300 → Republic of Siena · Fez 1500 → Wattasid Sultanate · Mardin 1250 → Artuqids",
-   "tiktok": "6b145cc21835e1e9e9d6a545",
-   "instagram": "6b145ccc8f3fff7d727acdab",
-   "status": "sent"
-  },
-  {
-   "file": "04_napoleon_made_kings.mp4",
-   "url": "https://raw.githubusercontent.com/QuentinM13/realmguessr-media/main/v/04_napoleon_made_kings.mp4",
-   "due": "2026-12-07T20:00:00+01:00",
-   "end": "follow",
-   "caption": "Napoleon handed out crowns to his family.\n\nLouis became King of Holland, Jérôme King of Westphalia, Joseph King of Naples and then of Spain, and his brother-in-law Murat took Naples. Napoleon kept Italy for himself.\n\nTomorrow: Napoleon's Europe in 4 cities. Follow so you don't miss it.\n\n#history #geography #maps #napoleon #europe",
-   "tiktok": "6b145cd3917a597feb4a2816",
-   "instagram": "6b145cd61835e1e9e9d6acfe",
-   "status": "sent"
-  },
-  {
-   "file": "05_napoleon_europe_quiz_express.mp4",
-   "url": "https://raw.githubusercontent.com/QuentinM13/realmguessr-media/main/v/05_napoleon_europe_quiz_express.mp4",
-   "due": "2026-12-08T13:00:00+01:00",
-   "end": "game",
-   "caption": "Europe, 1810: 4 cities, 4 dates. Who ruled them? Napoleon is everywhere… but not always under his own name.\n\nHow many did you get? /4\n\n1 city + 1 date = guess who ruled it → realmguessr.com\n\n#history #geography #maps #napoleon #quiz\n\nAnswers: Naples 1810 → Kingdom of Naples (Murat) · Frankfurt 1810 → Confederation of the Rhine (Grand Duchy of Frankfurt) · Ljubljana 1810 → Illyrian Provinces (French Empire) · Kassel 1810 → Kingdom of Westphalia (Jérôme)",
-   "tiktok": "6b145cdc6f7991d6c5d19682",
-   "instagram": "6b145cdeb4760ec00e06c33f",
-   "status": "sent"
-  },
-  {
-   "file": "06_llivia_weird_borders.mp4",
-   "url": "https://raw.githubusercontent.com/QuentinM13/realmguessr-media/main/v/06_llivia_weird_borders.mp4",
-   "due": "2026-12-08T20:00:00+01:00",
-   "end": "follow",
-   "caption": "This Spanish town is completely surrounded by France.\n\nIn 1659, the Treaty of the Pyrenees gave France the villages of northern Cerdanya. Llívia was a town, not a village, so it stayed Spanish. It still is: a piece of Spain inside France.\n\nFollow for more weird borders.\n\n#history #geography #maps #spain #france",
-   "tiktok": "6b145ce31c202fc1dc12fe76",
-   "instagram": "6b145ce5917a597feb4a3f28",
-   "status": "sent"
-  },
-  {
-   "file": "07_nice_true_or_false.mp4",
-   "url": "https://raw.githubusercontent.com/QuentinM13/realmguessr-media/main/v/07_nice_true_or_false.mp4",
-   "due": "2026-12-09T13:00:00+01:00",
-   "end": "game",
-   "caption": "Nice has always been French. True or false?\n\nFalse! For centuries, Nice belonged to the House of Savoy. It became French for good only in 1860.\n\n1 city + 1 date = guess who ruled it → realmguessr.com\n\n#history #geography #maps #nice #france",
-   "tiktok": "6b145ce96f7991d6c5d1a6eb",
-   "instagram": "6b145cf16f7991d6c5d1a930",
-   "status": "scheduled"
-  },
-  {
-   "file": "08_amsterdam_one_city.mp4",
-   "url": "https://raw.githubusercontent.com/QuentinM13/realmguessr-media/main/v/08_amsterdam_one_city.mp4",
-   "due": "2026-12-09T20:00:00+01:00",
-   "end": "article",
-   "caption": "1806: a king. 1810: a French city.\n\nAmsterdam has 5 rulers in RealmGuessr: the Dutch Republic, Louis Bonaparte's Kingdom of Holland, Napoleon's French Empire, the Kingdom of the Netherlands and, in 1942, Nazi Germany.\n\nHow to spot a Napoleonic answer: realmguessr.com/articles/napoleons-europe\n\n#history #geography #maps #amsterdam #napoleon",
-   "tiktok": "6b145cf4917a597feb4a4a56",
-   "instagram": "6b145cf61835e1e9e9d6bed7",
-   "status": "scheduled"
-  },
-  {
-   "file": "09_tbilisi813_hardest.mp4",
-   "url": "https://raw.githubusercontent.com/QuentinM13/realmguessr-media/main/v/09_tbilisi813_hardest.mp4",
-   "due": "2026-12-10T13:00:00+01:00",
-   "end": "follow",
-   "caption": "Tbilisi, 813. Who ruled it? One of the hardest questions in RealmGuessr.\n\nNot Byzantium, not Georgia: an Arab emirate. The Emirate of Tbilisi was founded under the caliphate in the 8th century and lasted until 1122, when King David IV of Georgia took the city.\n\nDid you get it? Yes or no. Follow for more of the hardest questions.\n\n#history #geography #maps #georgia #caucasus",
-   "tiktok": "6b145cfbb4760ec00e06d79e",
-   "instagram": "6b145cfe1835e1e9e9d6c1bc",
-   "status": "scheduled"
-  },
-  {
-   "file": "10_where_is_it_sunday_run.mp4",
-   "url": "https://raw.githubusercontent.com/QuentinM13/realmguessr-media/main/v/10_where_is_it_sunday_run.mp4",
-   "due": "2026-12-10T20:00:00+01:00",
-   "end": "game",
-   "caption": "Where is it today? 5 cities that changed country. How many do you know? 🗺️\n\n1 city + 1 date = guess who ruled it → realmguessr.com\n\n#history #geography #maps #borders #quiz\n\nAnswers: Trieste → Italy · Vyborg → Russia · Ani → Turkey · Wrocław (Breslau) → Poland · Klaipėda (Memel) → Lithuania",
-   "tiktok": "6b145d011835e1e9e9d6c38b",
-   "instagram": "6b145d03917a597feb4a572a",
-   "status": "scheduled"
-  },
-  {
-   "file": "11_mon_seven_kingdoms.mp4",
-   "url": "https://raw.githubusercontent.com/QuentinM13/realmguessr-media/main/v/11_mon_seven_kingdoms.mp4",
-   "due": "2026-12-11T20:00:00+01:00",
-   "end": "follow",
-   "caption": "Before England, there were seven kingdoms.\n\nKent, Mercia, Northumbria, East Anglia, Wessex, Essex and Sussex. Then the Vikings took York, and Wessex ended up uniting England in 927.\n\nTomorrow: 4 cities, 4 kingdoms. Can you place them? Follow so you don't miss it.\n\n#history #geography #maps #anglosaxon #england",
-   "tiktok": "6b145d081835e1e9e9d6c4f7",
-   "instagram": "6b145d0a6f7991d6c5d1b366",
-   "status": "scheduled"
-  },
-  {
-   "file": "12_tue_quiz_express_5.mp4",
-   "url": "https://raw.githubusercontent.com/QuentinM13/realmguessr-media/main/v/12_tue_quiz_express_5.mp4",
-   "due": "2026-12-12T13:00:00+01:00",
-   "end": "game",
-   "caption": "Britain before Britain: 4 cities, 4 dates. Who ruled them?\n\nHow many did you get? /4\n\n1 city + 1 date = guess who ruled it → realmguessr.com\n\n#history #geography #maps #anglosaxon #quiz\n\nAnswers: Canterbury 620 → Kingdom of Kent · Tamworth 780 → Mercia · Bamburgh 700 → Northumbria · York 900 → Viking Kingdom of York (Jórvík)",
-   "tiktok": "6b187411410c97b4fb304c46",
-   "instagram": "6b18742a77fc20f12a78280b",
-   "status": "scheduled"
-  },
-  {
-   "file": "13_wed_luther_story.mp4",
-   "url": "https://raw.githubusercontent.com/QuentinM13/realmguessr-media/main/v/13_wed_luther_story.mp4",
-   "due": "2026-12-12T20:00:00+01:00",
-   "end": "follow",
-   "caption": "A monk set fire to a letter from the pope.\n\nOn 10 December 1520, in Wittenberg, Martin Luther burned the papal bull that threatened him with excommunication. The pope excommunicated him on 3 January 1521. The Reformation was on its way.\n\nFollow for more.\n\n#history #geography #maps #luther #reformation",
-   "tiktok": "6b18742bb444d09eaeed8be2",
-   "instagram": "6b18742c8fe79243fc8dc3cc",
-   "status": "scheduled"
-  },
-  {
-   "file": "14_thu_true_or_false_4.mp4",
-   "url": "https://raw.githubusercontent.com/QuentinM13/realmguessr-media/main/v/14_thu_true_or_false_4.mp4",
-   "due": "2026-12-13T13:00:00+01:00",
-   "end": "game",
-   "caption": "When Luther burned the pope's letter, he was already excommunicated. True or false?\n\nFalse! The bull he burned on 10 December 1520 only threatened him. The excommunication came on 3 January 1521.\n\n1 city + 1 date = guess who ruled it → realmguessr.com\n\n#history #maps #luther #reformation #truefalse",
-   "tiktok": "6b18742d410c97b4fb3056db",
-   "instagram": "6b18742d410c97b4fb305779",
-   "status": "scheduled"
-  },
-  {
-   "file": "15_fri_dublin_one_city.mp4",
-   "url": "https://raw.githubusercontent.com/QuentinM13/realmguessr-media/main/v/15_fri_dublin_one_city.mp4",
-   "due": "2026-12-13T20:00:00+01:00",
-   "end": "article",
-   "caption": "A Viking kingdom, an English lordship… then a free state.\n\nDublin began as a Viking town, became the heart of the English Lordship of Ireland in 1171, then of the Kingdom of Ireland, joined the United Kingdom in 1801 and became the capital of the Irish Free State in 1922.\n\nHow to guess a British or Irish city: realmguessr.com/articles/before-the-united-kingdom\n\n#history #geography #maps #dublin #ireland",
-   "tiktok": "6b18742e77fc20f12a782903",
-   "instagram": "6b18742fb444d09eaeed8cab",
-   "status": "scheduled"
-  },
-  {
-   "file": "16_sat_hardest_question_4.mp4",
-   "url": "https://raw.githubusercontent.com/QuentinM13/realmguessr-media/main/v/16_sat_hardest_question_4.mp4",
-   "due": "2026-12-14T13:00:00+01:00",
-   "end": "follow",
-   "caption": "Shiraz, 1760. Who ruled it? One of the hardest questions in RealmGuessr.\n\nNot the Afsharids, not the Qajars: the Zand dynasty. Karim Khan Zand ruled most of Iran from Shiraz, as regent rather than shah.\n\nDid you get it? Yes or no. Follow for more of the hardest questions.\n\n#history #geography #maps #iran #persia",
-   "tiktok": "6b187430ed80e8e6a84da482",
-   "instagram": "6b187430ce7108b785550521",
-   "status": "scheduled"
-  },
-  {
-   "file": "17_sun_sunday_run_5_hardcore.mp4",
-   "url": "https://raw.githubusercontent.com/QuentinM13/realmguessr-media/main/v/17_sun_sunday_run_5_hardcore.mp4",
-   "due": "2026-12-14T20:00:00+01:00",
-   "end": "game",
-   "caption": "Hardcore mode: one mistake and it's over. ☠️ 5 cities. How far do you get?\n\n1 city + 1 date = guess who ruled it → realmguessr.com\n\n#history #geography #maps #quiz #historygame\n\nAnswers: Budapest 1550 → Ottoman Empire · Granada 1450 → Emirate of Granada · Smolensk 1400 → Grand Duchy of Lithuania · Brussels 1820 → United Kingdom of the Netherlands · Oran 1768 → Spain",
-   "tiktok": null,
-   "instagram": null,
-   "status": "todo"
-  },
-  {
-   "file": "18_venice_everywhere.mp4",
-   "url": "https://raw.githubusercontent.com/QuentinM13/realmguessr-media/main/v/18_venice_everywhere.mp4",
-   "due": "2026-12-15T20:00:00+01:00",
-   "end": "follow",
-   "caption": "Venice built an empire made of ports.\n\nFrom 1204 to 1797, the Republic of Venice held harbours across the Adriatic and the eastern Mediterranean: Split, Corfu, Nafplio, Crete, even Cyprus. Napoleon ended it in 1797.\n\nTomorrow: Italy before Italy, in 4 cities. Follow so you don't miss it.\n\n#history #geography #maps #venice #mediterranean",
-   "tiktok": null,
-   "instagram": null,
-   "status": "todo"
-  },
-  {
-   "file": "19_italy_quiz_express.mp4",
-   "url": "https://raw.githubusercontent.com/QuentinM13/realmguessr-media/main/v/19_italy_quiz_express.mp4",
-   "due": "2026-12-16T13:00:00+01:00",
-   "end": "game",
-   "caption": "Italy before Italy: 4 cities, 4 dates. Who ruled them? Hint: never 'Italy'.\n\nHow many did you get? /4\n\n1 city + 1 date = guess who ruled it → realmguessr.com\n\n#history #geography #maps #italy #quiz\n\nAnswers: Venice 1700 → Republic of Venice · Rome 1600 → Papal States · Turin 1700 → Duchy of Savoy · Florence 1550 → Duchy of Florence",
-   "tiktok": null,
-   "instagram": null,
-   "status": "todo"
-  },
-  {
-   "file": "20_courland_forgotten.mp4",
-   "url": "https://raw.githubusercontent.com/QuentinM13/realmguessr-media/main/v/20_courland_forgotten.mp4",
-   "due": "2026-12-16T20:00:00+01:00",
-   "end": "follow",
-   "caption": "This Baltic duchy sailed to Africa and the Caribbean.\n\nIn the 17th century, the Duchy of Courland, a small vassal of Poland-Lithuania ruled from Mitau (today's Jelgava, in Latvia), set up colonies in the Gambia and on Tobago.\n\nFollow for more forgotten countries.\n\n#history #geography #maps #latvia #forgottencountries",
-   "tiktok": null,
-   "instagram": null,
-   "status": "todo"
-  },
-  {
-   "file": "21_tf5_courland_short.mp4",
-   "url": "https://raw.githubusercontent.com/QuentinM13/realmguessr-media/main/v/21_tf5_courland_short.mp4",
-   "due": "2026-12-17T20:00:00+01:00",
-   "end": "game",
-   "caption": "A small Baltic duchy once had a colony in the Caribbean. True or false?\n\nTrue! The Duchy of Courland, in today's Latvia, settled Tobago in the 1650s.\n\n1 city + 1 date = guess who ruled it → realmguessr.com\n\n#history #geography #maps #latvia #truefalse",
-   "tiktok": null,
-   "instagram": null,
-   "status": "todo"
-  },
-  {
-   "file": "22_milan_one_city.mp4",
-   "url": "https://raw.githubusercontent.com/QuentinM13/realmguessr-media/main/v/22_milan_one_city.mp4",
-   "due": "2026-12-18T20:00:00+01:00",
-   "end": "article",
-   "caption": "Goths, Spaniards, Napoleon, Austrians… Milan saw them all.\n\nBefore Italy existed, Milan was a Gothic city, then the capital of its own duchy, a Spanish possession, the capital of Napoleon's Kingdom of Italy, and an Austrian city until 1859.\n\nHow to guess who ruled an Italian city: realmguessr.com/articles/italy-before-italy\n\n#history #geography #maps #milan #italy",
-   "tiktok": null,
-   "instagram": null,
-   "status": "todo"
-  },
-  {
-   "file": "23_hardest5_lund1100.mp4",
-   "url": "https://raw.githubusercontent.com/QuentinM13/realmguessr-media/main/v/23_hardest5_lund1100.mp4",
-   "due": "2026-12-19T20:00:00+01:00",
-   "end": "follow",
-   "caption": "Lund, 1100. Who ruled it? One of the hardest questions in RealmGuessr.\n\nNot Sweden: Denmark. Lund was one of the great Danish cities of the Middle Ages, and Scania stayed Danish until 1658.\n\nDid you get it? Yes or no. Follow for more of the hardest questions.\n\n#history #geography #maps #denmark #sweden",
-   "tiktok": null,
-   "instagram": null,
-   "status": "todo"
-  },
-  {
-   "file": "24_sundayrun6_accepted.mp4",
-   "url": "https://raw.githubusercontent.com/QuentinM13/realmguessr-media/main/v/24_sundayrun6_accepted.mp4",
-   "due": "2026-12-20T20:00:00+01:00",
-   "end": "game",
-   "caption": "Does RealmGuessr accept this answer? Byzantium, the Pope, Cromwell, Ireland… Accepted or rejected? 🤔 Guess before the reveal.\n\n1 city + 1 date = guess who ruled it → realmguessr.com\n\n#history #geography #maps #quiz #historygame",
-   "tiktok": null,
-   "instagram": null,
-   "status": "todo"
+  "about": "File de publication RealmGuessr (Buffer, offre gratuite). Une entrée par vidéo, dans l'ordre. status : todo (pas encore dans Buffer), scheduled, sent. tiktok / instagram : id des posts Buffer. Les vidéos sont servies par 'url' (lien public GitHub) ; supprimer le MP4 du dépôt une fois 'sent' sur les deux réseaux.",
+  "items": [
+    {
+      "file": "01_clermont_1095_story.mp4",
+      "url": "https://raw.githubusercontent.com/QuentinM13/realmguessr-media/main/v/01_clermont_1095_story.mp4",
+      "due": "2026-12-05T19:47:00+01:00",
+      "end": "article",
+      "caption": "One speech in France. Four years later, crusaders ruled Jerusalem.\n\nOn 27 November 1095, Pope Urban II called for a crusade at Clermont. In July 1099, the crusaders took Jerusalem, and four crusader states appeared: Edessa, Antioch, Jerusalem and Tripoli.\n\nHow to spot a crusader answer in the game: realmguessr.com/articles/crusader-states-1098-1291\n\n#history #geography #maps #crusades #medievalhistory",
+      "tiktok": "6b145c501c202fc1dc12ba08",
+      "instagram": "6b145c5f1c202fc1dc12be2f",
+      "status": "sent"
+    },
+    {
+      "file": "02_hardest_tahert_850.mp4",
+      "url": "https://raw.githubusercontent.com/QuentinM13/realmguessr-media/main/v/02_hardest_tahert_850.mp4",
+      "due": "2026-12-06T13:00:00+01:00",
+      "end": "follow",
+      "caption": "Tahert, 850. Who ruled it? One of the hardest questions in RealmGuessr.\n\nNot the Aghlabids, not the Idrisids: the Rustamids, an Ibadi imamate that ruled from Tahert (today's Tiaret, in Algeria) from 777 to 909.\n\nDid you get it? Yes or no. Follow for more of the hardest questions.\n\n#history #geography #maps #algeria #northafrica",
+      "tiktok": "6b145c701835e1e9e9d6839a",
+      "instagram": "6b145c731c202fc1dc12c4ff",
+      "status": "sent"
+    },
+    {
+      "file": "03_sunday_run_easy_to_impossible.mp4",
+      "url": "https://raw.githubusercontent.com/QuentinM13/realmguessr-media/main/v/03_sunday_run_easy_to_impossible.mp4",
+      "due": "2026-12-06T20:00:00+01:00",
+      "end": "game",
+      "caption": "From easy to impossible: 5 cities, 5 dates. At which level did you stop? 🔥\n\n1 city + 1 date = guess who ruled it → realmguessr.com\n\n#history #geography #maps #quiz #historyquiz\n\nAnswers: Venice 1400 → Republic of Venice · Cairo 1450 → Mamluk Sultanate · Siena 1300 → Republic of Siena · Fez 1500 → Wattasid Sultanate · Mardin 1250 → Artuqids",
+      "tiktok": "6b145cc21835e1e9e9d6a545",
+      "instagram": "6b145ccc8f3fff7d727acdab",
+      "status": "sent"
+    },
+    {
+      "file": "04_napoleon_made_kings.mp4",
+      "url": "https://raw.githubusercontent.com/QuentinM13/realmguessr-media/main/v/04_napoleon_made_kings.mp4",
+      "due": "2026-12-07T20:00:00+01:00",
+      "end": "follow",
+      "caption": "Napoleon handed out crowns to his family.\n\nLouis became King of Holland, Jérôme King of Westphalia, Joseph King of Naples and then of Spain, and his brother-in-law Murat took Naples. Napoleon kept Italy for himself.\n\nTomorrow: Napoleon's Europe in 4 cities. Follow so you don't miss it.\n\n#history #geography #maps #napoleon #europe",
+      "tiktok": "6b145cd3917a597feb4a2816",
+      "instagram": "6b145cd61835e1e9e9d6acfe",
+      "status": "sent"
+    },
+    {
+      "file": "05_napoleon_europe_quiz_express.mp4",
+      "url": "https://raw.githubusercontent.com/QuentinM13/realmguessr-media/main/v/05_napoleon_europe_quiz_express.mp4",
+      "due": "2026-12-08T13:00:00+01:00",
+      "end": "game",
+      "caption": "Europe, 1810: 4 cities, 4 dates. Who ruled them? Napoleon is everywhere… but not always under his own name.\n\nHow many did you get? /4\n\n1 city + 1 date = guess who ruled it → realmguessr.com\n\n#history #geography #maps #napoleon #quiz\n\nAnswers: Naples 1810 → Kingdom of Naples (Murat) · Frankfurt 1810 → Confederation of the Rhine (Grand Duchy of Frankfurt) · Ljubljana 1810 → Illyrian Provinces (French Empire) · Kassel 1810 → Kingdom of Westphalia (Jérôme)",
+      "tiktok": "6b145cdc6f7991d6c5d19682",
+      "instagram": "6b145cdeb4760ec00e06c33f",
+      "status": "sent"
+    },
+    {
+      "file": "06_llivia_weird_borders.mp4",
+      "url": "https://raw.githubusercontent.com/QuentinM13/realmguessr-media/main/v/06_llivia_weird_borders.mp4",
+      "due": "2026-12-08T20:00:00+01:00",
+      "end": "follow",
+      "caption": "This Spanish town is completely surrounded by France.\n\nIn 1659, the Treaty of the Pyrenees gave France the villages of northern Cerdanya. Llívia was a town, not a village, so it stayed Spanish. It still is: a piece of Spain inside France.\n\nFollow for more weird borders.\n\n#history #geography #maps #spain #france",
+      "tiktok": "6b145ce31c202fc1dc12fe76",
+      "instagram": "6b145ce5917a597feb4a3f28",
+      "status": "sent"
+    },
+    {
+      "file": "07_nice_true_or_false.mp4",
+      "url": "https://raw.githubusercontent.com/QuentinM13/realmguessr-media/main/v/07_nice_true_or_false.mp4",
+      "due": "2026-12-09T13:00:00+01:00",
+      "end": "game",
+      "caption": "Nice has always been French. True or false?\n\nFalse! For centuries, Nice belonged to the House of Savoy. It became French for good only in 1860.\n\n1 city + 1 date = guess who ruled it → realmguessr.com\n\n#history #geography #maps #nice #france",
+      "tiktok": "6b145ce96f7991d6c5d1a6eb",
+      "instagram": "6b145cf16f7991d6c5d1a930",
+      "status": "sent"
+    },
+    {
+      "file": "08_amsterdam_one_city.mp4",
+      "url": "https://raw.githubusercontent.com/QuentinM13/realmguessr-media/main/v/08_amsterdam_one_city.mp4",
+      "due": "2026-12-09T20:00:00+01:00",
+      "end": "article",
+      "caption": "1806: a king. 1810: a French city.\n\nAmsterdam has 5 rulers in RealmGuessr: the Dutch Republic, Louis Bonaparte's Kingdom of Holland, Napoleon's French Empire, the Kingdom of the Netherlands and, in 1942, Nazi Germany.\n\nHow to spot a Napoleonic answer: realmguessr.com/articles/napoleons-europe\n\n#history #geography #maps #amsterdam #napoleon",
+      "tiktok": "6b145cf4917a597feb4a4a56",
+      "instagram": "6b145cf61835e1e9e9d6bed7",
+      "status": "sent"
+    },
+    {
+      "file": "09_tbilisi813_hardest.mp4",
+      "url": "https://raw.githubusercontent.com/QuentinM13/realmguessr-media/main/v/09_tbilisi813_hardest.mp4",
+      "due": "2026-12-10T13:00:00+01:00",
+      "end": "follow",
+      "caption": "Tbilisi, 813. Who ruled it? One of the hardest questions in RealmGuessr.\n\nNot Byzantium, not Georgia: an Arab emirate. The Emirate of Tbilisi was founded under the caliphate in the 8th century and lasted until 1122, when King David IV of Georgia took the city.\n\nDid you get it? Yes or no. Follow for more of the hardest questions.\n\n#history #geography #maps #georgia #caucasus",
+      "tiktok": "6b145cfbb4760ec00e06d79e",
+      "instagram": "6b145cfe1835e1e9e9d6c1bc",
+      "status": "sent"
+    },
+    {
+      "file": "10_where_is_it_sunday_run.mp4",
+      "url": "https://raw.githubusercontent.com/QuentinM13/realmguessr-media/main/v/10_where_is_it_sunday_run.mp4",
+      "due": "2026-12-10T20:00:00+01:00",
+      "end": "game",
+      "caption": "Where is it today? 5 cities that changed country. How many do you know? 🗺️\n\n1 city + 1 date = guess who ruled it → realmguessr.com\n\n#history #geography #maps #borders #quiz\n\nAnswers: Trieste → Italy · Vyborg → Russia · Ani → Turkey · Wrocław (Breslau) → Poland · Klaipėda (Memel) → Lithuania",
+      "tiktok": "6b145d011835e1e9e9d6c38b",
+      "instagram": "6b145d03917a597feb4a572a",
+      "status": "sent"
+    },
+    {
+      "file": "11_mon_seven_kingdoms.mp4",
+      "url": "https://raw.githubusercontent.com/QuentinM13/realmguessr-media/main/v/11_mon_seven_kingdoms.mp4",
+      "due": "2026-12-11T20:00:00+01:00",
+      "end": "follow",
+      "caption": "Before England, there were seven kingdoms.\n\nKent, Mercia, Northumbria, East Anglia, Wessex, Essex and Sussex. Then the Vikings took York, and Wessex ended up uniting England in 927.\n\nTomorrow: 4 cities, 4 kingdoms. Can you place them? Follow so you don't miss it.\n\n#history #geography #maps #anglosaxon #england",
+      "tiktok": "6b145d081835e1e9e9d6c4f7",
+      "instagram": "6b145d0a6f7991d6c5d1b366",
+      "status": "sent"
+    },
+    {
+      "file": "12_tue_quiz_express_5.mp4",
+      "url": "https://raw.githubusercontent.com/QuentinM13/realmguessr-media/main/v/12_tue_quiz_express_5.mp4",
+      "due": "2026-12-12T13:00:00+01:00",
+      "end": "game",
+      "caption": "Britain before Britain: 4 cities, 4 dates. Who ruled them?\n\nHow many did you get? /4\n\n1 city + 1 date = guess who ruled it → realmguessr.com\n\n#history #geography #maps #anglosaxon #quiz\n\nAnswers: Canterbury 620 → Kingdom of Kent · Tamworth 780 → Mercia · Bamburgh 700 → Northumbria · York 900 → Viking Kingdom of York (Jórvík)",
+      "tiktok": "6b187411410c97b4fb304c46",
+      "instagram": "6b18742a77fc20f12a78280b",
+      "status": "scheduled"
+    },
+    {
+      "file": "13_wed_luther_story.mp4",
+      "url": "https://raw.githubusercontent.com/QuentinM13/realmguessr-media/main/v/13_wed_luther_story.mp4",
+      "due": "2026-12-12T20:00:00+01:00",
+      "end": "follow",
+      "caption": "A monk set fire to a letter from the pope.\n\nOn 10 December 1520, in Wittenberg, Martin Luther burned the papal bull that threatened him with excommunication. The pope excommunicated him on 3 January 1521. The Reformation was on its way.\n\nFollow for more.\n\n#history #geography #maps #luther #reformation",
+      "tiktok": "6b18742bb444d09eaeed8be2",
+      "instagram": "6b18742c8fe79243fc8dc3cc",
+      "status": "scheduled"
+    },
+    {
+      "file": "14_thu_true_or_false_4.mp4",
+      "url": "https://raw.githubusercontent.com/QuentinM13/realmguessr-media/main/v/14_thu_true_or_false_4.mp4",
+      "due": "2026-12-13T13:00:00+01:00",
+      "end": "game",
+      "caption": "When Luther burned the pope's letter, he was already excommunicated. True or false?\n\nFalse! The bull he burned on 10 December 1520 only threatened him. The excommunication came on 3 January 1521.\n\n1 city + 1 date = guess who ruled it → realmguessr.com\n\n#history #maps #luther #reformation #truefalse",
+      "tiktok": "6b18742d410c97b4fb3056db",
+      "instagram": "6b18742d410c97b4fb305779",
+      "status": "scheduled"
+    },
+    {
+      "file": "15_fri_dublin_one_city.mp4",
+      "url": "https://raw.githubusercontent.com/QuentinM13/realmguessr-media/main/v/15_fri_dublin_one_city.mp4",
+      "due": "2026-12-13T20:00:00+01:00",
+      "end": "article",
+      "caption": "A Viking kingdom, an English lordship… then a free state.\n\nDublin began as a Viking town, became the heart of the English Lordship of Ireland in 1171, then of the Kingdom of Ireland, joined the United Kingdom in 1801 and became the capital of the Irish Free State in 1922.\n\nHow to guess a British or Irish city: realmguessr.com/articles/before-the-united-kingdom\n\n#history #geography #maps #dublin #ireland",
+      "tiktok": "6b18742e77fc20f12a782903",
+      "instagram": "6b18742fb444d09eaeed8cab",
+      "status": "scheduled"
+    },
+    {
+      "file": "16_sat_hardest_question_4.mp4",
+      "url": "https://raw.githubusercontent.com/QuentinM13/realmguessr-media/main/v/16_sat_hardest_question_4.mp4",
+      "due": "2026-12-14T13:00:00+01:00",
+      "end": "follow",
+      "caption": "Shiraz, 1760. Who ruled it? One of the hardest questions in RealmGuessr.\n\nNot the Afsharids, not the Qajars: the Zand dynasty. Karim Khan Zand ruled most of Iran from Shiraz, as regent rather than shah.\n\nDid you get it? Yes or no. Follow for more of the hardest questions.\n\n#history #geography #maps #iran #persia",
+      "tiktok": "6b187430ed80e8e6a84da482",
+      "instagram": "6b187430ce7108b785550521",
+      "status": "scheduled"
+    },
+    {
+      "file": "17_sun_sunday_run_5_hardcore.mp4",
+      "url": "https://raw.githubusercontent.com/QuentinM13/realmguessr-media/main/v/17_sun_sunday_run_5_hardcore.mp4",
+      "due": "2026-12-14T20:00:00+01:00",
+      "end": "game",
+      "caption": "Hardcore mode: one mistake and it's over. ☠️ 5 cities. How far do you get?\n\n1 city + 1 date = guess who ruled it → realmguessr.com\n\n#history #geography #maps #quiz #historygame\n\nAnswers: Budapest 1550 → Ottoman Empire · Granada 1450 → Emirate of Granada · Smolensk 1400 → Grand Duchy of Lithuania · Brussels 1820 → United Kingdom of the Netherlands · Oran 1768 → Spain",
+      "tiktok": "6b1c68842db604a508a276c2",
+      "instagram": "6b1c689db64bd9c0f1e8d6a5",
+      "status": "scheduled"
+    },
+    {
+      "file": "18_venice_everywhere.mp4",
+      "url": "https://raw.githubusercontent.com/QuentinM13/realmguessr-media/main/v/18_venice_everywhere.mp4",
+      "due": "2026-12-15T20:00:00+01:00",
+      "end": "follow",
+      "caption": "Venice built an empire made of ports.\n\nFrom 1204 to 1797, the Republic of Venice held harbours across the Adriatic and the eastern Mediterranean: Split, Corfu, Nafplio, Crete, even Cyprus. Napoleon ended it in 1797.\n\nTomorrow: Italy before Italy, in 4 cities. Follow so you don't miss it.\n\n#history #geography #maps #venice #mediterranean",
+      "tiktok": "6b1c689eb64bd9c0f1e8d6a6",
+      "instagram": "6b1c689ff0acc85bade4b810",
+      "status": "scheduled"
+    },
+    {
+      "file": "19_italy_quiz_express.mp4",
+      "url": "https://raw.githubusercontent.com/QuentinM13/realmguessr-media/main/v/19_italy_quiz_express.mp4",
+      "due": "2026-12-16T13:00:00+01:00",
+      "end": "game",
+      "caption": "Italy before Italy: 4 cities, 4 dates. Who ruled them? Hint: never 'Italy'.\n\nHow many did you get? /4\n\n1 city + 1 date = guess who ruled it → realmguessr.com\n\n#history #geography #maps #italy #quiz\n\nAnswers: Venice 1700 → Republic of Venice · Rome 1600 → Papal States · Turin 1700 → Duchy of Savoy · Florence 1550 → Duchy of Florence",
+      "tiktok": "6b1c689f8f298016c662bd91",
+      "instagram": "6b1c68a0f0acc85bade4b811",
+      "status": "scheduled"
+    },
+    {
+      "file": "20_courland_forgotten.mp4",
+      "url": "https://raw.githubusercontent.com/QuentinM13/realmguessr-media/main/v/20_courland_forgotten.mp4",
+      "due": "2026-12-16T20:00:00+01:00",
+      "end": "follow",
+      "caption": "This Baltic duchy sailed to Africa and the Caribbean.\n\nIn the 17th century, the Duchy of Courland, a small vassal of Poland-Lithuania ruled from Mitau (today's Jelgava, in Latvia), set up colonies in the Gambia and on Tobago.\n\nFollow for more forgotten countries.\n\n#history #geography #maps #latvia #forgottencountries",
+      "tiktok": "6b1c68a18f298016c662bd93",
+      "instagram": "6b1c68a2493a6639d4979020",
+      "status": "scheduled"
+    },
+    {
+      "file": "21_tf5_courland_short.mp4",
+      "url": "https://raw.githubusercontent.com/QuentinM13/realmguessr-media/main/v/21_tf5_courland_short.mp4",
+      "due": "2026-12-17T20:00:00+01:00",
+      "end": "game",
+      "caption": "A small Baltic duchy once had a colony in the Caribbean. True or false?\n\nTrue! The Duchy of Courland, in today's Latvia, settled Tobago in the 1650s.\n\n1 city + 1 date = guess who ruled it → realmguessr.com\n\n#history #geography #maps #latvia #truefalse",
+      "tiktok": "6b1c68a28f298016c662bd94",
+      "instagram": "6b1c68a3f0acc85bade4b819",
+      "status": "scheduled"
+    },
+    {
+      "file": "22_milan_one_city.mp4",
+      "url": "https://raw.githubusercontent.com/QuentinM13/realmguessr-media/main/v/22_milan_one_city.mp4",
+      "due": "2026-12-18T20:00:00+01:00",
+      "end": "article",
+      "caption": "Goths, Spaniards, Napoleon, Austrians… Milan saw them all.\n\nBefore Italy existed, Milan was a Gothic city, then the capital of its own duchy, a Spanish possession, the capital of Napoleon's Kingdom of Italy, and an Austrian city until 1859.\n\nHow to guess who ruled an Italian city: realmguessr.com/articles/italy-before-italy\n\n#history #geography #maps #milan #italy",
+      "tiktok": null,
+      "instagram": null,
+      "status": "todo"
+    },
+    {
+      "file": "23_hardest5_lund1100.mp4",
+      "url": "https://raw.githubusercontent.com/QuentinM13/realmguessr-media/main/v/23_hardest5_lund1100.mp4",
+      "due": "2026-12-19T20:00:00+01:00",
+      "end": "follow",
+      "caption": "Lund, 1100. Who ruled it? One of the hardest questions in RealmGuessr.\n\nNot Sweden: Denmark. Lund was one of the great Danish cities of the Middle Ages, and Scania stayed Danish until 1658.\n\nDid you get it? Yes or no. Follow for more of the hardest questions.\n\n#history #geography #maps #denmark #sweden",
+      "tiktok": null,
+      "instagram": null,
+      "status": "todo"
+    },
+    {
+      "file": "24_sundayrun6_accepted.mp4",
+      "url": "https://raw.githubusercontent.com/QuentinM13/realmguessr-media/main/v/24_sundayrun6_accepted.mp4",
+      "due": "2026-12-20T20:00:00+01:00",
+      "end": "game",
+      "caption": "Does RealmGuessr accept this answer? Byzantium, the Pope, Cromwell, Ireland… Accepted or rejected? 🤔 Guess before the reveal.\n\n1 city + 1 date = guess who ruled it → realmguessr.com\n\n#history #geography #maps #quiz #historygame",
+      "tiktok": null,
+      "instagram": null,
+      "status": "todo"
+    }
+  ],
+  "buffer": {
+    "organizationId": "6b143b307d8758b916898e7e",
+    "tiktok": "6b1451d48541f09ecb598130",
+    "instagram": "6b1450ce8541f09ecb595894",
+    "rules": "10 posts programmés au plus par réseau ; pas de premier commentaire (offre payante) ; Instagram : metadata.instagram = {type: reel, shouldShareToFeed: true} ; schedulingType automatic ; mode customScheduled, dueAt avec le décalage horaire de Paris (+01:00 en hiver, +02:00 en été)."
   }
- ],
- "buffer": {
-  "organizationId": "6b143b307d8758b916898e7e",
-  "tiktok": "6b1451d48541f09ecb598130",
-  "instagram": "6b1450ce8541f09ecb595894",
-  "rules": "10 posts programmés au plus par réseau ; pas de premier commentaire (offre payante) ; Instagram : metadata.instagram = {type: reel, shouldShareToFeed: true} ; schedulingType automatic ; mode customScheduled, dueAt avec le décalage horaire de Paris (+01:00 en hiver, +02:00 en été)."
- }
 }
