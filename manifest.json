@@ -283,15 +283,15 @@
       "status": "scheduled"
     },
     {
-      "file": "29b_fri_christmas800_real_borders.mp4",
-      "url": "https://raw.githubusercontent.com/QuentinM13/realmguessr-media/main/v/29b_fri_christmas800_real_borders.mp4",
+      "file": "29c_fri_christmas800_map_fixed.mp4",
+      "url": "https://raw.githubusercontent.com/QuentinM13/realmguessr-media/main/v/29c_fri_christmas800_map_fixed.mp4",
       "due": "2026-12-25T20:00:00+01:00",
       "end": "article",
       "caption": "Merry Christmas! On Christmas Day 800, a Frankish king became emperor in Rome.\n\nPope Leo III crowned Charlemagne in St Peter's. His empire ran from Barcelona to Saxony, but Rome itself belonged to the pope. In 843, his grandsons split it in three at Verdun.\n\nHow to guess who ruled a city in 800: realmguessr.com/articles/christmas-800-charlemagne\n\n#history #geography #maps #charlemagne #christmas\n\nBorders: Cliopatria / Seshat (CC BY 4.0), simplified",
       "tiktok": "6b25e89f6bf2cf66f5ead2f5",
       "instagram": "6b25e8a00f5247b3d5a7c7d3",
       "status": "scheduled",
-      "note": "Refaite le 23 déc. avec de vraies frontières (moteur v3) ; crédit des frontières ajouté à la légende."
+      "note": "Refaite le 23 déc. au soir : carte de 843 corrigée (Bordeaux, Médoc et Frise orientale manquaient, le créateur l’a vu) ; « will stretch from Barcelona » (la ville tombe en avril 801)."
     },
     {
       "file": "30b_sat_hardest6_riyadh_real_borders.mp4",
@@ -363,7 +363,7 @@
       "tiktok": "6b2b132826d3a0dbe54f88e3",
       "instagram": "6b2b1329e4cc67a486d0a214",
       "status": "scheduled",
-      "note": "LABO : premier test avec une voix (Kokoro, af_heart). Instagram : isAiGenerated true."
+      "note": "LABO : premier test avec une voix (Kokoro, af_heart = voix A, choisie par le créateur le 23 déc.). Mention IA activée sur Instagram ET sur TikTok."
     },
     {
       "file": "34_sat_ask_the_map_1_rustamids.mp4",
@@ -426,7 +426,7 @@
       "tiktok": null,
       "instagram": null,
       "status": "todo",
-      "note": "Carrousel TikTok GUESS THE EMPIRE #2, prêt. À programmer le samedi 26 déc. (TikTok seulement).",
+      "note": "Carrousel TikTok GUESS THE EMPIRE #2, prêt. À programmer le samedi 26 déc. (TikTok seulement). Refait le 23 déc. au soir dans l’habillage sans encadrés (moteur v4), bords incertains estompés.",
       "alt": [
         "Cover: Three empires, one sea. A dark territory with a question mark around the Mediterranean.",
         "Question 1, easy, year 117: who ruled this? A Byzantine Empire, B Roman Empire, C Ottoman Empire.",
@@ -457,7 +457,7 @@
       "tiktok": null,
       "instagram": null,
       "status": "todo",
-      "note": "Carrousel TikTok ONE CITY, MANY MAPS #2, prêt. À programmer le samedi 2 janv. (TikTok seulement).",
+      "note": "Carrousel TikTok ONE CITY, MANY MAPS #2, prêt. À programmer le samedi 2 janv. (TikTok seulement). Refait le 23 déc. au soir dans l’habillage sans encadrés (moteur v4), bords incertains estompés.",
       "alt": [
         "Cover: One city, seven maps. 1,000 years of borders around Algiers.",
         "Around 960, founded by Berbers: Bologhin ibn Ziri founds the city in the name of the Fatimid caliph.",
@@ -475,6 +475,6 @@
     "organizationId": "6b143b307d8758b916898e7e",
     "tiktok": "6b1451d48541f09ecb598130",
     "instagram": "6b1450ce8541f09ecb595894",
-    "rules": "10 posts programmés au plus par réseau ; pas de premier commentaire (offre payante) ; Instagram : metadata.instagram = {type: reel, shouldShareToFeed: true} (et isAiGenerated: true pour une vidéo avec une voix de synthèse) ; schedulingType automatic ; mode customScheduled, dueAt avec le décalage horaire de Paris (+01:00 en hiver, +02:00 en été) ; média par son lien : assets [{video: {url}}], ou [{image: {url, metadata: {altText}}}, ...] pour un carrousel (TikTok seulement)."
+    "rules": "10 posts programmés au plus par réseau ; pas de premier commentaire (offre payante) ; Instagram : metadata.instagram = {type: reel, shouldShareToFeed: true} (et isAiGenerated: true pour une vidéo avec une voix de synthèse ; pareil dans metadata.tiktok, décision du créateur du 23 déc.) ; schedulingType automatic ; mode customScheduled, dueAt avec le décalage horaire de Paris (+01:00 en hiver, +02:00 en été) ; média par son lien : assets [{video: {url}}], ou [{image: {url, metadata: {altText}}}, ...] pour un carrousel (TikTok seulement)."
   }
 }
