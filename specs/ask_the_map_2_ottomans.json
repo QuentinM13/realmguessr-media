@@ -1,0 +1,118 @@
+{
+ "name": "ask2_ottomans",
+ "format": "timelapse",
+ "series": "ASK THE MAP #2",
+ "poly": "Ottoman Empire",
+ "ruler": "Ottoman",
+ "y0": 1305,
+ "y1": 1922,
+ "hook": {
+  "comment": {
+   "who": "@ecggg31",
+   "where": "on TikTok",
+   "text": "Ottomans?"
+  },
+  "y": 1683,
+  "title": "600 years\nin *22 seconds.*",
+  "cam": [
+   24.0,
+   33.6,
+   4.72,
+   4.78,
+   1130
+  ],
+  "d": 2.5
+ },
+ "beats": [
+  {
+   "y": 1305,
+   "kicker": "c. 1300",
+   "text": "It starts as a tiny principality next to *Byzantium*.",
+   "cam": [
+    29.6,
+    39.9,
+    6.0,
+    780
+   ],
+   "pins": [
+    [
+     "Constantinople",
+     28.97,
+     41.01
+    ]
+   ],
+   "fit_y": 1326
+  },
+  {
+   "y": 1453,
+   "text": "*Constantinople* falls. It becomes the Ottoman capital.",
+   "fit_y": 1470,
+   "unpin": []
+  },
+  {
+   "y": 1517,
+   "text": "Cairo falls. The sultans will call themselves *caliphs*.",
+   "fit_y": 1566,
+   "unpin": [
+    "Constantinople"
+   ],
+   "pins": [
+    [
+     "Cairo",
+     31.24,
+     30.04,
+     "pin",
+     {
+      "side": "l"
+     }
+    ]
+   ]
+  },
+  {
+   "y": 1683,
+   "text": "The army is stopped at *Vienna*. The long retreat begins.",
+   "fit_y": 1683,
+   "unpin": [
+    "Cairo"
+   ],
+   "pins": [
+    [
+     "Vienna",
+     16.37,
+     48.21,
+     "pin",
+     {
+      "side": "r"
+     }
+    ]
+   ]
+  },
+  {
+   "y": 1830,
+   "text": "Greece, Algiers, Egypt, the Balkans: gone one by one.",
+   "fit_y": 1872,
+   "unpin": [
+    "Vienna"
+   ]
+  },
+  {
+   "y": 1922,
+   "kicker": "1922 → 1924",
+   "text": "The sultan leaves in 1922. In 1924, the caliphate ends.",
+   "fit_y": 1912,
+   "d": 3.4
+  }
+ ],
+ "end": {
+  "type": "follow",
+  "question": "Which empire should we *play next?*",
+  "sub": "Comment an empire",
+  "cam": [
+   30,
+   38,
+   4.4,
+   1000
+  ]
+ },
+ "legend": "OTTOMAN EMPIRE"
+}
