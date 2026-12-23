@@ -1,5 +1,5 @@
 {
-  "about": "File de publication RealmGuessr (Buffer, offre gratuite). Une entrée par vidéo ou par carrousel ; la date de publication est 'due'. status : todo (pas encore dans Buffer), scheduled, sent. tiktok / instagram : id des posts Buffer (null : pas de post sur ce réseau). Les médias sont servis par 'url' (lien public GitHub ; une liste de liens pour un carrousel) ; supprimer les fichiers du dépôt une fois 'sent' sur les réseaux prévus. Rythme et règles : document claude/realmguessr_autopilote.md du projet.",
+  "about": "File de publication RealmGuessr (Buffer, offre gratuite). Une entrée par vidéo ou par carrousel ; la date de publication est 'due'. status : todo (pas encore dans Buffer), scheduled, sent. tiktok / instagram : id des posts Buffer (null : pas encore programmé, ou pas de post sur ce réseau, voir 'note'). Les médias sont servis par 'url' (lien public GitHub ; une liste de liens pour un carrousel) ; supprimer les fichiers du dépôt une fois 'sent' sur les réseaux prévus. Rythme et règles : document claude/realmguessr_autopilote.md du projet.",
   "items": [
     {
       "file": "01_clermont_1095_story.mp4",
@@ -407,6 +407,68 @@
       "instagram": "6b2b137826d3a0dbe54fab00",
       "status": "scheduled",
       "note": "LABO : ASK THE MAP #2, les frontières ottomanes année par année (vrai commentaire « Ottomans? »)."
+    },
+    {
+      "file": "37c_guess_empire2_slide1-8.jpg",
+      "url": [
+        "https://raw.githubusercontent.com/QuentinM13/realmguessr-media/main/v/37c_guess_empire2_slide1.jpg",
+        "https://raw.githubusercontent.com/QuentinM13/realmguessr-media/main/v/37c_guess_empire2_slide2.jpg",
+        "https://raw.githubusercontent.com/QuentinM13/realmguessr-media/main/v/37c_guess_empire2_slide3.jpg",
+        "https://raw.githubusercontent.com/QuentinM13/realmguessr-media/main/v/37c_guess_empire2_slide4.jpg",
+        "https://raw.githubusercontent.com/QuentinM13/realmguessr-media/main/v/37c_guess_empire2_slide5.jpg",
+        "https://raw.githubusercontent.com/QuentinM13/realmguessr-media/main/v/37c_guess_empire2_slide6.jpg",
+        "https://raw.githubusercontent.com/QuentinM13/realmguessr-media/main/v/37c_guess_empire2_slide7.jpg",
+        "https://raw.githubusercontent.com/QuentinM13/realmguessr-media/main/v/37c_guess_empire2_slide8.jpg"
+      ],
+      "due": "2026-12-29T13:00:00+01:00",
+      "end": "game",
+      "caption": "Three empires, one sea. Can you name them from their borders alone? Swipe and comment your score /3\n\n117, 950, 1200: from easy to hard. Which empire should we hide next?\n\nHow to recognise an empire by its shape: realmguessr.com/articles/recognise-an-empire-by-its-shape\n\n#history #geography #maps #romanempire #mapquiz\n\nBorders: Cliopatria / Seshat (CC BY 4.0), simplified",
+      "tiktok": null,
+      "instagram": null,
+      "status": "todo",
+      "note": "Carrousel TikTok GUESS THE EMPIRE #2, prêt. À programmer le samedi 26 déc. (TikTok seulement).",
+      "alt": [
+        "Cover: Three empires, one sea. A dark territory with a question mark around the Mediterranean.",
+        "Question 1, easy, year 117: who ruled this? A Byzantine Empire, B Roman Empire, C Ottoman Empire.",
+        "Answer B: the Roman Empire in 117, the year Trajan died, from Britain to the Persian Gulf.",
+        "Question 2, medium, year 950: A Emirate of Granada, B Kingdom of Castile, C Caliphate of Córdoba.",
+        "Answer C: the Caliphate of Córdoba in 950. Its emir became a caliph in 929.",
+        "Question 3, hard, year 1200: A Almohad Caliphate, B Marinid Sultanate, C Fatimid Caliphate.",
+        "Answer A: the Almohads in 1200, a Berber dynasty ruling Seville, Fez and Tunis from Marrakesh.",
+        "Your score out of 3? Comment it, and name the next empire we should hide. realmguessr.com"
+      ]
+    },
+    {
+      "file": "38c_algiers_slide1-9.jpg",
+      "url": [
+        "https://raw.githubusercontent.com/QuentinM13/realmguessr-media/main/v/38c_algiers_slide1.jpg",
+        "https://raw.githubusercontent.com/QuentinM13/realmguessr-media/main/v/38c_algiers_slide2.jpg",
+        "https://raw.githubusercontent.com/QuentinM13/realmguessr-media/main/v/38c_algiers_slide3.jpg",
+        "https://raw.githubusercontent.com/QuentinM13/realmguessr-media/main/v/38c_algiers_slide4.jpg",
+        "https://raw.githubusercontent.com/QuentinM13/realmguessr-media/main/v/38c_algiers_slide5.jpg",
+        "https://raw.githubusercontent.com/QuentinM13/realmguessr-media/main/v/38c_algiers_slide6.jpg",
+        "https://raw.githubusercontent.com/QuentinM13/realmguessr-media/main/v/38c_algiers_slide7.jpg",
+        "https://raw.githubusercontent.com/QuentinM13/realmguessr-media/main/v/38c_algiers_slide8.jpg",
+        "https://raw.githubusercontent.com/QuentinM13/realmguessr-media/main/v/38c_algiers_slide9.jpg"
+      ],
+      "due": "2027-01-03T13:00:00+01:00",
+      "end": "game",
+      "caption": "One city, seven maps: 1,000 years of borders around Algiers. Swipe.\n\nFatimids, Almoravids, Almohads, Zayyanids, Ottomans, French, Algerians: from a small port founded around 960 to the capital of Africa's largest country.\n\nWhich city should we map next? Comment one.\n\n#history #geography #maps #algeria #algiers\n\nBorders: Cliopatria / Seshat (CC BY 4.0), simplified",
+      "tiktok": null,
+      "instagram": null,
+      "status": "todo",
+      "note": "Carrousel TikTok ONE CITY, MANY MAPS #2, prêt. À programmer le samedi 2 janv. (TikTok seulement).",
+      "alt": [
+        "Cover: One city, seven maps. 1,000 years of borders around Algiers.",
+        "Around 960, founded by Berbers: Bologhin ibn Ziri founds the city in the name of the Fatimid caliph.",
+        "1100, the Almoravids: they come from Morocco and build its Great Mosque.",
+        "1200, the Almohads: one Berber empire, from Seville to Tunis.",
+        "1400, the Zayyanids: their capital is Tlemcen, Algiers is still a small port.",
+        "1700, Ottoman Algiers: a corsair capital, Ottoman in name, ruled by its own deys.",
+        "1860, French rule: France took the city in 1830, colonisation lasted 132 years.",
+        "1970, Algeria: independent since 1962, today the largest country in Africa.",
+        "Which city next? Comment one. realmguessr.com"
+      ]
     }
   ],
   "buffer": {
