@@ -417,11 +417,11 @@
       ],
       "due": "2026-12-29T13:00:00+01:00",
       "end": "game",
-      "caption": "Swipe to make Poland disappear. (Don’t worry, it comes back.)\n\n1772, 1793, 1795: three neighbours, three bites. Then Napoleon’s Duchy of Warsaw, and in 1918 Poland returns after 123 years.\n\nWhich lost country should we swipe next? Comment one.\n\n1 city + 1 date = guess who ruled it → realmguessr.com\n\n#history #geography #maps #poland #polska\n\nBorders: Cliopatria / Seshat (CC BY 4.0), simplified. Last map: 1922",
+      "caption": "Swipe to make Poland disappear. (Don’t worry, it comes back.)\n\n1772, 1793, 1795: three neighbours, three bites. Then Napoleon’s Duchy of Warsaw, and in 1918 Poland is back, after 123 years off the map.\n\nWhich lost country should we swipe next? Comment one.\n\n1 city + 1 date = guess who ruled it → realmguessr.com\n\n#history #geography #maps #poland #polska\n\nBorders: Cliopatria / Seshat (CC BY 4.0), simplified. Last map: 1922",
       "tiktok": null,
       "instagram": null,
       "status": "todo",
-      "note": "Carrousel TikTok SWIPE THE MAP #1 (nouveau concept, remplace GUESS THE EMPIRE #2). À programmer le samedi 26 déc. (TikTok seulement). DEUX VERSIONS : \"url\" avec le personnage (l’épingle), seulement si le créateur l’a validé ; sinon \"url_sans_personnage\". Fiche : specs/swipe_poland.json.",
+      "note": "Carrousel TikTok SWIPE THE MAP #1 (nouveau concept, remplace GUESS THE EMPIRE #2). À programmer le samedi 26 déc. (TikTok seulement). DEUX VERSIONS : \"url\" avec le personnage (l’épingle), seulement si le créateur l’a validé ; sinon \"url_sans_personnage\". Fiche : specs/swipe_poland.json. Sujet déjà éprouvé : le carrousel du 11 nov. sur la Pologne (808 vues) était trouvé en cherchant « poland 123 years off the map » et « poland disappearing » : ces mots sont dans la légende, les garder.",
       "alt": [
         "Cover: Swipe to make Poland disappear. Map of 1771: Poland-Lithuania between Prussia, Austria and Russia.",
         "1772, first bite: three neighbours take almost a third of the country.",
@@ -479,11 +479,11 @@
       "url": "https://raw.githubusercontent.com/QuentinM13/realmguessr-media/main/v/40_guess_empire2_video_france1811.mp4",
       "due": "2027-01-07T13:00:00+01:00",
       "end": "follow",
-      "caption": "Hamburg, Rome and Dubrovnik were once in the same empire. Which one? Sound on 🔊\n\nThree clues: its shape, its Ottoman neighbour, and a baby called King of Rome.\n\nWhich clue gave it away? Comment 1, 2 or 3.\n\n#history #geography #maps #guesstheempire #mapquiz\n\nBorders: Cliopatria / Seshat (CC BY 4.0), simplified",
+      "caption": "Which empire is this? Sound on 🔊\n\nHamburg, Rome and Dubrovnik were all inside. It bordered the Ottoman Empire. And its emperor made his baby son King of Rome.\n\nWhich clue gave it away? Comment 1, 2 or 3.\n\n#history #geography #maps #guesstheempire #mapquiz\n\nBorders: Cliopatria / Seshat (CC BY 4.0), simplified",
       "tiktok": null,
       "instagram": null,
       "status": "todo",
-      "note": "LABO : GUESS THE EMPIRE #2 en vidéo (voix A, trois indices, compte à rebours, personnage). À programmer le samedi 2 janv., TikTok ET Instagram, mention IA sur les deux (isAiGenerated: true). Avec le personnage : seulement si le créateur l’a validé ; sinon refaire la vidéo avec RG_GUIDE=0 (fiche : specs/guess_france1811.json). Ne pas donner la réponse dans la légende ni dans les hashtags."
+      "note": "LABO : GUESS THE EMPIRE #2 en vidéo (24 s : voix A, trois indices, compte à rebours, personnage ; début refait d’après les vraies courbes TikTok). À programmer le samedi 2 janv., TikTok ET Instagram, mention IA sur les deux (isAiGenerated: true). Avec le personnage : seulement si le créateur l’a validé ; sinon refaire la vidéo avec RG_GUIDE=0 (fiche : specs/guess_france1811.json). Ne pas donner la réponse dans la légende ni dans les hashtags."
     }
   ],
   "buffer": {

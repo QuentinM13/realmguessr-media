@@ -13,110 +13,102 @@
  "hook": {
   "city": "Europe",
   "year": "1811",
-  "title": "Hamburg, Rome, Dubrovnik.\n*One empire.*\nWhich one?",
-  "say": "Hamburg. Rome. Dubrovnik. In 1811, all three were in the same empire. Which one?",
+  "title": "Which empire\nis *this?*",
+  "say": "Which empire is this? You get three clues.",
   "cam": [
-   10.2,
-   47.6,
-   5.02,
-   5.12,
-   1225
+   6.2,
+   47.5,
+   5.4,
+   5.46,
+   1090
   ],
-  "washes": [],
+  "washes": [
+   {
+    "id": "x",
+    "color": "#d9a92f",
+    "poly": "First French Empire",
+    "cut": [
+     {
+      "poly": "Kingdom of Spain",
+      "y": 1805
+     },
+     {
+      "poly": "Kingdom of Portugal",
+      "y": 1805
+     }
+    ],
+    "label": [
+     "?",
+     2.9,
+     47.2,
+     270
+    ]
+   }
+  ],
   "ctx": 1811,
   "guide": [
    {
     "at": [
-     9.99,
-     53.55
+     -3.7,
+     40.42
     ],
     "on": 0,
-    "label": "Hamburg",
-    "side": "r"
+    "pose": "point",
+    "look": [
+     0.7,
+     -0.5
+    ]
    },
    {
-    "at": [
-     12.48,
-     41.9
-    ],
-    "on": "Rome",
-    "label": "Rome",
-    "side": "l"
-   },
-   {
-    "at": [
-     18.1,
-     42.65
-    ],
-    "on": "Dubrovnik",
-    "label": "Dubrovnik",
-    "side": "r"
-   },
-   {
-    "on": "Which",
-    "pose": "shrug",
-    "brow": -0.5
+    "on": "You",
+    "pose": "rest",
+    "look": [
+     0,
+     0
+    ]
    }
   ]
  },
  "scenes": [
   {
    "clue": 1,
-   "text": "Clue 1. Just its *shape*.",
+   "text": "Clue 1. *Hamburg, Rome and Dubrovnik* were all inside.",
+   "say": "Clue one. Hamburg was inside. So was Rome. And Dubrovnik.",
    "year": 1811,
    "cam": [
-    8.0,
-    47.9,
+    8.6,
+    47.7,
     5.12
    ],
-   "washes": [
-    {
-     "id": "x",
-     "color": "#d9a92f",
-     "poly": "First French Empire",
-     "cut": [
-      {
-       "poly": "Kingdom of Spain",
-       "y": 1805
-      },
-      {
-       "poly": "Kingdom of Portugal",
-       "y": 1805
-      }
-     ],
-     "from": [
-      [
-       9.99,
-       53.55
-      ],
-      [
-       12.48,
-       41.9
-      ],
-      [
-       17.6,
-       43.3
-      ]
-     ],
-     "grow": 1.8,
-     "label": [
-      "?",
-      2.6,
-      46.9,
-      230
-     ]
-    }
-   ],
-   "d": 4.4,
    "guide": [
     {
+     "at": [
+      9.99,
+      53.55
+     ],
      "on": 0.5,
+     "label": "Hamburg",
+     "side": "r"
+    },
+    {
+     "at": [
+      12.48,
+      41.9
+     ],
+     "on": "Rome",
+     "label": "Rome",
+     "side": "l"
+    },
+    {
+     "at": [
+      18.1,
+      42.65
+     ],
+     "on": "Dubrovnik",
+     "label": "Dubrovnik",
+     "side": "r",
      "pose": "wow",
-     "brow": -0.6,
-     "look": [
-      -0.8,
-      0
-     ]
+     "brow": -0.6
     }
    ]
   },
