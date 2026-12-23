@@ -1,0 +1,381 @@
+{
+ "name": "swipe_poland",
+ "format": "slides",
+ "series": "SWIPE THE MAP",
+ "number": 1,
+ "cam": [
+  23.2,
+  52.0,
+  5.95,
+  930
+ ],
+ "slides": [
+  {
+   "kind": "cover",
+   "y": 1771,
+   "title": "Swipe to make\nPoland\n*disappear.*",
+   "size": 150,
+   "hint": "Swipe",
+   "washes": [
+    {
+     "id": "pr",
+     "poly": "Kingdom of Prussia",
+     "color": "#4a6fa5",
+     "light": 0.3,
+     "ok": [
+      "nobody",
+      "Republic of Venice",
+      "Kingdom of Naples",
+      "Free City of Danzig"
+     ],
+     "label": "PRUSSIA",
+     "max_size": 42
+    },
+    {
+     "id": "ru",
+     "poly": "Russian Empire",
+     "color": "#5b8c5a",
+     "light": 0.26,
+     "ok": [
+      "nobody",
+      "Republic of Venice",
+      "Kingdom of Naples",
+      "Free City of Danzig"
+     ],
+     "label": [
+      "RUSSIA",
+      30.2,
+      58.05,
+      44
+     ],
+     "max_size": 44
+    },
+    {
+     "id": "au",
+     "poly": "Habsburg Monarchy",
+     "color": "#a8556a",
+     "light": 0.28,
+     "ok": [
+      "nobody",
+      "Republic of Venice",
+      "Kingdom of Naples",
+      "Free City of Danzig"
+     ],
+     "label": "AUSTRIA",
+     "max_size": 44
+    },
+    {
+     "id": "pl",
+     "poly": "Polish-Lithuanian Commonwealth",
+     "color": "#d9a92f",
+     "label": "POLAND-\nLITHUANIA",
+     "add": "Duchy of Courland"
+    }
+   ],
+   "guide": {
+    "at": [
+     21.0,
+     52.23
+    ],
+    "mood": "worried",
+    "pose": "wow",
+    "size": 0.7
+   }
+  },
+  {
+   "kind": "step",
+   "year": "1772",
+   "y": 1773,
+   "title": "First bite.",
+   "text": "Three neighbours take almost a third.",
+   "next": "And they come back",
+   "washes": [
+    {
+     "id": "pr",
+     "poly": "Kingdom of Prussia",
+     "color": "#4a6fa5",
+     "light": 0.3,
+     "ok": [
+      "nobody",
+      "Republic of Venice",
+      "Kingdom of Naples",
+      "Free City of Danzig"
+     ],
+     "label": "PRUSSIA",
+     "max_size": 42
+    },
+    {
+     "id": "ru",
+     "poly": "Russian Empire",
+     "color": "#5b8c5a",
+     "light": 0.26,
+     "ok": [
+      "nobody",
+      "Republic of Venice",
+      "Kingdom of Naples",
+      "Free City of Danzig"
+     ],
+     "label": [
+      "RUSSIA",
+      30.2,
+      56.9,
+      44
+     ],
+     "max_size": 44
+    },
+    {
+     "id": "au",
+     "poly": "Habsburg Monarchy",
+     "color": "#a8556a",
+     "light": 0.28,
+     "ok": [
+      "nobody",
+      "Republic of Venice",
+      "Kingdom of Naples",
+      "Free City of Danzig"
+     ],
+     "label": "AUSTRIA",
+     "max_size": 44
+    },
+    {
+     "id": "pl",
+     "poly": "Polish-Lithuanian Commonwealth",
+     "color": "#d9a92f",
+     "label": "POLAND-\nLITHUANIA",
+     "add": "Duchy of Courland"
+    }
+   ],
+   "guide": {
+    "at": [
+     21.0,
+     52.23
+    ],
+    "mood": "shock",
+    "pose": "wow",
+    "size": 0.7
+   }
+  },
+  {
+   "kind": "step",
+   "year": "1793",
+   "y": 1793,
+   "title": "Second bite.",
+   "text": "Prussia and Russia help themselves again.",
+   "next": "One bite to go",
+   "washes": [
+    {
+     "id": "pr",
+     "poly": "Kingdom of Prussia",
+     "color": "#4a6fa5",
+     "light": 0.3,
+     "ok": [
+      "nobody",
+      "Republic of Venice",
+      "Kingdom of Naples",
+      "Free City of Danzig"
+     ],
+     "label": "PRUSSIA",
+     "max_size": 42
+    },
+    {
+     "id": "ru",
+     "poly": "Russian Empire",
+     "color": "#5b8c5a",
+     "light": 0.26,
+     "ok": [
+      "nobody",
+      "Republic of Venice",
+      "Kingdom of Naples",
+      "Free City of Danzig"
+     ],
+     "label": "RUSSIA",
+     "max_size": 44
+    },
+    {
+     "id": "au",
+     "poly": "Habsburg Monarchy",
+     "color": "#a8556a",
+     "light": 0.28,
+     "ok": [
+      "nobody",
+      "Republic of Venice",
+      "Kingdom of Naples",
+      "Free City of Danzig"
+     ],
+     "label": "AUSTRIA",
+     "max_size": 44
+    },
+    {
+     "id": "pl",
+     "poly": "Polish-Lithuanian Commonwealth",
+     "color": "#d9a92f",
+     "label": "POLAND-\nLITHUANIA",
+     "add": "Duchy of Courland"
+    }
+   ],
+   "guide": {
+    "at": [
+     21.0,
+     52.23
+    ],
+    "mood": "sad",
+    "pose": "shrug",
+    "size": 0.66
+   }
+  },
+  {
+   "kind": "step",
+   "year": "1795",
+   "y": 1796,
+   "title": "Gone.",
+   "text": "The last king loses his crown. Nothing left.",
+   "next": "Then Napoleon shows up",
+   "washes": [
+    {
+     "id": "pr",
+     "poly": "Kingdom of Prussia",
+     "color": "#4a6fa5",
+     "light": 0.3,
+     "ok": [
+      "nobody",
+      "Republic of Venice",
+      "Kingdom of Naples",
+      "Free City of Danzig"
+     ],
+     "label": "PRUSSIA",
+     "max_size": 42
+    },
+    {
+     "id": "ru",
+     "poly": "Russian Empire",
+     "color": "#5b8c5a",
+     "light": 0.26,
+     "ok": [
+      "nobody",
+      "Republic of Venice",
+      "Kingdom of Naples",
+      "Free City of Danzig"
+     ],
+     "label": "RUSSIA",
+     "max_size": 44
+    },
+    {
+     "id": "au",
+     "poly": "Habsburg Monarchy",
+     "color": "#a8556a",
+     "light": 0.28,
+     "ok": [
+      "nobody",
+      "Republic of Venice",
+      "Kingdom of Naples",
+      "Free City of Danzig"
+     ],
+     "label": "AUSTRIA",
+     "max_size": 44
+    }
+   ],
+   "guide": {
+    "at": [
+     21.0,
+     52.23
+    ],
+    "mood": "sad",
+    "ghost": 0.42,
+    "size": 0.66
+   }
+  },
+  {
+   "kind": "step",
+   "year": "1811",
+   "y": 1811,
+   "title": "A small comeback.",
+   "text": "Napoleon creates a Duchy of Warsaw. It lasts eight years.",
+   "next": "Last swipe",
+   "washes": [
+    {
+     "id": "pr",
+     "poly": "Confederation of the Rhine",
+     "color": "#4a6fa5",
+     "light": 0.3,
+     "ok": [
+      "nobody",
+      "Republic of Venice",
+      "Kingdom of Naples",
+      "Free City of Danzig"
+     ],
+     "label": "PRUSSIA",
+     "max_size": 42
+    },
+    {
+     "id": "ru",
+     "poly": "Russian Empire",
+     "color": "#5b8c5a",
+     "light": 0.26,
+     "ok": [
+      "nobody",
+      "Republic of Venice",
+      "Kingdom of Naples",
+      "Free City of Danzig"
+     ],
+     "label": "RUSSIA",
+     "max_size": 44
+    },
+    {
+     "id": "au",
+     "poly": "Austrian Empire",
+     "color": "#a8556a",
+     "light": 0.28,
+     "ok": [
+      "nobody",
+      "Republic of Venice",
+      "Kingdom of Naples",
+      "Free City of Danzig"
+     ],
+     "label": "AUSTRIA",
+     "max_size": 44
+    },
+    {
+     "id": "pl",
+     "poly": "Duchy of Warsaw",
+     "color": "#d9a92f",
+     "label": "DUCHY OF\nWARSAW"
+    }
+   ],
+   "guide": {
+    "at": [
+     21.0,
+     52.23
+    ],
+    "mood": "think",
+    "hat": "bicorne",
+    "size": 0.56
+   }
+  },
+  {
+   "kind": "step",
+   "year": "1918",
+   "y": 1922,
+   "title": "It’s back!",
+   "text": "After 123 years off the map.",
+   "ask": "Which lost country next?",
+   "site": true,
+   "washes": [
+    {
+     "id": "pl",
+     "poly": "Second Polish Republic",
+     "color": "#d9a92f",
+     "label": "POLAND\nIN 1922"
+    }
+   ],
+   "guide": {
+    "at": [
+     21.0,
+     52.23
+    ],
+    "mood": "happy",
+    "pose": "wow",
+    "size": 0.74
+   }
+  }
+ ]
+}

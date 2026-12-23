@@ -1,0 +1,302 @@
+{
+ "name": "guess_france1811",
+ "format": "story",
+ "series": "GUESS THE EMPIRE #2",
+ "voice": {
+  "name": "af_heart",
+  "speed": 1.08,
+  "gap": 0.3
+ },
+ "guide": {
+  "size": 0.62
+ },
+ "hook": {
+  "city": "Europe",
+  "year": "1811",
+  "title": "Hamburg, Rome, Dubrovnik.\n*One empire.*\nWhich one?",
+  "say": "Hamburg. Rome. Dubrovnik. In 1811, all three were in the same empire. Which one?",
+  "cam": [
+   10.2,
+   47.6,
+   5.02,
+   5.12,
+   1225
+  ],
+  "washes": [],
+  "ctx": 1811,
+  "guide": [
+   {
+    "at": [
+     9.99,
+     53.55
+    ],
+    "on": 0,
+    "label": "Hamburg",
+    "side": "r"
+   },
+   {
+    "at": [
+     12.48,
+     41.9
+    ],
+    "on": "Rome",
+    "label": "Rome",
+    "side": "l"
+   },
+   {
+    "at": [
+     18.1,
+     42.65
+    ],
+    "on": "Dubrovnik",
+    "label": "Dubrovnik",
+    "side": "r"
+   },
+   {
+    "on": "Which",
+    "pose": "shrug",
+    "brow": -0.5
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "clue": 1,
+   "text": "Clue 1. Just its *shape*.",
+   "year": 1811,
+   "cam": [
+    8.0,
+    47.9,
+    5.12
+   ],
+   "washes": [
+    {
+     "id": "x",
+     "color": "#d9a92f",
+     "poly": "First French Empire",
+     "cut": [
+      {
+       "poly": "Kingdom of Spain",
+       "y": 1805
+      },
+      {
+       "poly": "Kingdom of Portugal",
+       "y": 1805
+      }
+     ],
+     "from": [
+      [
+       9.99,
+       53.55
+      ],
+      [
+       12.48,
+       41.9
+      ],
+      [
+       17.6,
+       43.3
+      ]
+     ],
+     "grow": 1.8,
+     "label": [
+      "?",
+      2.6,
+      46.9,
+      230
+     ]
+    }
+   ],
+   "d": 4.4,
+   "guide": [
+    {
+     "on": 0.5,
+     "pose": "wow",
+     "brow": -0.6,
+     "look": [
+      -0.8,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "clue": 2,
+   "text": "Clue 2. It bordered the *Ottoman Empire*.",
+   "say": "Clue two. It had a border with the Ottoman Empire. Yes. Really.",
+   "cam": [
+    18.6,
+    43.4,
+    6.35
+   ],
+   "washes": [
+    {
+     "id": "ott",
+     "color": "#2e8b57",
+     "poly": "Ottoman Empire",
+     "from": [
+      [
+       28.98,
+       41.0
+      ]
+     ],
+     "grow": 1.0,
+     "label": [
+      "OTTOMAN EMPIRE",
+      23.6,
+      42.2,
+      44
+     ]
+    }
+   ],
+   "guide": [
+    {
+     "on": 0.6,
+     "pose": "point",
+     "look": [
+      0.9,
+      0.1
+     ],
+     "brow": 0
+    }
+   ]
+  },
+  {
+   "clue": 3,
+   "text": "Clue 3. Its emperor made his baby son *King of Rome*.",
+   "say": "Clue three. Its emperor made his baby son, King of Rome.",
+   "cam": [
+    11.4,
+    42.9,
+    6.2
+   ],
+   "unwash": [
+    "ott"
+   ],
+   "guide": [
+    {
+     "at": [
+      12.48,
+      41.9
+     ],
+     "on": 0.9,
+     "pose": "rest",
+     "look": [
+      0,
+      0
+     ]
+    },
+    {
+     "on": "King",
+     "hat": "crown",
+     "pose": "wow"
+    }
+   ]
+  },
+  {
+   "text": "Any idea?",
+   "say": "Any idea?",
+   "cam": [
+    8.0,
+    47.9,
+    5.12
+   ],
+   "d": 1.1,
+   "fly": 0.9,
+   "count": {
+    "n": 3,
+    "at": [
+     2.6,
+     46.9
+    ],
+    "step": 0.72
+   },
+   "guide": [
+    {
+     "on": 0.6,
+     "pose": "hush",
+     "look": [
+      -0.8,
+      -0.3
+     ]
+    }
+   ]
+  },
+  {
+   "reveal": true,
+   "text": "[France!] 130 departments, from Hamburg to Rome.",
+   "mark": "#3557a8",
+   "say": "France! 130 departments, from Hamburg to Rome.",
+   "cam": [
+    8.0,
+    47.9,
+    5.25
+   ],
+   "unwash": [
+    "x"
+   ],
+   "fly": 0.5,
+   "washes": [
+    {
+     "id": "f",
+     "ruler": "France",
+     "color": "#3557a8",
+     "poly": "First French Empire",
+     "cut": [
+      {
+       "poly": "Kingdom of Spain",
+       "y": 1805
+      },
+      {
+       "poly": "Kingdom of Portugal",
+       "y": 1805
+      }
+     ],
+     "grow": 0,
+     "dt": -0.6,
+     "label": [
+      "FRANCE",
+      2.7,
+      46.6,
+      80
+     ]
+    }
+   ],
+   "guide": [
+    {
+     "at": [
+      2.35,
+      48.86
+     ],
+     "on": 0.35,
+     "hat": "bicorne",
+     "pose": "rest",
+     "look": [
+      0,
+      0
+     ]
+    },
+    {
+     "on": "130",
+     "pose": "shrug"
+    }
+   ]
+  }
+ ],
+ "end": {
+  "type": "follow",
+  "question": "Which clue gave it away? *1, 2 or 3?*",
+  "say": "Which clue gave it away? One, two, or three?",
+  "sub": "Follow for the next empire",
+  "guide": [
+   {
+    "on": 0.4,
+    "pose": "point",
+    "look": [
+     0.3,
+     -0.4
+    ]
+   }
+  ]
+ }
+}
