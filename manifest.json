@@ -418,9 +418,9 @@
    "due": "2026-12-29T13:00:00+01:00",
    "end": "game",
    "caption": "Swipe to make Poland disappear. (Don’t worry, it comes back.)\n\n1772, 1793, 1795: the Kingdom of Prussia, the Russian Empire and the Habsburg Monarchy take three bites out of the Polish–Lithuanian Commonwealth. Then Napoleon’s Duchy of Warsaw, and in 1918 Poland is back, after 123 years off the map.\n\nWhich lost country should we swipe next? Comment one.\n\n1 city + 1 date = guess who ruled it → realmguessr.com\n\n#history #geography #maps #poland #polska\n\nBorders: Cliopatria / Seshat (CC BY 4.0), simplified. Last map: 1922",
-   "tiktok": null,
+   "tiktok": "6b2d0030a67e7d5caa8afc8b",
    "instagram": null,
-   "status": "todo",
+   "status": "scheduled",
    "note": "Carrousel TikTok SWIPE THE MAP #1 (nouveau concept, TikTok seulement). Refait le 24 déc. avec les VRAIS NOMS, le visage choisi par le créateur (yeux simples) et sans la source sur l’image. TEST demandé par le créateur : l’épingle sur un carrousel, oui ou non ? Celui-ci l’a, celui d’Alger (3 janv.) ne l’a pas ; à comparer. La version sans personnage (\"url_sans_personnage\") reste en réserve. Fiche : specs/swipe_poland.json. Les mots « poland 123 years off the map » et « poland disappearing » ont déjà amené des gens (808 vues en novembre) : les garder dans la légende.",
    "alt": [
     "Cover: Swipe to make Poland disappear. Map of 1771: the Polish–Lithuanian Commonwealth between the Kingdom of Prussia, the Russian Empire and the Habsburg Monarchy.",
@@ -495,6 +495,17 @@
    "instagram": null,
    "status": "todo",
    "note": "LABO : GUESS THE EMPIRE #2 en vidéo (24,5 s : voix A, trois indices, compte à rebours, l’épingle qui raconte). Refaite le 24 déc. avec le visage choisi par le créateur (yeux simples) et sans la source sur l’image ; la réponse est « The First French Empire ». VALIDÉE. À programmer le samedi 2 janv., TikTok ET Instagram, mention IA sur les deux (isAiGenerated: true). Ne pas donner la réponse dans la légende ni dans les hashtags. Fiche : specs/guess_france1811.json."
+  },
+  {
+   "file": "42_whose_hero_1_marie_curie.mp4",
+   "url": "https://raw.githubusercontent.com/QuentinM13/realmguessr-media/main/v/42_whose_hero_1_marie_curie.mp4",
+   "due": "2027-01-14T13:00:00+01:00",
+   "end": "follow",
+   "caption": "Marie Curie: Polish or French? One word in the comments 👇\n\nShe was born Maria Skłodowska in Warsaw, in 1867, when the city was part of the Russian Empire. In 1891 she left for Paris. In 1898, she and Pierre proposed a name for the element they had just discovered: polonium, after her homeland, then split between three empires.\n\nFollow for the next hero two countries fight over.\n\n#mariecurie #history #geography #polska #france\n\nBorders: Cliopatria / Seshat (CC BY 4.0), simplified",
+   "tiktok": null,
+   "instagram": null,
+   "status": "todo",
+   "note": "LABO : WHOSE HERO? #1 (nouveau concept du 24 déc., né du souhait du créateur : des communautés, et des sujets qui divisent). 20,7 s, voix A, l’épingle en Marie Curie, le mot POLONIUM écrit à la place de la Pologne disparue, fin qui revient à la première image. À programmer le samedi 9 janv., TikTok ET Instagram, mention IA sur les deux (isAiGenerated: true). Vise la Pologne et la France. On ne tranche jamais, ni dans la vidéo, ni dans la légende. Faits et sources : claude/realmguessr_idees.md §4.10. Fiche : specs/hero_curie.json."
   }
  ],
  "buffer": {
