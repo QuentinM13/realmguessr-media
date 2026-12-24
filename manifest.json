@@ -319,7 +319,7 @@
    "caption": "No names. Just borders. Can you name these 3 empires? Swipe and comment your score /3\n\n1650, 1680, 1400: three empires, from easy to hard. Which one should we hide next?\n\n1 city + 1 date = guess who ruled it → realmguessr.com\n\n#history #geography #maps #guesstheempire #mapquiz\n\nBorders: Cliopatria / Seshat (CC BY 4.0), simplified",
    "tiktok": "6b2b10b80e2d6912ecb9d689",
    "instagram": null,
-   "status": "scheduled",
+   "status": "sent",
    "note": "Carrousel TikTok GUESS THE EMPIRE #1 (3 empires à deviner sur leur contour)."
   },
   {
@@ -501,11 +501,11 @@
    "url": "https://raw.githubusercontent.com/QuentinM13/realmguessr-media/main/v/42_whose_hero_1_marie_curie.mp4",
    "due": "2027-01-14T13:00:00+01:00",
    "end": "follow",
-   "caption": "Marie Curie: Polish or French? One word in the comments 👇\n\nShe was born Maria Skłodowska in Warsaw, in 1867, when the city was part of the Russian Empire. In 1891 she left for Paris. In 1898, she and Pierre proposed a name for the element they had just discovered: polonium, after her homeland, then split between three empires.\n\nFollow for the next region two countries fight over.\n\n#mariecurie #history #geography #polska #france\n\nBorders: Cliopatria / Seshat (CC BY 4.0), simplified",
+   "caption": "Marie Curie: Polish or French? One word in the comments 👇\n\nShe was born Maria Skłodowska in Warsaw, in 1867, when the city was part of the Russian Empire. In 1891 she left for Paris. In 1898, she and Pierre proposed a name for the element they had just discovered: polonium, after her homeland, then split between three empires.\n\nFollow for the next hero two countries fight over.\n\n#mariecurie #history #geography #polska #france\n\nBorders: Cliopatria / Seshat (CC BY 4.0), simplified",
    "tiktok": null,
    "instagram": null,
    "status": "todo",
-   "note": "UN ESSAI, UN SEUL (créateur, 24 déc. après-midi : « on s’écarte un peu », « si ça marche pas, ne t’étends pas là-dessus »). La suite des sujets qui divisent passe par les frontières : WHERE’S THE BORDER?, l’Alsace, le 18 janv. LABO : WHOSE HERO? #1. 20,7 s, voix A, l’épingle en Marie Curie, le mot POLONIUM écrit à la place de la Pologne disparue, fin qui revient à la première image. À programmer le samedi 9 janv., TikTok ET Instagram, mention IA sur les deux (isAiGenerated: true). Vise la Pologne et la France. On ne tranche jamais, ni dans la vidéo, ni dans la légende. Faits et sources : claude/realmguessr_idees.md §4.10. Fiche : specs/hero_curie.json."
+   "note": "SÉRIE CONFIRMÉE par le créateur le 24 déc. à 15 h : « tant que ça parle de pays, de drapeaux, de frontières, que ça reste dans notre vibe, dans notre ADN, c'est trop bien » (sa remarque de 14 h 50, « un essai », ne compte plus). Suite : #2 Mozart le 27 janv., jour de sa naissance ; #3 Napoléon le 18 févr. LABO : WHOSE HERO? #1. 20,7 s, voix A, l’épingle en Marie Curie, le mot POLONIUM écrit à la place de la Pologne disparue, fin qui revient à la première image. À programmer le samedi 9 janv., TikTok ET Instagram, mention IA sur les deux (isAiGenerated: true). Vise la Pologne et la France. On ne tranche jamais, ni dans la vidéo, ni dans la légende. Faits et sources : claude/realmguessr_idees.md §4.10. Fiche : specs/hero_curie.json."
   }
  ],
  "buffer": {
