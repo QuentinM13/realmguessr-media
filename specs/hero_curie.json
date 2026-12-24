@@ -1,0 +1,423 @@
+{
+ "name": "hero_curie",
+ "format": "story",
+ "series": "WHOSE HERO? #1",
+ "voice": {
+  "name": "af_heart",
+  "speed": 1.08,
+  "gap": 0.26,
+  "pron": {
+   "Pierre": "piˈɛɹ"
+  }
+ },
+ "guide": {
+  "size": 0.72,
+  "as": "curie"
+ },
+ "hook": {
+  "city": "Whose hero?",
+  "year": "",
+  "y": 2015,
+  "title": "Marie Curie:\n*Polish or French?*",
+  "say": "Marie Curie. Polish, or French?",
+  "cam": [
+   11.0,
+   49.6,
+   5.3,
+   5.38,
+   1080
+  ],
+  "washes": [
+   {
+    "id": "pl0",
+    "color": "#c8323c",
+    "poly": "Republic of Poland",
+    "label": [
+     "POLAND",
+     19.6,
+     52.0,
+     36
+    ]
+   },
+   {
+    "id": "fr0",
+    "color": "#3557a8",
+    "poly": "French Fifth Republic",
+    "label": [
+     "FRANCE",
+     2.4,
+     46.7,
+     40
+    ]
+   }
+  ],
+  "guide": [
+   {
+    "at": [
+     10.9,
+     48.8
+    ],
+    "on": 0,
+    "pose": "rest",
+    "look": [
+     0,
+     0
+    ],
+    "size": 0.86
+   },
+   {
+    "on": "Polish",
+    "look": [
+     0.9,
+     -0.2
+    ],
+    "pose": "point"
+   },
+   {
+    "on": "French",
+    "look": [
+     -0.9,
+     0.3
+    ],
+    "pose": "pointl"
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "text": "Born in Warsaw,\n*Russian Empire*.\nPoland? Off the map.",
+   "say": "She was born in Warsaw, in 1867. In the Russian Empire. And Poland? Off the map.",
+   "year": 1867,
+   "cam": [
+    23.4,
+    52.6,
+    5.7
+   ],
+   "unwash": [
+    "pl0",
+    "fr0"
+   ],
+   "washes": [
+    {
+     "id": "ru",
+     "ruler": "Russian Empire",
+     "color": "#3f7d55",
+     "poly": "Russian Empire",
+     "from": [
+      [
+       30.3,
+       59.9
+      ]
+     ],
+     "grow": 1.5,
+     "dt": 1.7,
+     "label": [
+      "RUSSIAN\nEMPIRE",
+      28.9,
+      54.7,
+      46
+     ]
+    }
+   ],
+   "guide": [
+    {
+     "at": [
+      21.01,
+      52.23
+     ],
+     "on": "Warsaw",
+     "label": "Warsaw",
+     "side": "b",
+     "pose": "wave",
+     "look": [
+      0,
+      0
+     ],
+     "size": 0.8
+    },
+    {
+     "on": "Russian",
+     "pose": "wow",
+     "look": [
+      0.8,
+      -0.5
+     ]
+    },
+    {
+     "on": "Off",
+     "pose": "down",
+     "look": [
+      0,
+      0.7
+     ],
+     "brow": 0.6
+    }
+   ],
+   "gap": 0.4
+  },
+  {
+   "text": "1891. She leaves for *Paris*.",
+   "say": "In 1891, she left for Paris.",
+   "year": 1891,
+   "y": 1891,
+   "cam": [
+    11.6,
+    50.6,
+    5.05
+   ],
+   "routes": [
+    [
+     [
+      21.01,
+      52.23
+     ],
+     [
+      2.35,
+      48.86
+     ],
+     0.2,
+     "#c9a84c"
+    ]
+   ],
+   "washes": [
+    {
+     "id": "fr",
+     "color": "#3557a8",
+     "poly": "French Third Republic",
+     "from": [
+      [
+       2.35,
+       48.86
+      ]
+     ],
+     "dt": 0.9,
+     "label": [
+      "FRENCH THIRD\nREPUBLIC",
+      2.7,
+      46.6,
+      33
+     ]
+    }
+   ],
+   "guide": [
+    {
+     "on": 0,
+     "pose": "rest",
+     "look": [
+      -0.8,
+      0.2
+     ],
+     "brow": 0
+    },
+    {
+     "at": [
+      2.35,
+      48.86
+     ],
+     "on": "Paris",
+     "label": "Paris",
+     "side": "l",
+     "pose": "wave",
+     "look": [
+      0,
+      0
+     ],
+     "brow": 0
+    }
+   ]
+  },
+  {
+   "text": "1898. The Curies find *a new element*.",
+   "say": "There, she and Pierre discovered a new element.",
+   "year": 1898,
+   "y": 1898,
+   "cam": [
+    4.4,
+    48.7,
+    5.9
+   ],
+   "guide": [
+    {
+     "on": 0.5,
+     "pose": "hip",
+     "look": [
+      0,
+      0
+     ]
+    },
+    {
+     "on": "new",
+     "pose": "wow",
+     "look": [
+      0,
+      -0.6
+     ],
+     "size": 0.9
+    }
+   ]
+  },
+  {
+   "text": "Its name: *polonium*.\nAfter a country that no longer existed.",
+   "say": "They named it, polonium. After a country that no longer existed.",
+   "year": 1898,
+   "y": 1898,
+   "cam": [
+    19.6,
+    51.9,
+    5.62
+   ],
+   "washes": [
+    {
+     "id": "de",
+     "color": "#6b7078",
+     "poly": "German Empire",
+     "from": [
+      [
+       13.4,
+       52.5
+      ]
+     ],
+     "dt": -0.4,
+     "label": [
+      "GERMAN\nEMPIRE",
+      11.1,
+      52.75,
+      30
+     ]
+    },
+    {
+     "id": "ah",
+     "color": "#d9a92f",
+     "poly": "Austria-Hungary",
+     "from": [
+      [
+       16.37,
+       48.2
+      ]
+     ],
+     "dt": -0.2,
+     "label": [
+      "AUSTRIA-HUNGARY",
+      18.6,
+      47.35,
+      34
+     ]
+    }
+   ],
+   "big": {
+    "text": "POLONIUM",
+    "at": [
+     20.4,
+     50.85
+    ],
+    "on": "polonium",
+    "size": 116
+   },
+   "guide": [
+    {
+     "at": [
+      21.01,
+      52.05
+     ],
+     "on": 0.6,
+     "pose": "rest",
+     "look": [
+      0,
+      0
+     ],
+     "size": 0.8
+    },
+    {
+     "on": "polonium",
+     "pose": "hip",
+     "brow": 0
+    },
+    {
+     "on": "longer",
+     "pose": "vest"
+    }
+   ],
+   "unpin": [
+    "Warsaw"
+   ],
+   "gap": 0.7
+  }
+ ],
+ "end": {
+  "type": "follow",
+  "question": "Polish or French?\n*One word.*",
+  "say": "So. Polish, or French? One word.",
+  "sub": "Follow for the next hero",
+  "cam": [
+   11.0,
+   49.6,
+   5.3,
+   905
+  ],
+  "guide": [
+   {
+    "at": [
+     10.9,
+     48.8
+    ],
+    "on": 0.45,
+    "pose": "shrug",
+    "look": [
+     0,
+     0
+    ],
+    "brow": 0,
+    "size": 0.86
+   }
+  ],
+  "y": 2015,
+  "unwash": [
+   "ru",
+   "de",
+   "ah",
+   "fr"
+  ],
+  "unbig": true,
+  "unpin": [
+   "Paris"
+  ],
+  "washes": [
+   {
+    "id": "pl0z",
+    "color": "#c8323c",
+    "poly": "Republic of Poland",
+    "label": [
+     "POLAND",
+     19.6,
+     52.0,
+     36
+    ],
+    "grow": 0.7,
+    "from": [
+     [
+      21.01,
+      52.23
+     ]
+    ]
+   },
+   {
+    "id": "fr0z",
+    "color": "#3557a8",
+    "poly": "French Fifth Republic",
+    "label": [
+     "FRANCE",
+     2.4,
+     46.7,
+     40
+    ],
+    "grow": 0.7,
+    "from": [
+     [
+      2.35,
+      48.86
+     ]
+    ]
+   }
+  ]
+ }
+}

@@ -1,5 +1,5 @@
 {
- "about": "File de publication RealmGuessr (Buffer, offre gratuite). Une entrée par vidéo ou par carrousel ; la date de publication est 'due'. status : todo (pas encore dans Buffer), scheduled, sent. tiktok / instagram : id des posts Buffer (null : pas encore programmé, ou pas de post sur ce réseau, voir 'note'). Les médias sont servis par 'url' (lien public GitHub ; une liste de liens pour un carrousel) ; supprimer les fichiers du dépôt une fois 'sent' sur les réseaux prévus. Rythme et règles : document claude/realmguessr_autopilote.md du projet. Le dossier specs/ garde les fiches des contenus prêts ou en réserve, pour pouvoir les refaire (python3 rgreel.py slides|reel fiche.json DOSSIER ; RG_GUIDE=0 devant la commande : sans les personnages ; RG_STYLE=pincenez, bigeyes, medallion ou simple : le visage de l’épingle).",
+ "about": "File de publication RealmGuessr (Buffer, offre gratuite). Une entrée par vidéo ou par carrousel ; la date de publication est 'due'. status : todo (pas encore dans Buffer), scheduled, sent. tiktok / instagram : id des posts Buffer (null : pas encore programmé, ou pas de post sur ce réseau, voir 'note'). Les médias sont servis par 'url' (lien public GitHub ; une liste de liens pour un carrousel) ; supprimer les fichiers du dépôt une fois 'sent' sur les réseaux prévus. Rythme et règles : document claude/realmguessr_autopilote.md du projet. Le dossier specs/ garde les fiches des contenus prêts ou en réserve, pour pouvoir les refaire (python3 rgreel.py slides|reel fiche.json DOSSIER ; RG_GUIDE=0 devant la commande : sans les personnages ; visage de l’épingle choisi par le créateur le 24 déc. : yeux simples, réglé par défaut ; la source des frontières est seulement dans la légende, plus sur l’image).",
  "items": [
   {
    "file": "01_clermont_1095_story.mp4",
@@ -421,7 +421,7 @@
    "tiktok": null,
    "instagram": null,
    "status": "todo",
-   "note": "Carrousel TikTok SWIPE THE MAP #1 (nouveau concept). À programmer le samedi 26 déc. (TikTok seulement). Refait le 24 déc. avec les VRAIS NOMS sur la carte (demande du créateur). DEUX VERSIONS : \"url\" avec l’épingle (visage au pince-nez), seulement si le créateur a choisi ce visage (autopilote §5) ; sinon \"url_sans_personnage\", ou refaire avec le visage choisi (RG_STYLE=bigeyes, medallion ou simple devant la commande). Fiche : specs/swipe_poland.json. Les mots « poland 123 years off the map » et « poland disappearing » ont déjà amené des gens (808 vues en novembre) : les garder dans la légende.",
+   "note": "Carrousel TikTok SWIPE THE MAP #1 (nouveau concept, TikTok seulement). Refait le 24 déc. avec les VRAIS NOMS, le visage choisi par le créateur (yeux simples) et sans la source sur l’image. TEST demandé par le créateur : l’épingle sur un carrousel, oui ou non ? Celui-ci l’a, celui d’Alger (3 janv.) ne l’a pas ; à comparer. La version sans personnage (\"url_sans_personnage\") reste en réserve. Fiche : specs/swipe_poland.json. Les mots « poland 123 years off the map » et « poland disappearing » ont déjà amené des gens (808 vues en novembre) : les garder dans la légende.",
    "alt": [
     "Cover: Swipe to make Poland disappear. Map of 1771: the Polish–Lithuanian Commonwealth between the Kingdom of Prussia, the Russian Empire and the Habsburg Monarchy.",
     "1772, first bite: three neighbours take almost a third of the Commonwealth.",
@@ -461,7 +461,7 @@
    "tiktok": null,
    "instagram": null,
    "status": "todo",
-   "note": "Carrousel TikTok ONE CITY, MANY MAPS #2, prêt. À programmer le samedi 2 janv. (TikTok seulement). Refait le 24 déc. avec les VRAIS NOMS (califat fatimide, califat almohade, royaume de Tlemcen, régence d’Alger). 9 diapos : si celui de Constantinople (27 déc., 9 diapos aussi) est peu regardé, en garder 6 (fiche : specs/one_city_algiers.json).",
+   "note": "Carrousel TikTok ONE CITY, MANY MAPS #2, prêt. À programmer le samedi 2 janv. (TikTok seulement). Refait le 24 déc. avec les VRAIS NOMS (califat fatimide, califat almohade, royaume de Tlemcen, régence d’Alger) et sans la source sur l’image. SANS l’épingle, exprès : à comparer avec la Pologne (29 déc.), qui l’a. 9 diapos : si celui de Constantinople (27 déc., 9 diapos aussi) est peu regardé, en garder 6 (fiche : specs/one_city_algiers.json).",
    "alt": [
     "Cover: One city, seven maps. 1,000 years of borders around Algiers.",
     "Around 960, founded by Berbers: Bologhin ibn Ziri founds the city in the name of the Fatimid caliph.",
@@ -475,6 +475,17 @@
    ]
   },
   {
+   "file": "41_islands_sea_monsters_1_saint_barts.mp4",
+   "url": "https://raw.githubusercontent.com/QuentinM13/realmguessr-media/main/v/41_islands_sea_monsters_1_saint_barts.mp4",
+   "due": "2027-01-04T20:00:00+01:00",
+   "end": "follow",
+   "caption": "Saint Barts was Swedish. Sound on 🔊\n\nIn 1784, the Kingdom of France hands the island over to the Kingdom of Sweden, in exchange for trading rights in Gothenburg. Its capital is named after King Gustav III: Gustavia. In 1877 the islanders vote on going back to France: 350 yes, 1 no. The flag changes in March 1878.\n\nWhich island should we visit next? Comment one.\n\n#history #geography #maps #sverige #stbarts\n\nBorders: Cliopatria / Seshat (CC BY 4.0), simplified. Coast: GSHHG",
+   "tiktok": null,
+   "instagram": null,
+   "status": "todo",
+   "note": "ISLANDS & SEA MONSTERS #1 (nouveau concept) : l’épingle raconte, le serpent de mer s’étonne. 25,6 s. VALIDÉE par le créateur le 24 déc. (visage aux yeux simples, voix du serpent n° 1, bf_lily) ; il se méfie des voix transformées : regarder si les commentaires parlent de cette voix. Prend la place du récit du lundi 4 janv. À programmer le samedi 2 janv., TikTok ET Instagram, mention IA sur les deux (isAiGenerated: true). Vise la Suède, le Royaume-Uni et les États-Unis. Fiche : specs/duo_stbarts.json."
+  },
+  {
    "file": "40_guess_empire2_video_france1811.mp4",
    "url": "https://raw.githubusercontent.com/QuentinM13/realmguessr-media/main/v/40_guess_empire2_video_france1811.mp4",
    "due": "2027-01-07T13:00:00+01:00",
@@ -483,7 +494,7 @@
    "tiktok": null,
    "instagram": null,
    "status": "todo",
-   "note": "LABO : GUESS THE EMPIRE #2 en vidéo (24,5 s : voix A, trois indices, compte à rebours, l’épingle qui raconte). Refaite le 24 déc. : la réponse est « The First French Empire », plus « France », et Napoléon a un nouveau costume. À programmer le samedi 2 janv., TikTok ET Instagram, mention IA sur les deux (isAiGenerated: true). Avec l’épingle : seulement si le créateur a choisi le visage au pince-nez (autopilote §5) ; sinon refaire (RG_STYLE=… ou RG_GUIDE=0 devant la commande, fiche : specs/guess_france1811.json). Ne pas donner la réponse dans la légende ni dans les hashtags."
+   "note": "LABO : GUESS THE EMPIRE #2 en vidéo (24,5 s : voix A, trois indices, compte à rebours, l’épingle qui raconte). Refaite le 24 déc. avec le visage choisi par le créateur (yeux simples) et sans la source sur l’image ; la réponse est « The First French Empire ». VALIDÉE. À programmer le samedi 2 janv., TikTok ET Instagram, mention IA sur les deux (isAiGenerated: true). Ne pas donner la réponse dans la légende ni dans les hashtags. Fiche : specs/guess_france1811.json."
   }
  ],
  "buffer": {
