@@ -249,7 +249,12 @@
      "id": "b",
      "color": "#3949ab",
      "poly": "Almoravid Dynasty",
-     "label": "ALMORAVID\nEMPIRE",
+     "label": [
+      "ALMORAVID\nEMPIRE",
+      -7.6,
+      29.6,
+      30
+     ],
      "add": [
       [
        -2.2,
@@ -390,6 +395,12 @@
      3.06,
      36.75
     ]
+   ],
+   "cam": [
+    -1.0,
+    30.6,
+    4.95,
+    975
    ]
   },
   {
@@ -668,7 +679,12 @@
      "id": "f",
      "ruler": "Ottoman",
      "poly": "Ottoman Empire",
-     "label": "OTTOMAN EMPIRE",
+     "label": [
+      "OTTOMAN\nEMPIRE",
+      33.8,
+      39.0,
+      24
+     ],
      "soft": [
       [
        [
@@ -826,6 +842,12 @@
      3.06,
      36.75
     ]
+   ],
+   "cam": [
+    18.5,
+    33.8,
+    4.42,
+    985
    ]
   },
   {
@@ -1025,7 +1047,7 @@
   {
    "kind": "end",
    "title": "Which city *next?*",
-   "text": "Comment one. We’ll draw its maps.",
+   "text": "Comment one. We’ll map it.",
    "cta": "1 city + 1 date = guess who ruled it",
    "y": 1200,
    "cam": [

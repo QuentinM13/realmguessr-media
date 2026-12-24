@@ -4,17 +4,16 @@
  "series": "SWIPE THE MAP",
  "number": 1,
  "cam": [
-  23.2,
-  52.0,
-  5.95,
-  930
+  23.4,
+  51.9,
+  5.6,
+  985
  ],
  "slides": [
   {
    "kind": "cover",
    "y": 1771,
-   "title": "Swipe to make\nPoland\n*disappear.*",
-   "size": 150,
+   "title": "Swipe to make\nPoland *disappear.*",
    "hint": "Swipe",
    "washes": [
     {
@@ -32,7 +31,7 @@
       "KINGDOM OF\nPRUSSIA",
       14.829,
       52.942,
-      30
+      25
      ]
     },
     {
@@ -48,9 +47,9 @@
      ],
      "label": [
       "RUSSIAN\nEMPIRE",
-      31.503,
-      58.013,
-      40
+      30.9,
+      55.7,
+      33
      ]
     },
     {
@@ -68,7 +67,7 @@
       "HABSBURG\nMONARCHY",
       18.423,
       48.812,
-      40
+      33
      ]
     },
     {
@@ -79,7 +78,7 @@
       "POLISH–LITHUANIAN\nCOMMONWEALTH",
       24.383,
       51.465,
-      34
+      28
      ],
      "add": "Duchy of Courland"
     }
@@ -91,8 +90,9 @@
     ],
     "mood": "worried",
     "pose": "wow",
-    "size": 0.7
-   }
+    "size": 0.56
+   },
+   "size": 111
   },
   {
    "kind": "step",
@@ -117,7 +117,7 @@
       "KINGDOM OF\nPRUSSIA",
       14.829,
       53.487,
-      30
+      25
      ]
     },
     {
@@ -133,9 +133,9 @@
      ],
      "label": [
       "RUSSIAN\nEMPIRE",
-      31.048,
-      57.564,
-      40
+      30.9,
+      56.6,
+      33
      ]
     },
     {
@@ -153,7 +153,7 @@
       "HABSBURG\nMONARCHY",
       18.423,
       49.141,
-      40
+      33
      ]
     },
     {
@@ -164,7 +164,7 @@
       "POLISH–LITHUANIAN\nCOMMONWEALTH",
       24.383,
       51.465,
-      34
+      28
      ],
      "add": "Duchy of Courland"
     }
@@ -176,7 +176,7 @@
     ],
     "mood": "shock",
     "pose": "wow",
-    "size": 0.7
+    "size": 0.56
    }
   },
   {
@@ -202,7 +202,7 @@
       "KINGDOM OF\nPRUSSIA",
       16.489,
       51.691,
-      30
+      25
      ]
     },
     {
@@ -218,9 +218,9 @@
      ],
      "label": [
       "RUSSIAN\nEMPIRE",
-      31.048,
-      57.564,
-      40
+      30.9,
+      56.6,
+      33
      ]
     },
     {
@@ -238,7 +238,7 @@
       "HABSBURG\nMONARCHY",
       18.423,
       49.141,
-      40
+      33
      ]
     },
     {
@@ -247,9 +247,9 @@
      "color": "#d9a92f",
      "label": [
       "POLISH–\nLITHUANIAN\nCOMMONWEALTH",
-      23.268,
-      51.365,
-      25
+      24.3,
+      51.05,
+      21
      ],
      "add": "Duchy of Courland"
     }
@@ -261,7 +261,7 @@
     ],
     "mood": "sad",
     "pose": "shrug",
-    "size": 0.66
+    "size": 0.53
    }
   },
   {
@@ -287,7 +287,7 @@
       "KINGDOM OF\nPRUSSIA",
       15.238,
       52.695,
-      30
+      25
      ]
     },
     {
@@ -303,9 +303,9 @@
      ],
      "label": [
       "RUSSIAN\nEMPIRE",
-      31.048,
-      57.564,
-      40
+      30.9,
+      56.6,
+      33
      ]
     },
     {
@@ -323,7 +323,7 @@
       "HABSBURG\nMONARCHY",
       18.423,
       49.141,
-      40
+      33
      ]
     }
    ],
@@ -334,7 +334,7 @@
     ],
     "mood": "sad",
     "ghost": 0.42,
-    "size": 0.66
+    "size": 0.53
    }
   },
   {
@@ -360,7 +360,7 @@
       "KINGDOM OF\nPRUSSIA",
       14.829,
       53.487,
-      30
+      25
      ]
     },
     {
@@ -376,9 +376,9 @@
      ],
      "label": [
       "RUSSIAN\nEMPIRE",
-      31.048,
-      57.564,
-      40
+      30.9,
+      54.6,
+      33
      ]
     },
     {
@@ -396,7 +396,7 @@
       "AUSTRIAN\nEMPIRE",
       18.423,
       49.141,
-      40
+      33
      ]
     },
     {
@@ -412,7 +412,7 @@
      52.23
     ],
     "mood": "think",
-    "size": 0.56,
+    "size": 0.45,
     "as": "empire"
    }
   },
@@ -439,7 +439,7 @@
     ],
     "mood": "happy",
     "pose": "wow",
-    "size": 0.74
+    "size": 0.59
    }
   }
  ]

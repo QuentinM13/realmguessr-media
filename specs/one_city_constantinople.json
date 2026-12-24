@@ -1,0 +1,215 @@
+{
+ "name": "one_city_constantinople",
+ "format": "slides",
+ "series": "ONE CITY, MANY MAPS",
+ "number": 1,
+ "slides": [
+  {
+   "kind": "cover",
+   "title": "One city, *seven maps.*",
+   "text": "750 years of borders around Constantinople.",
+   "hint": "Swipe",
+   "y": 1683,
+   "washes": [
+    {
+     "id": "c",
+     "color": "#16263a",
+     "fill": "#22364f",
+     "light": 0.82,
+     "poly": "Ottoman Empire"
+    }
+   ],
+   "pins": [
+    [
+     "Constantinople",
+     28.97,
+     41.01
+    ]
+   ]
+  },
+  {
+   "kind": "answer",
+   "year": "1180",
+   "title": "*Byzantine* Empire",
+   "text": "Capital of an empire that runs from the Adriatic to Anatolia.",
+   "washes": [
+    {
+     "id": "a",
+     "ruler": "Byzantine",
+     "poly": "Byzantine Empire"
+    }
+   ],
+   "pins": [
+    [
+     "Constantinople",
+     28.97,
+     41.01
+    ]
+   ],
+   "badge": "1 / 7"
+  },
+  {
+   "kind": "answer",
+   "year": "1204",
+   "y": 1210,
+   "title": "*Latin* Empire",
+   "text": "Crusaders take the city and crown their own emperor.",
+   "washes": [
+    {
+     "id": "b",
+     "color": "#c77700",
+     "poly": "Latin Empire"
+    }
+   ],
+   "pins": [
+    [
+     "Constantinople",
+     28.97,
+     41.01
+    ]
+   ],
+   "zmax": 6.0,
+   "badge": "2 / 7"
+  },
+  {
+   "kind": "answer",
+   "year": "1300",
+   "title": "*Byzantine* again",
+   "text": "The Greeks took it back in 1261. The old empire never came back.",
+   "washes": [
+    {
+     "id": "c",
+     "ruler": "Byzantine",
+     "poly": "Byzantine Empire"
+    }
+   ],
+   "pins": [
+    [
+     "Constantinople",
+     28.97,
+     41.01
+    ]
+   ],
+   "badge": "3 / 7",
+   "cam": [
+    26.5,
+    39.35,
+    6.12,
+    945
+   ]
+  },
+  {
+   "kind": "answer",
+   "year": "1400",
+   "title": "Almost *nothing left*",
+   "text": "An emperor, a few cities, and the Ottomans all around.",
+   "washes": [
+    {
+     "id": "o",
+     "ruler": "Ottoman",
+     "poly": "Ottoman Empire",
+     "label": "OTTOMAN\nEMPIRE"
+    },
+    {
+     "id": "d",
+     "ruler": "Byzantine",
+     "poly": "Byzantine Empire"
+    }
+   ],
+   "pins": [
+    [
+     "Constantinople",
+     28.97,
+     41.01
+    ]
+   ],
+   "badge": "4 / 7"
+  },
+  {
+   "kind": "answer",
+   "year": "1453",
+   "title": "*Ottoman* Empire",
+   "text": "29 May: Mehmed II takes the city and makes it his capital.",
+   "washes": [
+    {
+     "id": "e",
+     "ruler": "Ottoman",
+     "poly": "Ottoman Empire"
+    }
+   ],
+   "pins": [
+    [
+     "Constantinople",
+     28.97,
+     41.01
+    ]
+   ],
+   "badge": "5 / 7"
+  },
+  {
+   "kind": "answer",
+   "year": "1683",
+   "title": "*Three continents*",
+   "text": "From Algiers to Baghdad, ruled from the same city.",
+   "washes": [
+    {
+     "id": "f",
+     "ruler": "Ottoman",
+     "poly": "Ottoman Empire"
+    }
+   ],
+   "pins": [
+    [
+     "Constantinople",
+     28.97,
+     41.01
+    ]
+   ],
+   "badge": "6 / 7"
+  },
+  {
+   "kind": "answer",
+   "year": "1930",
+   "title": "*Republic of Turkey*",
+   "text": "The capital is now Ankara. And the city is officially Istanbul.",
+   "washes": [
+    {
+     "id": "g",
+     "color": "#00796b",
+     "poly": "Republic of Turkey",
+     "label": "REPUBLIC OF\nTURKEY"
+    }
+   ],
+   "pins": [
+    [
+     "Istanbul",
+     28.97,
+     41.01
+    ],
+    [
+     "Ankara",
+     32.86,
+     39.93,
+     "dot",
+     {
+      "side": "r"
+     }
+    ]
+   ],
+   "badge": "7 / 7"
+  },
+  {
+   "kind": "end",
+   "title": "Which city *next?*",
+   "text": "Comment one. We’ll map it.",
+   "cta": "1 city + 1 date = guess who ruled it",
+   "y": 1683,
+   "cam": [
+    22,
+    43,
+    4.2,
+    1150
+   ]
+  }
+ ]
+}
