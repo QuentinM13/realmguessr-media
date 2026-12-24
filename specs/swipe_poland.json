@@ -28,8 +28,12 @@
       "Kingdom of Naples",
       "Free City of Danzig"
      ],
-     "label": "PRUSSIA",
-     "max_size": 42
+     "label": [
+      "KINGDOM OF\nPRUSSIA",
+      14.829,
+      52.942,
+      30
+     ]
     },
     {
      "id": "ru",
@@ -43,12 +47,11 @@
       "Free City of Danzig"
      ],
      "label": [
-      "RUSSIA",
-      30.2,
-      58.05,
-      44
-     ],
-     "max_size": 44
+      "RUSSIAN\nEMPIRE",
+      31.503,
+      58.013,
+      40
+     ]
     },
     {
      "id": "au",
@@ -61,14 +64,23 @@
       "Kingdom of Naples",
       "Free City of Danzig"
      ],
-     "label": "AUSTRIA",
-     "max_size": 44
+     "label": [
+      "HABSBURG\nMONARCHY",
+      18.423,
+      48.812,
+      40
+     ]
     },
     {
      "id": "pl",
      "poly": "Polish-Lithuanian Commonwealth",
      "color": "#d9a92f",
-     "label": "POLAND-\nLITHUANIA",
+     "label": [
+      "POLISH–LITHUANIAN\nCOMMONWEALTH",
+      24.383,
+      51.465,
+      34
+     ],
      "add": "Duchy of Courland"
     }
    ],
@@ -101,8 +113,12 @@
       "Kingdom of Naples",
       "Free City of Danzig"
      ],
-     "label": "PRUSSIA",
-     "max_size": 42
+     "label": [
+      "KINGDOM OF\nPRUSSIA",
+      14.829,
+      53.487,
+      30
+     ]
     },
     {
      "id": "ru",
@@ -116,12 +132,11 @@
       "Free City of Danzig"
      ],
      "label": [
-      "RUSSIA",
-      30.2,
-      56.9,
-      44
-     ],
-     "max_size": 44
+      "RUSSIAN\nEMPIRE",
+      31.048,
+      57.564,
+      40
+     ]
     },
     {
      "id": "au",
@@ -134,14 +149,23 @@
       "Kingdom of Naples",
       "Free City of Danzig"
      ],
-     "label": "AUSTRIA",
-     "max_size": 44
+     "label": [
+      "HABSBURG\nMONARCHY",
+      18.423,
+      49.141,
+      40
+     ]
     },
     {
      "id": "pl",
      "poly": "Polish-Lithuanian Commonwealth",
      "color": "#d9a92f",
-     "label": "POLAND-\nLITHUANIA",
+     "label": [
+      "POLISH–LITHUANIAN\nCOMMONWEALTH",
+      24.383,
+      51.465,
+      34
+     ],
      "add": "Duchy of Courland"
     }
    ],
@@ -160,7 +184,7 @@
    "year": "1793",
    "y": 1793,
    "title": "Second bite.",
-   "text": "Prussia and Russia help themselves again.",
+   "text": "Catherine the Great and the King of Prussia want more.",
    "next": "One bite to go",
    "washes": [
     {
@@ -174,8 +198,12 @@
       "Kingdom of Naples",
       "Free City of Danzig"
      ],
-     "label": "PRUSSIA",
-     "max_size": 42
+     "label": [
+      "KINGDOM OF\nPRUSSIA",
+      16.489,
+      51.691,
+      30
+     ]
     },
     {
      "id": "ru",
@@ -188,8 +216,12 @@
       "Kingdom of Naples",
       "Free City of Danzig"
      ],
-     "label": "RUSSIA",
-     "max_size": 44
+     "label": [
+      "RUSSIAN\nEMPIRE",
+      31.048,
+      57.564,
+      40
+     ]
     },
     {
      "id": "au",
@@ -202,14 +234,23 @@
       "Kingdom of Naples",
       "Free City of Danzig"
      ],
-     "label": "AUSTRIA",
-     "max_size": 44
+     "label": [
+      "HABSBURG\nMONARCHY",
+      18.423,
+      49.141,
+      40
+     ]
     },
     {
      "id": "pl",
      "poly": "Polish-Lithuanian Commonwealth",
      "color": "#d9a92f",
-     "label": "POLAND-\nLITHUANIA",
+     "label": [
+      "POLISH–\nLITHUANIAN\nCOMMONWEALTH",
+      23.268,
+      51.365,
+      25
+     ],
      "add": "Duchy of Courland"
     }
    ],
@@ -242,8 +283,12 @@
       "Kingdom of Naples",
       "Free City of Danzig"
      ],
-     "label": "PRUSSIA",
-     "max_size": 42
+     "label": [
+      "KINGDOM OF\nPRUSSIA",
+      15.238,
+      52.695,
+      30
+     ]
     },
     {
      "id": "ru",
@@ -256,8 +301,12 @@
       "Kingdom of Naples",
       "Free City of Danzig"
      ],
-     "label": "RUSSIA",
-     "max_size": 44
+     "label": [
+      "RUSSIAN\nEMPIRE",
+      31.048,
+      57.564,
+      40
+     ]
     },
     {
      "id": "au",
@@ -270,8 +319,12 @@
       "Kingdom of Naples",
       "Free City of Danzig"
      ],
-     "label": "AUSTRIA",
-     "max_size": 44
+     "label": [
+      "HABSBURG\nMONARCHY",
+      18.423,
+      49.141,
+      40
+     ]
     }
    ],
    "guide": {
@@ -289,7 +342,7 @@
    "year": "1811",
    "y": 1811,
    "title": "A small comeback.",
-   "text": "Napoleon creates a Duchy of Warsaw. It lasts eight years.",
+   "text": "Napoleon’s new Duchy of Warsaw lasts eight years.",
    "next": "Last swipe",
    "washes": [
     {
@@ -303,8 +356,12 @@
       "Kingdom of Naples",
       "Free City of Danzig"
      ],
-     "label": "PRUSSIA",
-     "max_size": 42
+     "label": [
+      "KINGDOM OF\nPRUSSIA",
+      14.829,
+      53.487,
+      30
+     ]
     },
     {
      "id": "ru",
@@ -317,8 +374,12 @@
       "Kingdom of Naples",
       "Free City of Danzig"
      ],
-     "label": "RUSSIA",
-     "max_size": 44
+     "label": [
+      "RUSSIAN\nEMPIRE",
+      31.048,
+      57.564,
+      40
+     ]
     },
     {
      "id": "au",
@@ -331,8 +392,12 @@
       "Kingdom of Naples",
       "Free City of Danzig"
      ],
-     "label": "AUSTRIA",
-     "max_size": 44
+     "label": [
+      "AUSTRIAN\nEMPIRE",
+      18.423,
+      49.141,
+      40
+     ]
     },
     {
      "id": "pl",
@@ -347,8 +412,8 @@
      52.23
     ],
     "mood": "think",
-    "hat": "bicorne",
-    "size": 0.56
+    "size": 0.56,
+    "as": "empire"
    }
   },
   {
@@ -364,7 +429,7 @@
      "id": "pl",
      "poly": "Second Polish Republic",
      "color": "#d9a92f",
-     "label": "POLAND\nIN 1922"
+     "label": "SECOND POLISH\nREPUBLIC, 1922"
     }
    ],
    "guide": {

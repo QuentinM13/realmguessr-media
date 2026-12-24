@@ -1,0 +1,396 @@
+{
+ "name": "duo_stbarts",
+ "format": "story",
+ "series": "ISLANDS & SEA MONSTERS #1",
+ "voice": {
+  "name": "af_heart",
+  "speed": 1.08,
+  "gap": 0.22
+ },
+ "guide": {
+  "size": 0.72,
+  "as": "sweden"
+ },
+ "sea": {
+  "size": 1.0
+ },
+ "hook": {
+  "city": "Caribbean",
+  "year": "1784",
+  "title": "Saint Barts was\n*Swedish.*",
+  "cam": [
+   -63.9,
+   16.9,
+   7.1,
+   7.24,
+   1050
+  ],
+  "ctx": false,
+  "lines": [
+   {
+    "say": "Saint Barts was Swedish."
+   },
+   {
+    "who": "sea",
+    "say": "Swedish? In the Caribbean?!",
+    "mood": "wow",
+    "gap": 0.02,
+    "after": "puzzled",
+    "side": "r",
+    "w": 460,
+    "look": [
+     0.6,
+     -0.5
+    ]
+   }
+  ],
+  "gap": 0.25,
+  "guide": [
+   {
+    "at": [
+     -62.833,
+     17.906
+    ],
+    "on": 0,
+    "pose": "point",
+    "look": [
+     -0.7,
+     0.6
+    ],
+    "label": "St. Barts",
+    "side": "r",
+    "size": 0.95
+   }
+  ],
+  "sea": [
+   {
+    "at": [
+     -66.35,
+     14.15
+    ],
+    "on": 0,
+    "up": 0.42,
+    "look": [
+     0.8,
+     -0.7
+    ]
+   },
+   {
+    "on": "@1-0.12",
+    "up": 1
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "text": "Louis XVI gives it to *Gustav III*, for trading rights in Gothenburg.",
+   "year": 1784,
+   "y": 1784,
+   "lines": [
+    {
+     "say": "In 1784, Louis the Sixteenth gave it to Gustav the Third, for trading rights in Gothenburg."
+    },
+    {
+     "who": "sea",
+     "say": "An island, for parking?",
+     "mood": "puzzled",
+     "gap": 0.1,
+     "tilt": 7,
+     "side": "l",
+     "w": 380,
+     "text": "An island... for parking?!"
+    }
+   ],
+   "cam": [
+    1.0,
+    54.4,
+    5.0
+   ],
+   "fly": 1.35,
+   "washes": [
+    {
+     "id": "fr",
+     "color": "#3557a8",
+     "poly": "Kingdom of France",
+     "label": [
+      "KINGDOM OF\nFRANCE",
+      2.5,
+      46.9,
+      38
+     ]
+    },
+    {
+     "id": "se",
+     "color": "#d9a92f",
+     "poly": "Kingdom of Sweden",
+     "label": [
+      "KINGDOM OF\nSWEDEN",
+      14.7,
+      65.9,
+      38
+     ]
+    }
+   ],
+   "guide": [
+    {
+     "at": [
+      2.35,
+      48.86
+     ],
+     "on": "Louis",
+     "label": "Paris",
+     "side": "l",
+     "pose": "rest",
+     "look": [
+      0,
+      0
+     ],
+     "as": "king",
+     "size": 0.72
+    },
+    {
+     "at": [
+      18.07,
+      59.33
+     ],
+     "on": "Gustav",
+     "label": "Stockholm",
+     "side": "b",
+     "pose": "hip",
+     "as": "sweden"
+    },
+    {
+     "at": [
+      11.97,
+      57.71
+     ],
+     "on": "Gothenburg",
+     "label": "Gothenburg",
+     "side": "b",
+     "pose": "point"
+    }
+   ],
+   "sea": [
+    {
+     "at": [
+      0.9,
+      55.6
+     ],
+     "on": "@1-0.4",
+     "up": 1,
+     "look": [
+      0.8,
+      -0.2
+     ],
+     "tail": 0,
+     "size": 0.8
+    }
+   ],
+   "unpin": [
+    "St. Barts"
+   ]
+  },
+  {
+   "text": "The capital is still called *Gustavia*.",
+   "cam": [
+    -62.85,
+    17.9075,
+    12.92,
+    800
+   ],
+   "fly": 1.4,
+   "unwash": [
+    "fr",
+    "se"
+   ],
+   "say": "The capital is still called, Gustavia.",
+   "guide": [
+    {
+     "at": [
+      -62.8507,
+      17.8967
+     ],
+     "on": "Gustavia",
+     "label": "Gustavia",
+     "side": "b",
+     "pose": "wow",
+     "size": 0.62
+    }
+   ],
+   "y": 1784,
+   "washes": [
+    {
+     "id": "sb",
+     "color": "#d9a92f",
+     "hand": [
+      [
+       -62.95,
+       17.85
+      ],
+      [
+       -62.74,
+       17.85
+      ],
+      [
+       -62.74,
+       17.97
+      ],
+      [
+       -62.95,
+       17.97
+      ]
+     ],
+     "label": [
+      "SAINT\nBARTHÉLEMY",
+      -62.8083,
+      17.8669,
+      36
+     ],
+     "dt": 0.35
+    }
+   ],
+   "ctx": false
+  },
+  {
+   "text": "The islanders vote on going back to France.\n*350 yes. 1 no.*",
+   "year": 1877,
+   "cam": [
+    -62.85,
+    17.9075,
+    12.97,
+    800
+   ],
+   "lines": [
+    {
+     "say": "In 1877, the islanders voted on going back to France. Three hundred and fifty said yes. One said no."
+    },
+    {
+     "who": "sea",
+     "say": "I want to meet that one!",
+     "mood": "laugh",
+     "gap": 0.06,
+     "side": "t",
+     "w": 340
+    }
+   ],
+   "guide": [
+    {
+     "on": 0.5,
+     "pose": "rest",
+     "look": [
+      -0.6,
+      0.4
+     ]
+    },
+    {
+     "on": "yes",
+     "as": "story",
+     "pose": "wow",
+     "look": [
+      0,
+      0
+     ]
+    },
+    {
+     "on": "One",
+     "pose": "point",
+     "brow": -0.5
+    }
+   ],
+   "sea": [
+    {
+     "at": [
+      -62.9139,
+      17.8548
+     ],
+     "on": 0.9,
+     "up": 1,
+     "look": [
+      0.8,
+      -0.5
+     ],
+     "size": 0.88
+    }
+   ],
+   "drift": 0.05,
+   "washes": [
+    {
+     "id": "sf",
+     "color": "#3557a8",
+     "hand": [
+      [
+       -62.95,
+       17.85
+      ],
+      [
+       -62.74,
+       17.85
+      ],
+      [
+       -62.74,
+       17.97
+      ],
+      [
+       -62.95,
+       17.97
+      ]
+     ],
+     "from": [
+      [
+       -62.8507,
+       17.8967
+      ]
+     ],
+     "label": [
+      "SAINT\nBARTHÉLEMY",
+      -62.8083,
+      17.8669,
+      36
+     ],
+     "dt": 4.6
+    }
+   ],
+   "unwash": []
+  }
+ ],
+ "end": {
+  "type": "follow",
+  "question": "Which island *next?*",
+  "sub": "Follow for the next island",
+  "lines": [
+   {
+    "say": "Which island should we visit next?"
+   },
+   {
+    "who": "sea",
+    "say": "Somewhere warm!",
+    "mood": "laugh",
+    "gap": 0.05,
+    "side": "t",
+    "w": 340
+   }
+  ],
+  "guide": [
+   {
+    "on": 0.3,
+    "pose": "wave",
+    "look": [
+     0,
+     0
+    ]
+   }
+  ],
+  "sea": [
+   {
+    "on": 0.2,
+    "up": 1
+   }
+  ]
+ },
+ "close": [
+  -63.4,
+  -62.5,
+  17.4,
+  18.4
+ ]
+}

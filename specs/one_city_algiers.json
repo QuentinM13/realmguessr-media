@@ -132,7 +132,7 @@
      "id": "a",
      "color": "#8e24aa",
      "poly": "Fatimid Caliphate",
-     "label": "FATIMIDS",
+     "label": "FATIMID\nCALIPHATE",
      "soft": [
       [
        -19,
@@ -242,14 +242,14 @@
    "kind": "answer",
    "badge": "2 / 7",
    "year": "1100",
-   "title": "The *Almoravids*",
+   "title": "The *Almoravid Empire*",
    "text": "They come from Morocco and build its Great Mosque. It is still there.",
    "washes": [
     {
      "id": "b",
      "color": "#3949ab",
      "poly": "Almoravid Dynasty",
-     "label": "ALMORAVIDS",
+     "label": "ALMORAVID\nEMPIRE",
      "add": [
       [
        -2.2,
@@ -396,14 +396,14 @@
    "kind": "answer",
    "badge": "3 / 7",
    "year": "1200",
-   "title": "The *Almohads*",
+   "title": "The *Almohad Caliphate*",
    "text": "One Berber empire, from Seville to Tunis.",
    "washes": [
     {
      "id": "d",
      "color": "#c77700",
      "poly": "Almohad Caliphate",
-     "label": "ALMOHADS",
+     "label": "ALMOHAD\nCALIPHATE",
      "soft": [
       [
        -19,
@@ -512,14 +512,14 @@
    "kind": "answer",
    "badge": "4 / 7",
    "year": "1400",
-   "title": "The *Zayyanids*",
-   "text": "Their capital is Tlemcen. Algiers is still a small port.",
+   "title": "The *Kingdom of Tlemcen*",
+   "text": "Ruled by the Zayyanids. Algiers is still a small port.",
    "washes": [
     {
      "id": "e",
      "color": "#1f7a5c",
      "poly": "Zayyanid Dynasty",
-     "label": "ZAYYANIDS",
+     "label": "KINGDOM OF\nTLEMCEN",
      "soft": [
       [
        [
@@ -661,7 +661,7 @@
    "kind": "answer",
    "badge": "5 / 7",
    "year": "1700",
-   "title": "*Ottoman* Algiers",
+   "title": "The *Regency of Algiers*",
    "text": "A corsair capital. Ottoman in name, ruled by its own deys.",
    "washes": [
     {
@@ -832,7 +832,7 @@
    "kind": "answer",
    "badge": "6 / 7",
    "year": "1860",
-   "title": "*French* rule",
+   "title": "*French Algeria*",
    "text": "France took the city in 1830. Colonisation lasted 132 years.",
    "washes": [
     {

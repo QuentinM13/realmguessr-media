@@ -180,8 +180,8 @@
     },
     {
      "on": "King",
-     "hat": "crown",
-     "pose": "wow"
+     "pose": "wow",
+     "as": "king"
     }
    ]
   },
@@ -216,9 +216,9 @@
   },
   {
    "reveal": true,
-   "text": "[France!] 130 departments, from Hamburg to Rome.",
+   "text": "[The First French Empire!] 130 departments, from Hamburg to Rome.",
    "mark": "#3557a8",
-   "say": "France! 130 departments, from Hamburg to Rome.",
+   "say": "The First French Empire! 130 departments, from Hamburg to Rome.",
    "cam": [
     8.0,
     47.9,
@@ -231,7 +231,7 @@
    "washes": [
     {
      "id": "f",
-     "ruler": "France",
+     "ruler": "First French Empire",
      "color": "#3557a8",
      "poly": "First French Empire",
      "cut": [
@@ -247,10 +247,10 @@
      "grow": 0,
      "dt": -0.6,
      "label": [
-      "FRANCE",
-      2.7,
-      46.6,
-      80
+      "FIRST FRENCH\nEMPIRE",
+      2.35,
+      46.2,
+      43
      ]
     }
    ],
@@ -261,16 +261,17 @@
       48.86
      ],
      "on": 0.35,
-     "hat": "bicorne",
      "pose": "rest",
      "look": [
       0,
       0
-     ]
+     ],
+     "as": "empire",
+     "size": 0.95
     },
     {
      "on": "130",
-     "pose": "shrug"
+     "pose": "vest"
     }
    ]
   }
@@ -287,7 +288,8 @@
     "look": [
      0.3,
      -0.4
-    ]
+    ],
+    "size": 0.64
    }
   ]
  }
