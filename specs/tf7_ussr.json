@@ -1,0 +1,85 @@
+{
+ "name": "tf7_ussr1917",
+ "format": "quiz",
+ "skin": "tf",
+ "series": "TRUE OR FALSE",
+ "number": 7,
+ "intro_d": 0,
+ "questions": [
+  {
+   "statement": "The USSR was born in *1917*.",
+   "answer": "FALSE",
+   "city": "",
+   "year": 1922,
+   "y0": 1922,
+   "cam": [
+    78,
+    60,
+    3.32
+   ],
+   "z0": 3.05,
+   "before": [
+    {
+     "id": "q0",
+     "color": "#c0272d",
+     "label": [
+      "?",
+      95,
+      62,
+      170
+     ],
+     "poly": "Union of Soviet Socialist Republics",
+     "y": 1922,
+     "ok": [
+      "Provisional Priamurye Government",
+      "nobody"
+     ]
+    }
+   ],
+   "explain": "1917 is the Revolution. The USSR came in *1922*.",
+   "washes": [
+    {
+     "id": "su",
+     "color": "#c0272d",
+     "label": [
+      "SOVIET UNION, 1922",
+      96,
+      62,
+      56
+     ],
+     "grow": 0,
+     "poly": "Union of Soviet Socialist Republics",
+     "y": 1922,
+     "ok": [
+      "Provisional Priamurye Government",
+      "nobody"
+     ]
+    }
+   ],
+   "cam2": [
+    96,
+    66,
+    3.2
+   ]
+  }
+ ],
+ "end": {
+  "type": "game",
+  "question": "What did you say:\n*1917 or 1922?*",
+  "sub": "One number in the comments ⬇",
+  "city": "Vyborg",
+  "year": "1930",
+  "mode": "Classic",
+  "cam": [
+   40,
+   57,
+   3.9,
+   1000
+  ],
+  "phone_cam": [
+   28.75,
+   60.71,
+   5.4
+  ]
+ }
+}

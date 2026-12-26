@@ -1,0 +1,230 @@
+{
+ "name": "quiz8_spain",
+ "look": "cards",
+ "format": "quiz",
+ "skin": "quiz",
+ "series": "QUIZ EXPRESS",
+ "number": 8,
+ "hint": "Who ruled it? Hint: it’s never “Spain”.",
+ "questions": [
+  {
+   "city": "Seville",
+   "year": 1200,
+   "cam": [
+    -5.98,
+    37.39,
+    5.6
+   ],
+   "options": [
+    "Kingdom of Castile",
+    "Almohad Caliphate",
+    "Kingdom of Portugal",
+    "Caliphate of Córdoba"
+   ],
+   "answer": "Almohad Caliphate",
+   "explain": "Its Giralda tower was their *minaret*.",
+   "color": "#1f7a5c",
+   "washes": [
+    {
+     "id": "alm",
+     "color": "#1f7a5c",
+     "poly": "Almohad Caliphate",
+     "soft": [
+      [
+       -12,
+       31.3
+      ],
+      [
+       -9.5,
+       30.2
+      ],
+      [
+       -7,
+       30.6
+      ],
+      [
+       -4.5,
+       31.6
+      ],
+      [
+       -2.6,
+       33.0
+      ],
+      [
+       1,
+       33.4
+      ],
+      [
+       5,
+       33.6
+      ],
+      [
+       9,
+       32.4
+      ],
+      [
+       12,
+       31.6
+      ],
+      [
+       16,
+       30.4
+      ],
+      [
+       17,
+       26
+      ],
+      [
+       -12,
+       25
+      ]
+     ],
+     "from": [
+      [
+       -7.99,
+       31.63
+      ]
+     ],
+     "label": "ALMOHAD\nCALIPHATE"
+    }
+   ]
+  },
+  {
+   "city": "Toledo",
+   "year": 1000,
+   "cam": [
+    -4.02,
+    39.86,
+    5.7
+   ],
+   "options": [
+    "Visigothic Kingdom",
+    "Kingdom of León",
+    "Caliphate of Córdoba",
+    "Fatimid Caliphate"
+   ],
+   "answer": "Caliphate of Córdoba",
+   "explain": "Castile only took it in *1085*.",
+   "color": "#2e8b57",
+   "washes": [
+    {
+     "id": "cor",
+     "color": "#2e8b57",
+     "poly": "Caliphate of Córdoba",
+     "ok": [
+      "Emirate of Nekor"
+     ],
+     "from": [
+      [
+       -4.78,
+       37.88
+      ]
+     ],
+     "label": "CALIPHATE\nOF CÓRDOBA"
+    }
+   ]
+  },
+  {
+   "city": "Gibraltar",
+   "year": 1350,
+   "y": 1340,
+   "cam": [
+    -5.35,
+    36.14,
+    5.9
+   ],
+   "options": [
+    "Crown of Castile",
+    "Kingdom of Portugal",
+    "Marinid Sultanate",
+    "Crown of Aragon"
+   ],
+   "answer": "Marinid Sultanate",
+   "explain": "Castile’s king died besieging it, of *plague*.",
+   "color": "#8a5a1f",
+   "washes": [
+    {
+     "id": "mar",
+     "color": "#a8641f",
+     "poly": "Marinid Sultanate",
+     "soft": [
+      [
+       -12,
+       31.3
+      ],
+      [
+       -9.5,
+       30.2
+      ],
+      [
+       -7,
+       30.6
+      ],
+      [
+       -4.5,
+       31.6
+      ],
+      [
+       -2.6,
+       33.0
+      ],
+      [
+       1,
+       33.4
+      ],
+      [
+       5,
+       33.6
+      ],
+      [
+       9,
+       32.4
+      ],
+      [
+       12,
+       31.6
+      ],
+      [
+       16,
+       30.4
+      ],
+      [
+       17,
+       26
+      ],
+      [
+       -12,
+       25
+      ]
+     ],
+     "from": [
+      [
+       -5.0,
+       34.03
+      ]
+     ],
+     "label": "MARINID\nSULTANATE"
+    }
+   ]
+  }
+ ],
+ "end": {
+  "type": "game",
+  "question": "Which one fooled you?\n*1, 2 or 3?*",
+  "sub": "One number in the comments ⬇",
+  "city": "Palma",
+  "year": "1300",
+  "mode": "Classic",
+  "cam": [
+   -3,
+   38,
+   4.6,
+   1000
+  ],
+  "phone_cam": [
+   2.65,
+   39.57,
+   5.6
+  ]
+ }
+}

@@ -424,9 +424,9 @@
    "due": "2026-12-28T20:00:00+01:00",
    "end": "follow",
    "caption": "This siege lasted 8 years. Would you surrender, or hold out? One word. 👇\n\nIn May 1299, the Marinid sultan Abu Yaqub reached Tlemcen. The city held, so his camp grew into a city of its own, al-Mansura, with a palace, a mosque and baths. In May 1307 he was murdered there, and the siege was over. (Thirty years later the Marinids came back, and that time they got in.)\n\nTomorrow: Spain before Spain, in 3 questions. Follow so you don’t miss it.\n\n#history #geography #maps #tlemcen #algeria\n\nBorders: Cliopatria / Seshat (CC BY 4.0), simplified. City walls: approximate",
-   "tiktok": null,
-   "instagram": null,
-   "status": "todo",
+   "tiktok": "6b2f283b73b72b98a4ee26e0",
+   "instagram": "6b2f283b1190b2fe84d7a3c0",
+   "status": "scheduled",
    "note": "WAIT, WHAT? raconté par la voix A et l’épingle (28,3 s). Mention IA sur les deux réseaux. Nouveau : zoom jusqu’aux remparts des deux villes et petits dessins sur la carte (moteur v6.1). Question à deux camps dès la 2e seconde (décision du bilan 3). Fiche : specs/tlemcen_siege.json."
   },
   {
@@ -472,6 +472,17 @@
    ]
   },
   {
+   "file": "44_tue_quiz_express_8_spain.mp4",
+   "url": "https://raw.githubusercontent.com/QuentinM13/realmguessr-media/main/v/44_tue_quiz_express_8_spain.mp4",
+   "due": "2026-12-29T20:00:00+01:00",
+   "end": "game",
+   "caption": "Spain before Spain: 3 cities, 3 rulers. Hint: it’s never “Spain”. Which one fooled you: 1, 2 or 3?\n\nFor centuries, these cities were ruled from Córdoba, from Marrakesh and from Fez.\n\n1 city + 1 date = guess who ruled it → realmguessr.com\n\n#history #geography #maps #spain #españa\n\nAnswers: Seville 1200 → Almohad Caliphate · Toledo 1000 → Caliphate of Córdoba · Gibraltar 1350 → Marinid Sultanate\n\nBorders: Cliopatria / Seshat (CC BY 4.0), simplified",
+   "tiktok": null,
+   "instagram": null,
+   "status": "todo",
+   "note": "QUIZ EXPRESS #8, écran du jeu (point de comparaison avec le quiz sans encadrés du 5 janv.). Aucune réponse ne contient le nom de sa ville (critique de @thessaloniceus). Fiche : specs/quiz8_spain.json."
+  },
+  {
    "file": "36b_thu_ask_the_map_2_ottomans_named.mp4",
    "url": "https://raw.githubusercontent.com/QuentinM13/realmguessr-media/main/v/36b_thu_ask_the_map_2_ottomans_named.mp4",
    "due": "2026-12-31T13:00:00+01:00",
@@ -481,6 +492,17 @@
    "instagram": "6b2b137826d3a0dbe54fab00",
    "status": "scheduled",
    "note": "LABO : ASK THE MAP #2, les frontières ottomanes année par année (vrai commentaire « Ottomans? »). Refaite le 23 déc. dans la nuit : pseudo de la personne (@ecggg31, demande du créateur), doré et bleu foncé, première image plus forte (« 600 years in 22 seconds. »). Même date, même légende. Fiche : specs/ask_the_map_2_ottomans.json."
+  },
+  {
+   "file": "46_thu_true_or_false_7_ussr.mp4",
+   "url": "https://raw.githubusercontent.com/QuentinM13/realmguessr-media/main/v/46_thu_true_or_false_7_ussr.mp4",
+   "due": "2026-12-31T20:00:00+01:00",
+   "end": "game",
+   "caption": "The USSR was born in 1917. True or false? One number in the comments: 1917 or 1922?\n\n1 city + 1 date = guess who ruled it → realmguessr.com\n\n#history #geography #maps #ussr #truefalse\n\nAnswer: false. 1917 is the year of the Russian Revolution. The Soviet Union was founded on 30 December 1922, and dissolved on 26 December 1991.\n\nBorders: Cliopatria / Seshat (CC BY 4.0), simplified",
+   "tiktok": null,
+   "instagram": null,
+   "status": "todo",
+   "note": "TRUE OR FALSE #7 (15 s), sans encadrés : premier vrai ou faux avec une grande forme colorée dès la première image. Fiche : specs/tf7_ussr.json."
   },
   {
    "file": "38d_algiers_slide1-9.jpg",
