@@ -483,6 +483,17 @@
    "note": "QUIZ EXPRESS #8, écran du jeu (point de comparaison avec le quiz sans encadrés du 5 janv.). Aucune réponse ne contient le nom de sa ville (critique de @thessaloniceus). Fiche : specs/quiz8_spain.json."
   },
   {
+   "file": "45_wed_who_left_ussr_last.mp4",
+   "url": "https://raw.githubusercontent.com/QuentinM13/realmguessr-media/main/v/45_wed_who_left_ussr_last.mp4",
+   "due": "2026-12-30T20:00:00+01:00",
+   "end": "follow",
+   "caption": "Who left the USSR last? Write your guess before the map tells you. 🗺️\n\nThe Soviet Union was founded on 30 December 1922, 104 years ago today. Lithuania walked out first, on 11 March 1990. By November 1991, only two republics were left inside.\n\nFollow for more maps gone mad.\n\n#history #geography #maps #ussr #sovietunion\n\nBorders: Cliopatria / Seshat (CC BY 4.0), simplified",
+   "tiktok": null,
+   "instagram": null,
+   "status": "todo",
+   "note": "MAPS GONE MAD sans voix ni personnage (31 s). Même mécanique que Grenade (vendredi, avec la voix) : la comparaison de la semaine. La réponse (le Kazakhstan) n’est ni dans la légende ni dans les hashtags. Carte corrigée : la base range la Tchécoslovaquie dans l’URSS. Fiche : specs/who_left_ussr_last.json."
+  },
+  {
    "file": "36b_thu_ask_the_map_2_ottomans_named.mp4",
    "url": "https://raw.githubusercontent.com/QuentinM13/realmguessr-media/main/v/36b_thu_ask_the_map_2_ottomans_named.mp4",
    "due": "2026-12-31T13:00:00+01:00",
@@ -510,10 +521,21 @@
    "due": "2027-01-01T20:00:00+01:00",
    "end": "article",
    "caption": "Toledo, Seville or Granada: which city fell last? Happy New Year! 🎉\n\nOn 2 January 1492, its last ruler rode out and handed over the keys. A sailor in the crowd wrote about it in his journal. You know his name.\n\nHow to guess who ruled a city in Muslim Spain: realmguessr.com/articles/al-andalus-711-1492\n\n#history #geography #maps #alandalus #españa\n\nBorders: Cliopatria / Seshat (CC BY 4.0), simplified",
+   "tiktok": "6b2f2e591190b2fe84d97be7",
+   "instagram": "6b2f2e591190b2fe84d97bea",
+   "status": "scheduled",
+   "note": "Vidéo de l’article du 1er janv., voix A et épingle (27 s). Mention IA sur les deux réseaux. Prototype de LAST CITY STANDING. Source pour Christophe Colomb : le prologue de son journal (« I saw the royal banners […] and I saw the Moorish king come out at the gate »). Fiche : specs/granada_1492.json."
+  },
+  {
+   "file": "48_sat_hardest7_kirkwall.mp4",
+   "url": "https://raw.githubusercontent.com/QuentinM13/realmguessr-media/main/v/48_sat_hardest7_kirkwall.mp4",
+   "due": "2027-01-02T20:00:00+01:00",
+   "end": "follow",
+   "caption": "Kirkwall, 1200. Who ruled it? One of the hardest questions in RealmGuessr.\n\nDid you get it? Yes or no. Follow for next Saturday’s question.\n\n#history #geography #maps #orkney #scotland\n\nAnswer: the Kingdom of Norway. In 1468, King Christian I pledged Orkney to pay for his daughter’s wedding to the King of Scots. The money never came, and Scotland annexed the islands in 1472. Should they go back?\n\nBorders: Cliopatria / Seshat (CC BY 4.0), simplified",
    "tiktok": null,
    "instagram": null,
    "status": "todo",
-   "note": "Vidéo de l’article du 1er janv., voix A et épingle (27 s). Mention IA sur les deux réseaux. Prototype de LAST CITY STANDING. Source pour Christophe Colomb : le prologue de son journal (« I saw the royal banners […] and I saw the Moorish king come out at the gate »). Fiche : specs/granada_1492.json."
+   "note": "THE HARDEST QUESTION #7, à programmer le samedi 2 janv. Kirkwall au lieu de Salzbourg (la réponse contenait le nom de la ville). Le serpent de mer caché passe vers la 8e seconde : NE JAMAIS en parler dans la légende ; si quelqu’un le voit, lui répondre. Fiche : specs/hardest7_kirkwall.json."
   },
   {
    "file": "38d_algiers_slide1-9.jpg",

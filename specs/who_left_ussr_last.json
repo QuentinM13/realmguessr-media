@@ -1,0 +1,945 @@
+{
+ "name": "ussr_last",
+ "format": "story",
+ "series": "MAPS GONE MAD",
+ "ctx": 1991,
+ "hook": {
+  "city": "Soviet Union",
+  "year": "1990",
+  "y": 1991,
+  "title": "Who left\nthe USSR *last?*",
+  "cam": [
+   94,
+   66.3,
+   3.2,
+   3.27,
+   1030
+  ],
+  "d": 2.5,
+  "washes": [
+   {
+    "id": "su",
+    "color": "#c0272d",
+    "label": [
+     "SOVIET UNION",
+     96,
+     62.2,
+     68
+    ],
+    "poly": "Union of Soviet Socialist Republics",
+    "y": 1991,
+    "add": [
+     "Republic of Lithuania"
+    ],
+    "cut": [
+     [
+      [
+       11.5,
+       47.4
+      ],
+      [
+       22.1,
+       47.4
+      ],
+      [
+       22.15,
+       48.4
+      ],
+      [
+       22.56,
+       49.08
+      ],
+      [
+       22.4,
+       49.5
+      ],
+      [
+       18.5,
+       51.6
+      ],
+      [
+       11.5,
+       51.6
+      ]
+     ]
+    ],
+    "ok": [
+     "nobody"
+    ]
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "text": "*Lithuania* goes first, in March 1990.",
+   "year": 1990,
+   "y": 1991,
+   "cam": [
+    27,
+    54.8,
+    4.95,
+    850
+   ],
+   "fly": 1.3,
+   "washes": [
+    {
+     "id": "LT",
+     "color": "#3f8f4f",
+     "y": 1992,
+     "grow": 0.4,
+     "dt": 0.6,
+     "ok": [
+      "nobody"
+     ],
+     "poly": "Republic of Lithuania",
+     "label": [
+      "LITHUANIA",
+      15.4,
+      55.2,
+      42
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Then a *rush* for the exit: Latvia, Estonia, Georgia, Ukraine…",
+   "year": 1991,
+   "y": 1991,
+   "cam": [
+    33,
+    51.6,
+    4.5,
+    840
+   ],
+   "d": 4.1,
+   "washes": [
+    {
+     "id": "LV",
+     "color": "#8a2846",
+     "y": 1992,
+     "grow": 0.4,
+     "dt": 0.3,
+     "ok": [
+      "nobody"
+     ],
+     "poly": "Republic of Latvia",
+     "label": [
+      "LATVIA",
+      17.2,
+      57.4,
+      40
+     ]
+    },
+    {
+     "id": "EE",
+     "color": "#2f6fb5",
+     "y": 1992,
+     "grow": 0.4,
+     "dt": 0.6,
+     "ok": [
+      "nobody"
+     ],
+     "poly": "Republic of Estonia",
+     "label": [
+      "ESTONIA",
+      16.6,
+      60.2,
+      40
+     ]
+    },
+    {
+     "id": "GE",
+     "color": "#b8502f",
+     "y": 1992,
+     "grow": 0.4,
+     "dt": 0.9,
+     "ok": [
+      "nobody"
+     ],
+     "poly": "Georgia",
+     "add": [
+      {
+       "poly": "Russian-occupied territories",
+       "in": [
+        [
+         43.5,
+         42.1
+        ],
+        [
+         44.7,
+         42.1
+        ],
+        [
+         44.7,
+         42.9
+        ],
+        [
+         43.5,
+         42.9
+        ]
+       ]
+      }
+     ],
+     "label": [
+      "GEORGIA",
+      35.6,
+      43.0,
+      40
+     ]
+    },
+    {
+     "id": "UA",
+     "color": "#2f62b5",
+     "y": 1992,
+     "grow": 0.4,
+     "dt": 1.3,
+     "ok": [
+      "nobody"
+     ],
+     "poly": "Ukraine",
+     "label": [
+      "UKRAINE",
+      31.2,
+      49.0,
+      46
+     ]
+    },
+    {
+     "id": "BY",
+     "color": "#4f9a4a",
+     "y": 1992,
+     "grow": 0.4,
+     "dt": 1.7,
+     "ok": [
+      "nobody"
+     ],
+     "poly": "Republic of Belarus",
+     "label": [
+      "BELARUS",
+      27.6,
+      53.4,
+      36
+     ]
+    },
+    {
+     "id": "MD",
+     "color": "#c98a1a",
+     "y": 1992,
+     "grow": 0.4,
+     "dt": 2.0,
+     "ok": [
+      "nobody"
+     ],
+     "poly": "Republic of Moldova",
+     "add": [
+      {
+       "poly": "Russian-occupied territories",
+       "in": [
+        [
+         28.0,
+         45.3
+        ],
+        [
+         30.2,
+         45.3
+        ],
+        [
+         30.2,
+         48.4
+        ],
+        [
+         28.0,
+         48.4
+        ]
+       ]
+      }
+     ],
+     "label": [
+      "MOLDOVA",
+      22.2,
+      46.6,
+      36
+     ]
+    }
+   ]
+  },
+  {
+   "text": "By November 1991, only *two* are left inside.",
+   "year": 1991,
+   "y": 1991,
+   "cam": [
+    61.5,
+    43.6,
+    4.5,
+    820
+   ],
+   "d": 4.0,
+   "washes": [
+    {
+     "id": "KG",
+     "color": "#a8432f",
+     "y": 1992,
+     "grow": 0.4,
+     "dt": 0.1,
+     "ok": [
+      "nobody"
+     ],
+     "poly": "Kyrgyzstan",
+     "label": [
+      "KYRGYZSTAN",
+      80.4,
+      39.5,
+      30
+     ]
+    },
+    {
+     "id": "UZ",
+     "color": "#2a86a8",
+     "y": 1992,
+     "grow": 0.4,
+     "dt": 0.4,
+     "ok": [
+      "nobody"
+     ],
+     "poly": "Republic of Uzbekistan",
+     "label": [
+      "UZBEKISTAN",
+      62.9,
+      42.3,
+      36
+     ]
+    },
+    {
+     "id": "TJ",
+     "color": "#7a5aa8",
+     "y": 1992,
+     "grow": 0.4,
+     "dt": 0.7,
+     "ok": [
+      "nobody"
+     ],
+     "poly": "Republic of Tajikistan",
+     "label": [
+      "TAJIKISTAN",
+      77.0,
+      36.4,
+      30
+     ]
+    },
+    {
+     "id": "AM",
+     "color": "#d0782a",
+     "y": 1992,
+     "grow": 0.4,
+     "dt": 0.95,
+     "ok": [
+      "nobody"
+     ],
+     "poly": "Republic of Armenia",
+     "cut": [
+      [
+       [
+        45.62,
+        40.35
+       ],
+       [
+        46.0,
+        40.0
+       ],
+       [
+        45.95,
+        39.72
+       ],
+       [
+        46.35,
+        39.62
+       ],
+       [
+        46.52,
+        39.45
+       ],
+       [
+        46.5,
+        38.8
+       ],
+       [
+        48.2,
+        39.2
+       ],
+       [
+        48.2,
+        40.6
+       ],
+       [
+        46.2,
+        40.6
+       ]
+      ]
+     ],
+     "label": [
+      "ARMENIA",
+      41.9,
+      38.7,
+      34
+     ]
+    },
+    {
+     "id": "AZ",
+     "color": "#2f8f8a",
+     "y": 1992,
+     "grow": 0.4,
+     "dt": 1.2,
+     "ok": [
+      "nobody"
+     ],
+     "poly": "Republic of Azerbaijan",
+     "add": [
+      {
+       "poly": "Republic of Armenia",
+       "in": [
+        [
+         45.62,
+         40.35
+        ],
+        [
+         46.0,
+         40.0
+        ],
+        [
+         45.95,
+         39.72
+        ],
+        [
+         46.35,
+         39.62
+        ],
+        [
+         46.52,
+         39.45
+        ],
+        [
+         46.5,
+         38.8
+        ],
+        [
+         48.2,
+         39.2
+        ],
+        [
+         48.2,
+         40.6
+        ],
+        [
+         46.2,
+         40.6
+        ]
+       ]
+      }
+     ],
+     "label": [
+      "AZERBAIJAN",
+      49.8,
+      36.2,
+      32
+     ]
+    },
+    {
+     "id": "TM",
+     "color": "#4a8a3a",
+     "y": 1992,
+     "grow": 0.4,
+     "dt": 1.45,
+     "ok": [
+      "nobody"
+     ],
+     "poly": "Turkmenistan",
+     "label": [
+      "TURKMENISTAN",
+      59.4,
+      38.7,
+      30
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "Your guess?",
+   "text": "Who leaves last: *Russia* or *Kazakhstan?*",
+   "year": 1991,
+   "y": 1992,
+   "ctx": 1991,
+   "cam": [
+    94,
+    62.5,
+    3.3,
+    840
+   ],
+   "unwash": [
+    "su",
+    "LT",
+    "LV",
+    "EE",
+    "GE",
+    "UA",
+    "BY",
+    "MD",
+    "KG",
+    "UZ",
+    "TJ",
+    "AM",
+    "AZ",
+    "TM"
+   ],
+   "d": 3.4,
+   "washes": [
+    {
+     "id": "r1",
+     "color": "#c0272d",
+     "label": [
+      "RUSSIA",
+      100,
+      63,
+      66
+     ],
+     "grow": 0,
+     "dt": -0.6,
+     "poly": "Russian Federation",
+     "add": [
+      "Chechen Republic"
+     ],
+     "y": 1992,
+     "ok": [
+      "nobody"
+     ]
+    },
+    {
+     "id": "k1",
+     "color": "#c0272d",
+     "poly": "Kazakhstan",
+     "y": 1992,
+     "label": [
+      "KAZAKHSTAN",
+      67.3,
+      48.6,
+      40
+     ],
+     "grow": 0,
+     "dt": -0.6,
+     "ok": [
+      "nobody"
+     ]
+    },
+    {
+     "id": "LTb",
+     "color": "#3f8f4f",
+     "y": 1992,
+     "grow": 0,
+     "dt": -0.6,
+     "ok": [
+      "nobody"
+     ],
+     "poly": "Republic of Lithuania"
+    },
+    {
+     "id": "LVb",
+     "color": "#8a2846",
+     "y": 1992,
+     "grow": 0,
+     "dt": -0.6,
+     "ok": [
+      "nobody"
+     ],
+     "poly": "Republic of Latvia"
+    },
+    {
+     "id": "EEb",
+     "color": "#2f6fb5",
+     "y": 1992,
+     "grow": 0,
+     "dt": -0.6,
+     "ok": [
+      "nobody"
+     ],
+     "poly": "Republic of Estonia"
+    },
+    {
+     "id": "GEb",
+     "color": "#b8502f",
+     "y": 1992,
+     "grow": 0,
+     "dt": -0.6,
+     "ok": [
+      "nobody"
+     ],
+     "poly": "Georgia",
+     "add": [
+      {
+       "poly": "Russian-occupied territories",
+       "in": [
+        [
+         43.5,
+         42.1
+        ],
+        [
+         44.7,
+         42.1
+        ],
+        [
+         44.7,
+         42.9
+        ],
+        [
+         43.5,
+         42.9
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "UAb",
+     "color": "#2f62b5",
+     "y": 1992,
+     "grow": 0,
+     "dt": -0.6,
+     "ok": [
+      "nobody"
+     ],
+     "poly": "Ukraine"
+    },
+    {
+     "id": "BYb",
+     "color": "#4f9a4a",
+     "y": 1992,
+     "grow": 0,
+     "dt": -0.6,
+     "ok": [
+      "nobody"
+     ],
+     "poly": "Republic of Belarus"
+    },
+    {
+     "id": "MDb",
+     "color": "#c98a1a",
+     "y": 1992,
+     "grow": 0,
+     "dt": -0.6,
+     "ok": [
+      "nobody"
+     ],
+     "poly": "Republic of Moldova",
+     "add": [
+      {
+       "poly": "Russian-occupied territories",
+       "in": [
+        [
+         28.0,
+         45.3
+        ],
+        [
+         30.2,
+         45.3
+        ],
+        [
+         30.2,
+         48.4
+        ],
+        [
+         28.0,
+         48.4
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "KGb",
+     "color": "#a8432f",
+     "y": 1992,
+     "grow": 0,
+     "dt": -0.6,
+     "ok": [
+      "nobody"
+     ],
+     "poly": "Kyrgyzstan"
+    },
+    {
+     "id": "UZb",
+     "color": "#2a86a8",
+     "y": 1992,
+     "grow": 0,
+     "dt": -0.6,
+     "ok": [
+      "nobody"
+     ],
+     "poly": "Republic of Uzbekistan"
+    },
+    {
+     "id": "TJb",
+     "color": "#7a5aa8",
+     "y": 1992,
+     "grow": 0,
+     "dt": -0.6,
+     "ok": [
+      "nobody"
+     ],
+     "poly": "Republic of Tajikistan"
+    },
+    {
+     "id": "AMb",
+     "color": "#d0782a",
+     "y": 1992,
+     "grow": 0,
+     "dt": -0.6,
+     "ok": [
+      "nobody"
+     ],
+     "poly": "Republic of Armenia",
+     "cut": [
+      [
+       [
+        45.62,
+        40.35
+       ],
+       [
+        46.0,
+        40.0
+       ],
+       [
+        45.95,
+        39.72
+       ],
+       [
+        46.35,
+        39.62
+       ],
+       [
+        46.52,
+        39.45
+       ],
+       [
+        46.5,
+        38.8
+       ],
+       [
+        48.2,
+        39.2
+       ],
+       [
+        48.2,
+        40.6
+       ],
+       [
+        46.2,
+        40.6
+       ]
+      ]
+     ]
+    },
+    {
+     "id": "AZb",
+     "color": "#2f8f8a",
+     "y": 1992,
+     "grow": 0,
+     "dt": -0.6,
+     "ok": [
+      "nobody"
+     ],
+     "poly": "Republic of Azerbaijan",
+     "add": [
+      {
+       "poly": "Republic of Armenia",
+       "in": [
+        [
+         45.62,
+         40.35
+        ],
+        [
+         46.0,
+         40.0
+        ],
+        [
+         45.95,
+         39.72
+        ],
+        [
+         46.35,
+         39.62
+        ],
+        [
+         46.52,
+         39.45
+        ],
+        [
+         46.5,
+         38.8
+        ],
+        [
+         48.2,
+         39.2
+        ],
+        [
+         48.2,
+         40.6
+        ],
+        [
+         46.2,
+         40.6
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "TMb",
+     "color": "#4a8a3a",
+     "y": 1992,
+     "grow": 0,
+     "dt": -0.6,
+     "ok": [
+      "nobody"
+     ],
+     "poly": "Turkmenistan"
+    }
+   ],
+   "count": {
+    "n": 3,
+    "at": [
+     104,
+     53.5
+    ],
+    "step": 0.64
+   }
+  },
+  {
+   "reveal": true,
+   "text": "12 December: Russia leaves. So the USSR is now… *Kazakhstan.*",
+   "year": 1991,
+   "y": 1992,
+   "ctx": 1991,
+   "cam": [
+    69,
+    50.2,
+    4.05,
+    800
+   ],
+   "unwash": [
+    "r1",
+    "k1"
+   ],
+   "d": 4.4,
+   "washes": [
+    {
+     "id": "k2",
+     "color": "#c0272d",
+     "poly": "Kazakhstan",
+     "y": 1992,
+     "grow": 0,
+     "dt": -0.6,
+     "ok": [
+      "nobody"
+     ]
+    },
+    {
+     "id": "RU",
+     "color": "#4a5f8f",
+     "label": [
+      "RUSSIA",
+      86,
+      61,
+      62
+     ],
+     "grow": 0.9,
+     "dt": -0.3,
+     "from": [
+      [
+       37.6,
+       55.75
+      ]
+     ],
+     "poly": "Russian Federation",
+     "add": [
+      "Chechen Republic"
+     ],
+     "y": 1992,
+     "ok": [
+      "nobody"
+     ]
+    }
+   ],
+   "big": {
+    "text": "USSR",
+    "at": [
+     67.3,
+     48.3
+    ],
+    "on": 2.3,
+    "size": 165
+   }
+  },
+  {
+   "text": "On paper, for *4 days*. Then Kazakhstan left too.",
+   "year": 1991,
+   "y": 1992,
+   "ctx": 1991,
+   "cam": [
+    68,
+    49.3,
+    4.2,
+    800
+   ],
+   "unbig": 1.7,
+   "d": 4.0,
+   "washes": [
+    {
+     "id": "KZ",
+     "color": "#1fa3b8",
+     "poly": "Kazakhstan",
+     "y": 1992,
+     "label": [
+      "KAZAKHSTAN",
+      67.3,
+      48.4,
+      52
+     ],
+     "grow": 0.8,
+     "dt": 1.25,
+     "ok": [
+      "nobody"
+     ]
+    }
+   ]
+  }
+ ],
+ "end": {
+  "type": "follow",
+  "question": "Did you say *Russia?*\nBe honest.",
+  "sub": "Follow for more maps gone mad",
+  "cam": [
+   94,
+   62.5,
+   3.3,
+   830
+  ],
+  "unwash": [
+   "k2",
+   "KZ"
+  ],
+  "washes": [
+   {
+    "id": "KZe",
+    "color": "#1fa3b8",
+    "poly": "Kazakhstan",
+    "y": 1992,
+    "label": [
+     "KAZAKHSTAN",
+     67.3,
+     48.6,
+     38
+    ],
+    "grow": 0,
+    "dt": -0.4
+   }
+  ]
+ }
+}

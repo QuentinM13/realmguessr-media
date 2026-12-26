@@ -1,0 +1,92 @@
+{
+ "name": "hardest7_kirkwall1200",
+ "format": "quiz",
+ "skin": "hardest",
+ "series": "THE HARDEST QUESTION",
+ "number": 7,
+ "questions": [
+  {
+   "city": "Kirkwall",
+   "year": 1200,
+   "cam": [
+    -2.96,
+    58.98,
+    5.75
+   ],
+   "z0": 5.0,
+   "timer": 12,
+   "options": [
+    "Kingdom of Scotland",
+    "Kingdom of England",
+    "Kingdom of Norway",
+    "Kingdom of Denmark"
+   ],
+   "answer": "Kingdom of Norway",
+   "explain": "Pawned for a royal dowry in *1468*. Never repaid.",
+   "washes": [
+    {
+     "id": "n",
+     "color": "#2e8b57",
+     "poly": "Old Kingdom of Norway",
+     "cut": [
+      [
+       [
+        -5.6,
+        57.2
+       ],
+       [
+        -2.6,
+        57.2
+       ],
+       [
+        -2.9,
+        58.7
+       ],
+       [
+        -5.6,
+        58.72
+       ]
+      ]
+     ],
+     "from": [
+      [
+       5.32,
+       60.39
+      ]
+     ],
+     "label": [
+      "KINGDOM OF\nNORWAY",
+      -1.2,
+      63.0,
+      50
+     ]
+    }
+   ],
+   "cam2": [
+    2.6,
+    60.0,
+    5.15
+   ]
+  }
+ ],
+ "egg": {
+  "at": [
+   1.5,
+   58.45
+  ],
+  "t": 7.4,
+  "d": 2.6,
+  "size": 185
+ },
+ "end": {
+  "type": "follow",
+  "question": "Give Orkney\nback to *Norway?*\nYes or no",
+  "sub": "Follow for next Saturday’s question",
+  "cam": [
+   2.6,
+   61.0,
+   5.0,
+   1000
+  ]
+ }
+}
