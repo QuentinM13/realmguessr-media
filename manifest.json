@@ -505,15 +505,15 @@
    "note": "LABO : ASK THE MAP #2, les frontières ottomanes année par année (vrai commentaire « Ottomans? »). Refaite le 23 déc. dans la nuit : pseudo de la personne (@ecggg31, demande du créateur), doré et bleu foncé, première image plus forte (« 600 years in 22 seconds. »). Même date, même légende. Fiche : specs/ask_the_map_2_ottomans.json."
   },
   {
-   "file": "46_thu_true_or_false_7_ussr.mp4",
-   "url": "https://raw.githubusercontent.com/QuentinM13/realmguessr-media/main/v/46_thu_true_or_false_7_ussr.mp4",
+   "file": "46b_thu_true_or_false_7_ussr.mp4",
+   "url": "https://raw.githubusercontent.com/QuentinM13/realmguessr-media/main/v/46b_thu_true_or_false_7_ussr.mp4",
    "due": "2026-12-31T20:00:00+01:00",
    "end": "game",
    "caption": "The USSR was born in 1917. True or false? One number in the comments: 1917 or 1922?\n\n1 city + 1 date = guess who ruled it → realmguessr.com\n\n#history #geography #maps #ussr #truefalse\n\nAnswer: false. 1917 is the year of the Russian Revolution. The Soviet Union was founded on 30 December 1922, and dissolved on 26 December 1991.\n\nBorders: Cliopatria / Seshat (CC BY 4.0), simplified",
    "tiktok": "6b2f2a8b73b72b98a4eed90c",
    "instagram": "6b2f2a8b2b0a871074135e5f",
    "status": "scheduled",
-   "note": "TRUE OR FALSE #7 (15 s), sans encadrés : premier vrai ou faux avec une grande forme colorée dès la première image. Fiche : specs/tf7_ussr.json."
+   "note": "TRUE OR FALSE #7 (15 s), sans encadrés : premier vrai ou faux avec une grande forme colorée dès la première image. Fiche : specs/tf7_ussr.json. Version b : l’est de la Sibérie est coloré jusqu’au bord."
   },
   {
    "file": "47_fri_granada_1492.mp4",
