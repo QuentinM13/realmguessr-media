@@ -477,9 +477,9 @@
    "due": "2026-12-29T20:00:00+01:00",
    "end": "game",
    "caption": "Spain before Spain: 3 cities, 3 rulers. Hint: it’s never “Spain”. Which one fooled you: 1, 2 or 3?\n\nFor centuries, these cities were ruled from Córdoba, from Marrakesh and from Fez.\n\n1 city + 1 date = guess who ruled it → realmguessr.com\n\n#history #geography #maps #spain #españa\n\nAnswers: Seville 1200 → Almohad Caliphate · Toledo 1000 → Caliphate of Córdoba · Gibraltar 1350 → Marinid Sultanate\n\nBorders: Cliopatria / Seshat (CC BY 4.0), simplified",
-   "tiktok": null,
-   "instagram": null,
-   "status": "todo",
+   "tiktok": "6b2f2a8a20526577bb9a5ea2",
+   "instagram": "6b2f2a8a2b0a871074135e5e",
+   "status": "scheduled",
    "note": "QUIZ EXPRESS #8, écran du jeu (point de comparaison avec le quiz sans encadrés du 5 janv.). Aucune réponse ne contient le nom de sa ville (critique de @thessaloniceus). Fiche : specs/quiz8_spain.json."
   },
   {
@@ -499,10 +499,21 @@
    "due": "2026-12-31T20:00:00+01:00",
    "end": "game",
    "caption": "The USSR was born in 1917. True or false? One number in the comments: 1917 or 1922?\n\n1 city + 1 date = guess who ruled it → realmguessr.com\n\n#history #geography #maps #ussr #truefalse\n\nAnswer: false. 1917 is the year of the Russian Revolution. The Soviet Union was founded on 30 December 1922, and dissolved on 26 December 1991.\n\nBorders: Cliopatria / Seshat (CC BY 4.0), simplified",
+   "tiktok": "6b2f2a8b73b72b98a4eed90c",
+   "instagram": "6b2f2a8b2b0a871074135e5f",
+   "status": "scheduled",
+   "note": "TRUE OR FALSE #7 (15 s), sans encadrés : premier vrai ou faux avec une grande forme colorée dès la première image. Fiche : specs/tf7_ussr.json."
+  },
+  {
+   "file": "47_fri_granada_1492.mp4",
+   "url": "https://raw.githubusercontent.com/QuentinM13/realmguessr-media/main/v/47_fri_granada_1492.mp4",
+   "due": "2027-01-01T20:00:00+01:00",
+   "end": "article",
+   "caption": "Toledo, Seville or Granada: which city fell last? Happy New Year! 🎉\n\nOn 2 January 1492, its last ruler rode out and handed over the keys. A sailor in the crowd wrote about it in his journal. You know his name.\n\nHow to guess who ruled a city in Muslim Spain: realmguessr.com/articles/al-andalus-711-1492\n\n#history #geography #maps #alandalus #españa\n\nBorders: Cliopatria / Seshat (CC BY 4.0), simplified",
    "tiktok": null,
    "instagram": null,
    "status": "todo",
-   "note": "TRUE OR FALSE #7 (15 s), sans encadrés : premier vrai ou faux avec une grande forme colorée dès la première image. Fiche : specs/tf7_ussr.json."
+   "note": "Vidéo de l’article du 1er janv., voix A et épingle (27 s). Mention IA sur les deux réseaux. Prototype de LAST CITY STANDING. Source pour Christophe Colomb : le prologue de son journal (« I saw the royal banners […] and I saw the Moorish king come out at the gate »). Fiche : specs/granada_1492.json."
   },
   {
    "file": "38d_algiers_slide1-9.jpg",
@@ -548,6 +559,17 @@
    ]
   },
   {
+   "file": "49_sun_sundayrun8_day1.mp4",
+   "url": "https://raw.githubusercontent.com/QuentinM13/realmguessr-media/main/v/49_sun_sundayrun8_day1.mp4",
+   "due": "2027-01-03T20:00:00+01:00",
+   "end": "game",
+   "caption": "Day 1 of your 2027 streak. 🔥 How long will you last: 7, 30 or 100 days?\n\nIn RealmGuessr, coming back every day keeps your streak alive, with rewards on the way. Warm up with these 3.\n\n1 city + 1 date = guess who ruled it → realmguessr.com\n\n#history #geography #maps #quiz #historygame\n\nAnswers: Naples 1700 → Spanish Empire · Tangier 1670 → Kingdom of England · Stralsund 1700 → Kingdom of Sweden\n\nBorders: Cliopatria / Seshat (CC BY 4.0), simplified",
+   "tiktok": null,
+   "instagram": null,
+   "status": "todo",
+   "note": "SUNDAY RUN #8, écran du jeu, à programmer le samedi 2 janv. Fiche : specs/sundayrun8_day1.json."
+  },
+  {
    "file": "41_islands_sea_monsters_1_saint_barts.mp4",
    "url": "https://raw.githubusercontent.com/QuentinM13/realmguessr-media/main/v/41_islands_sea_monsters_1_saint_barts.mp4",
    "due": "2027-01-04T20:00:00+01:00",
@@ -585,6 +607,6 @@
   "organizationId": "6b143b307d8758b916898e7e",
   "tiktok": "6b1451d48541f09ecb598130",
   "instagram": "6b1450ce8541f09ecb595894",
-  "rules": "10 posts programmés au plus par réseau ; pas de premier commentaire (offre payante) ; Instagram : metadata.instagram = {type: reel, shouldShareToFeed: true} (et isAiGenerated: true pour une vidéo avec une voix de synthèse ; pareil dans metadata.tiktok, décision du créateur du 23 déc.) ; schedulingType automatic ; mode customScheduled, dueAt avec le décalage horaire de Paris (+01:00 en hiver, +02:00 en été) ; média par son lien : assets [{video: {url}}], ou [{image: {url, metadata: {altText}}}, ...] pour un carrousel, sur les DEUX réseaux depuis le 24 déc. : TikTok prend les images de url (1080x1920), Instagram celles de url_instagram (1080x1350, le plus haut format accepté par un outil de programmation), avec metadata.instagram = {type: post, shouldShareToFeed: true}. rgreel.py slides écrit les deux séries d’un coup."
+  "rules": "10 posts programmés au plus par réseau ; pas de premier commentaire (offre payante) ; Instagram : metadata.instagram = {type: reel, shouldShareToFeed: true} (et isAiGenerated: true pour une vidéo avec une voix de synthèse ; pareil dans metadata.tiktok, décision du créateur du 23 déc.) ; schedulingType automatic ; mode customScheduled, dueAt avec le décalage horaire de Paris (+01:00 en hiver, +02:00 en été) ; média en DEUX étapes depuis le 26 déc. (Buffer n’accepte plus le lien direct dans create_post) : 1) upload_asset {organizationId, url: lien raw du fichier, name} rend un id, prêt en quelques secondes (sinon list_assets) ; 2) create_post avec assets [{video: {id}}], ou [{image: {id, metadata: {altText}}}, ...] dans l’ordre des diapos pour un carrousel ; le même id de vidéo sert aux deux réseaux ; carrousels sur les DEUX réseaux depuis le 24 déc. : TikTok prend les images de url (1080x1920), Instagram celles de url_instagram (1080x1350, le plus haut format accepté par un outil de programmation), avec metadata.instagram = {type: post, shouldShareToFeed: true}. rgreel.py slides écrit les deux séries d’un coup."
  }
 }

@@ -1,0 +1,461 @@
+{
+ "name": "granada_1492",
+ "format": "story",
+ "series": "STORY",
+ "voice": {
+  "name": "af_heart",
+  "speed": 1.1,
+  "gap": 0.2,
+  "pron": {
+   "Boabdil": "bˌoʊəbdˈɪl",
+   "Córdoba": "kˈɔɹdəbə",
+   "Granada": "ɡɹənˈɑdə",
+   "Seville": "səvˈɪl",
+   "Toledo": "təlˈeɪdoʊ"
+  }
+ },
+ "guide": {
+  "size": 0.6
+ },
+ "hook": {
+  "city": "Al-Andalus",
+  "year": "1000",
+  "y": 1000,
+  "title": "Which city fell\n*last?*",
+  "say": "Toledo, Seville, or Granada. Which one fell last?",
+  "cam": [
+   -3.9,
+   38.7,
+   6.2,
+   6.32,
+   1090
+  ],
+  "washes": [
+   {
+    "id": "a0",
+    "color": "#2e8b57",
+    "poly": "Caliphate of Córdoba",
+    "ok": [
+     "Emirate of Nekor"
+    ]
+   }
+  ],
+  "guide": [
+   {
+    "at": [
+     -4.02,
+     39.86
+    ],
+    "on": 0,
+    "label": "Toledo",
+    "side": "r",
+    "pose": "rest",
+    "look": [
+     0,
+     0
+    ]
+   },
+   {
+    "at": [
+     -5.98,
+     37.39
+    ],
+    "on": "Seville",
+    "label": "Seville",
+    "side": "l"
+   },
+   {
+    "at": [
+     -3.6,
+     37.18
+    ],
+    "on": "Granada",
+    "label": "Granada",
+    "side": "r"
+   },
+   {
+    "on": "last",
+    "pose": "shrug"
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "text": "*Toledo* goes first, in 1085.",
+   "say": "Toledo goes first, in 1085.",
+   "year": 1085,
+   "y": 1086,
+   "cam": [
+    -4.0,
+    39.0,
+    6.3,
+    850
+   ],
+   "unwash": [
+    "a0"
+   ],
+   "washes": [
+    {
+     "id": "a1",
+     "color": "#2e8b57",
+     "poly": [
+      "Taifa of Seville",
+      "Taifa of Badajoz",
+      "Taifa of Zaragoza",
+      "Taifa of Valencia",
+      "Taifa of Almería",
+      "Taifa of Tortosa",
+      "Taifa of Granada",
+      "Taifa of Albarracín",
+      "Taifa of Dénia",
+      "Taifa of Alpuente"
+     ],
+     "grow": 0,
+     "dt": -0.35,
+     "ok": [
+      "Taifa of Toledo"
+     ]
+    }
+   ],
+   "guide": [
+    {
+     "at": [
+      -4.02,
+      39.86
+     ],
+     "on": "Toledo",
+     "pose": "down",
+     "look": [
+      0,
+      0.7
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Then *Córdoba*, in 1236.",
+   "say": "Then Córdoba, in 1236.",
+   "year": 1236,
+   "y": 1236,
+   "cam": [
+    -4.4,
+    38.3,
+    6.45,
+    850
+   ],
+   "unwash": [
+    "a1"
+   ],
+   "unpin": [
+    "Toledo"
+   ],
+   "washes": [
+    {
+     "id": "a2",
+     "color": "#2e8b57",
+     "poly": [
+      "Almohad Caliphate",
+      "Taifa of Murcia",
+      "Taifa of Valencia",
+      "Taifa of Dénia",
+      "Emirate of Granada",
+      "Taifa of Niebla"
+     ],
+     "grow": 0,
+     "dt": -0.35,
+     "in": [
+      [
+       -10.5,
+       35.97
+      ],
+      [
+       -5.6,
+       35.97
+      ],
+      [
+       -5.3,
+       36.0
+      ],
+      [
+       -3.5,
+       36.3
+      ],
+      [
+       1.6,
+       37.2
+      ],
+      [
+       1.6,
+       42
+      ],
+      [
+       -10.5,
+       42
+      ]
+     ]
+    }
+   ],
+   "guide": [
+    {
+     "at": [
+      -4.78,
+      37.88
+     ],
+     "on": "Córdoba",
+     "pose": "down",
+     "look": [
+      0,
+      0.7
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Then *Seville*, in 1248.",
+   "say": "Then Seville, in 1248.",
+   "year": 1248,
+   "y": 1250,
+   "cam": [
+    -4.6,
+    37.7,
+    6.6,
+    850
+   ],
+   "unwash": [
+    "a2"
+   ],
+   "washes": [
+    {
+     "id": "a3",
+     "color": "#2e8b57",
+     "poly": "Emirate of Granada",
+     "grow": 0,
+     "dt": -0.35,
+     "label": [
+      "EMIRATE OF GRANADA",
+      -3.6,
+      36.3,
+      36
+     ]
+    }
+   ],
+   "guide": [
+    {
+     "at": [
+      -5.98,
+      37.39
+     ],
+     "on": "Seville",
+     "pose": "down",
+     "look": [
+      0,
+      0.7
+     ]
+    }
+   ]
+  },
+  {
+   "text": "*Granada* stands alone. For more than *200 years*.",
+   "say": "Granada stands alone. For more than two hundred years.",
+   "year": 1480,
+   "y": 1480,
+   "cam": [
+    -3.65,
+    37.15,
+    7.55,
+    860
+   ],
+   "unpin": [
+    "Seville"
+   ],
+   "unwash": [
+    "a3"
+   ],
+   "washes": [
+    {
+     "id": "a4",
+     "color": "#2e8b57",
+     "poly": "Emirate of Granada",
+     "y": 1480,
+     "grow": 0,
+     "dt": -0.35
+    }
+   ],
+   "props": [
+    {
+     "k": "palace",
+     "id": "alh",
+     "at": [
+      -2.5,
+      37.6
+     ],
+     "on": "alone",
+     "size": 125,
+     "color": "#b8502f"
+    }
+   ],
+   "guide": [
+    {
+     "at": [
+      -3.6,
+      37.18
+     ],
+     "on": "Granada",
+     "pose": "hip",
+     "look": [
+      0,
+      0
+     ]
+    }
+   ],
+   "checked": true
+  },
+  {
+   "text": "2 January *1492*. Its last ruler hands over the keys.",
+   "say": "Until the second of January, 1492. Its last ruler, Boabdil, hands over the keys.",
+   "year": 1492,
+   "y": 1491,
+   "gap": 0.7,
+   "cam": [
+    -3.75,
+    37.15,
+    7.5,
+    860
+   ],
+   "unwash": [
+    "a4"
+   ],
+   "washes": [
+    {
+     "id": "a5",
+     "color": "#2e8b57",
+     "poly": "Emirate of Granada",
+     "y": 1491,
+     "grow": 0,
+     "dt": -0.35
+    },
+    {
+     "id": "c",
+     "color": "#c8860d",
+     "poly": "Crown of Castile",
+     "y": 1492,
+     "dt": 4.35,
+     "grow": 1.0,
+     "label": [
+      "CROWN OF\nCASTILE",
+      -4.1,
+      40.9,
+      46
+     ],
+     "from": [
+      [
+       -3.6,
+       37.18
+      ]
+     ]
+    }
+   ],
+   "props": [
+    {
+     "k": "key",
+     "id": "key",
+     "at": [
+      -4.95,
+      37.35
+     ],
+     "on": "hands",
+     "size": 190,
+     "color": "#e2c47a"
+    }
+   ],
+   "guide": [
+    {
+     "on": 0.4,
+     "pose": "rest",
+     "look": [
+      0,
+      0
+     ]
+    },
+    {
+     "on": "hands",
+     "pose": "down",
+     "look": [
+      0,
+      0.6
+     ]
+    }
+   ]
+  },
+  {
+   "text": "And in the crowd, watching: *Christopher Columbus.*",
+   "say": "And in the crowd, watching? Christopher Columbus.",
+   "year": 1492,
+   "y": 1492,
+   "gap": 0.55,
+   "cam": [
+    -5.4,
+    38.0,
+    6.35,
+    860
+   ],
+   "unprop": [
+    "key",
+    "alh"
+   ],
+   "unwash": [
+    "a5"
+   ],
+   "props": [
+    {
+     "k": "ship",
+     "id": "nao",
+     "at": [
+      -8.2,
+      36.4
+     ],
+     "on": "Christopher",
+     "size": 150,
+     "color": "#b8502f"
+    }
+   ],
+   "guide": [
+    {
+     "on": 0.4,
+     "pose": "rest",
+     "look": [
+      -0.6,
+      0.2
+     ]
+    },
+    {
+     "on": "Christopher",
+     "pose": "wow",
+     "look": [
+      -0.9,
+      0.2
+     ]
+    }
+   ]
+  }
+ ],
+ "end": {
+  "type": "article",
+  "question": "Did you guess\n*Granada?*",
+  "say": "Did you guess it? Yes, or no?",
+  "sub": "How to guess who ruled a Spanish city",
+  "title": "Al-Andalus (711-1492): how to guess who ruled a city in Muslim Spain",
+  "url": "realmguessr.com/articles/al-andalus-711-1492",
+  "cam": [
+   -4.0,
+   39.0,
+   5.8,
+   1000
+  ],
+  "phone_cam": [
+   -4.0,
+   38.2,
+   5.4
+  ]
+ }
+}
