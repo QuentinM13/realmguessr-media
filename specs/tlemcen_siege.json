@@ -1,0 +1,946 @@
+{
+ "name": "tlemcen_siege",
+ "format": "story",
+ "series": "WAIT, WHAT?",
+ "voice": {
+  "name": "af_heart",
+  "speed": 1.1,
+  "gap": 0.22,
+  "pron": {
+   "Tlemcen": "tlɛmsˈɛn",
+   "Marinid": "mˈæɹɪnɪd"
+  }
+ },
+ "guide": {
+  "size": 0.66
+ },
+ "hook": {
+  "city": "Tlemcen",
+  "year": "1299",
+  "y": 1299,
+  "title": "This siege lasted\n*8 years*.",
+  "say": "This siege lasted eight years. Surrender, or hold out?",
+  "cam": [
+   -2.9,
+   34.0,
+   6.25,
+   6.38,
+   1120
+  ],
+  "washes": [
+   {
+    "id": "m0",
+    "color": "#1f7a5c",
+    "poly": "Marinid Sultanate",
+    "soft": [
+     [
+      -10.5,
+      32.6
+     ],
+     [
+      -7,
+      31.0
+     ],
+     [
+      -4.5,
+      31.6
+     ],
+     [
+      -2.6,
+      33.0
+     ],
+     [
+      -1.0,
+      33.7
+     ],
+     [
+      1.0,
+      34.4
+     ],
+     [
+      3.0,
+      35.2
+     ],
+     [
+      4.6,
+      35.7
+     ],
+     [
+      4.6,
+      30
+     ],
+     [
+      -10.5,
+      27
+     ]
+    ],
+    "label": [
+     "MARINID\nSULTANATE",
+     -6.3,
+     32.75,
+     42
+    ]
+   },
+   {
+    "id": "t0",
+    "color": "#d9a92f",
+    "poly": "Zayyanid Dynasty",
+    "soft": [
+     [
+      -10.5,
+      32.6
+     ],
+     [
+      -7,
+      31.0
+     ],
+     [
+      -4.5,
+      31.6
+     ],
+     [
+      -2.6,
+      33.0
+     ],
+     [
+      -1.0,
+      33.7
+     ],
+     [
+      1.0,
+      34.4
+     ],
+     [
+      3.0,
+      35.2
+     ],
+     [
+      4.6,
+      35.7
+     ],
+     [
+      4.6,
+      30
+     ],
+     [
+      -10.5,
+      27
+     ]
+    ],
+    "label": [
+     "KINGDOM\nOF\nTLEMCEN",
+     2.45,
+     35.35,
+     31
+    ]
+   }
+  ],
+  "props": [
+   {
+    "k": "tent",
+    "id": "h0",
+    "at": [
+     -3.45,
+     34.4
+    ],
+    "on": 0,
+    "size": 92,
+    "color": "#1f7a5c"
+   },
+   {
+    "k": "tent",
+    "id": "h1",
+    "at": [
+     -3.0,
+     33.5
+    ],
+    "on": 0,
+    "size": 92,
+    "color": "#1f7a5c"
+   },
+   {
+    "k": "tent",
+    "id": "h2",
+    "at": [
+     -1.75,
+     32.95
+    ],
+    "on": 0.7,
+    "size": 92,
+    "color": "#1f7a5c"
+   },
+   {
+    "k": "tent",
+    "id": "h3",
+    "at": [
+     -0.45,
+     33.25
+    ],
+    "on": 1.1,
+    "size": 92,
+    "color": "#1f7a5c"
+   }
+  ],
+  "guide": [
+   {
+    "at": [
+     -1.31,
+     34.88
+    ],
+    "on": 0,
+    "pose": "rest",
+    "look": [
+     0,
+     0
+    ]
+   },
+   {
+    "on": "surrender",
+    "pose": "shrug"
+   },
+   {
+    "on": "hold",
+    "pose": "hip"
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "text": "The [Marinid] sultan takes everything around it.",
+   "say": "In 1299, the Marinid sultan takes everything around Tlemcen.",
+   "year": 1299,
+   "mark": "#1f7a5c",
+   "cam": [
+    -0.9,
+    34.6,
+    6.15
+   ],
+   "unwash": [
+    "t0"
+   ],
+   "unprop": "all",
+   "washes": [
+    {
+     "id": "m1",
+     "color": "#1f7a5c",
+     "poly": "Zayyanid Dynasty",
+     "soft": [
+      [
+       -10.5,
+       32.6
+      ],
+      [
+       -7,
+       31.0
+      ],
+      [
+       -4.5,
+       31.6
+      ],
+      [
+       -2.6,
+       33.0
+      ],
+      [
+       -1.0,
+       33.7
+      ],
+      [
+       1.0,
+       34.4
+      ],
+      [
+       3.0,
+       35.2
+      ],
+      [
+       4.6,
+       35.7
+      ],
+      [
+       4.6,
+       30
+      ],
+      [
+       -10.5,
+       27
+      ]
+     ],
+     "from": [
+      [
+       -2.2,
+       34.6
+      ]
+     ],
+     "grow": 1.5,
+     "dt": -0.2
+    }
+   ],
+   "routes": [
+    [
+     [
+      -5.0,
+      34.03
+     ],
+     [
+      -1.7,
+      34.75
+     ],
+     -0.18,
+     "#101e30"
+    ]
+   ],
+   "pins": [
+    [
+     "Fez",
+     -5.0,
+     34.03,
+     "dot",
+     {
+      "side": "t"
+     }
+    ],
+    [
+     "Algiers",
+     3.06,
+     36.75,
+     "dot",
+     {
+      "side": "t"
+     }
+    ]
+   ]
+  },
+  {
+   "text": "But the city *holds*.",
+   "say": "But the city holds.",
+   "cam": [
+    -1.3225,
+    34.8785,
+    14.55,
+    820
+   ],
+   "fly": 1.5,
+   "year": 1299,
+   "unpin": [
+    "Fez",
+    "Algiers"
+   ],
+   "washes": [
+    {
+     "id": "c1",
+     "color": "#d9a92f",
+     "hand": [
+      [
+       -1.3245,
+       34.8848
+      ],
+      [
+       -1.3172,
+       34.8882
+      ],
+      [
+       -1.3085,
+       34.8896
+      ],
+      [
+       -1.301,
+       34.8918
+      ],
+      [
+       -1.2972,
+       34.8886
+      ],
+      [
+       -1.3018,
+       34.8846
+      ],
+      [
+       -1.306,
+       34.8806
+      ],
+      [
+       -1.3125,
+       34.8782
+      ],
+      [
+       -1.3215,
+       34.8792
+      ]
+     ],
+     "wall": true,
+     "light": 0.75,
+     "label": [
+      "TLEMCEN",
+      -1.3112,
+      34.88,
+      42
+     ],
+     "grow": 0,
+     "dt": -0.4
+    }
+   ],
+   "props": [
+    {
+     "k": "mosque",
+     "id": "tm",
+     "at": [
+      -1.304,
+      34.8872
+     ],
+     "on": 0.3,
+     "size": 78,
+     "color": "#d9a92f",
+     "mute": 1
+    },
+    {
+     "k": "house",
+     "id": "th",
+     "at": [
+      -1.3185,
+      34.8858
+     ],
+     "on": 0.3,
+     "size": 78,
+     "color": "#d9a92f",
+     "mute": 1
+    },
+    {
+     "k": "tent",
+     "id": "w0",
+     "at": [
+      -1.3335,
+      34.8835
+     ],
+     "on": 1.0,
+     "size": 84,
+     "color": "#1f7a5c"
+    },
+    {
+     "k": "tent",
+     "id": "w1",
+     "at": [
+      -1.3278,
+      34.8792
+     ],
+     "on": 1.13,
+     "size": 84,
+     "color": "#1f7a5c"
+    },
+    {
+     "k": "tent",
+     "id": "w2",
+     "at": [
+      -1.3352,
+      34.8745
+     ],
+     "on": 1.26,
+     "size": 84,
+     "color": "#1f7a5c"
+    },
+    {
+     "k": "tent",
+     "id": "w3",
+     "at": [
+      -1.329,
+      34.8728
+     ],
+     "on": 1.3900000000000001,
+     "size": 84,
+     "color": "#1f7a5c"
+    },
+    {
+     "k": "tent",
+     "id": "w4",
+     "at": [
+      -1.342,
+      34.87
+     ],
+     "on": 1.52,
+     "size": 84,
+     "color": "#1f7a5c"
+    },
+    {
+     "k": "tent",
+     "id": "w5",
+     "at": [
+      -1.3222,
+      34.8748
+     ],
+     "on": 1.65,
+     "size": 84,
+     "color": "#1f7a5c"
+    }
+   ],
+   "guide": [
+    {
+     "at": [
+      -1.3112,
+      34.8838
+     ],
+     "on": 0.9,
+     "pose": "hip",
+     "look": [
+      -0.7,
+      0.4
+     ]
+    }
+   ]
+  },
+  {
+   "text": "So he builds *his own city* next door.",
+   "say": "So he builds his own city, right next door.",
+   "cam": [
+    -1.3262,
+    34.8772,
+    14.68,
+    810
+   ],
+   "year": 1300,
+   "unprop": [
+    "w0",
+    "w2",
+    "w3",
+    "w4",
+    "w1",
+    "w5"
+   ],
+   "washes": [
+    {
+     "id": "c2",
+     "color": "#0f5c42",
+     "hand": [
+      [
+       -1.3482,
+       34.8748
+      ],
+      [
+       -1.3415,
+       34.8762
+      ],
+      [
+       -1.3338,
+       34.8752
+      ],
+      [
+       -1.3326,
+       34.8688
+      ],
+      [
+       -1.3392,
+       34.8668
+      ],
+      [
+       -1.3468,
+       34.868
+      ]
+     ],
+     "wall": true,
+     "light": 0.62,
+     "label": [
+      "AL-MANSURA",
+      -1.3405,
+      34.8722,
+      31
+     ],
+     "label_color": "#0b3b2b",
+     "grow": 1.1,
+     "dt": 0.35
+    }
+   ],
+   "guide": [
+    {
+     "on": "own",
+     "pose": "wow",
+     "look": [
+      -0.9,
+      0.6
+     ]
+    }
+   ]
+  },
+  {
+   "text": "A palace. A mosque. Even *baths*.",
+   "say": "A palace. A mosque. Even baths.",
+   "cam": [
+    -1.3392,
+    34.872,
+    15.3,
+    800
+   ],
+   "year": 1302,
+   "props": [
+    {
+     "k": "palace",
+     "id": "mp",
+     "at": [
+      -1.3444,
+      34.8736
+     ],
+     "on": "palace",
+     "size": 108,
+     "color": "#1f7a5c"
+    },
+    {
+     "k": "mosque",
+     "id": "mm",
+     "at": [
+      -1.3368,
+      34.8733
+     ],
+     "on": "mosque",
+     "size": 108,
+     "color": "#1f7a5c"
+    },
+    {
+     "k": "baths",
+     "id": "mb",
+     "at": [
+      -1.3406,
+      34.8683
+     ],
+     "on": "baths",
+     "size": 108,
+     "color": "#1f7a5c"
+    }
+   ],
+   "guide": [
+    {
+     "at": [
+      -1.3292,
+      34.8782
+     ],
+     "on": 0.2,
+     "pose": "pointl",
+     "look": [
+      -0.8,
+      0.5
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Year 5. Tlemcen is ready to *give up*. Its new ruler says no.",
+   "say": "Year five. Tlemcen is ready to give up. Its new ruler says no.",
+   "cam": [
+    -1.3108,
+    34.8842,
+    14.95,
+    830
+   ],
+   "year": 1304,
+   "guide": [
+    {
+     "at": [
+      -1.3112,
+      34.883
+     ],
+     "on": 0.5,
+     "pose": "rest",
+     "look": [
+      0,
+      0
+     ]
+    },
+    {
+     "on": "give",
+     "pose": "down",
+     "look": [
+      0,
+      0.8
+     ]
+    },
+    {
+     "on": "no",
+     "pose": "hip",
+     "look": [
+      0,
+      0
+     ],
+     "brow": 0.6
+    }
+   ]
+  },
+  {
+   "text": "Year 8. The sultan is *murdered* by one of his own servants.",
+   "say": "Year eight. The sultan is murdered, by one of his own servants.",
+   "cam": [
+    -1.3392,
+    34.8718,
+    15.15,
+    800
+   ],
+   "year": 1307,
+   "tint": "#6b5a48",
+   "guide": [
+    {
+     "at": [
+      -1.3295,
+      34.8778
+     ],
+     "on": 0.5,
+     "pose": "rest",
+     "look": [
+      -0.7,
+      0.5
+     ],
+     "brow": 0
+    },
+    {
+     "on": "murdered",
+     "pose": "wow",
+     "look": [
+      -0.9,
+      0.6
+     ],
+     "sm": -0.9,
+     "brow": -0.6
+    }
+   ]
+  },
+  {
+   "text": "Today, his city is a *ruin*. Tlemcen is still there.",
+   "say": "Today, his city is a ruin. Tlemcen is still there.",
+   "cam": [
+    -1.3225,
+    34.8785,
+    14.55,
+    820
+   ],
+   "year": 1307,
+   "unwash": [
+    "c2"
+   ],
+   "unprop": [
+    "mp",
+    "mm",
+    "mb"
+   ],
+   "washes": [
+    {
+     "id": "c3",
+     "color": "#8d8468",
+     "hand": [
+      [
+       -1.3482,
+       34.8748
+      ],
+      [
+       -1.3415,
+       34.8762
+      ],
+      [
+       -1.3338,
+       34.8752
+      ],
+      [
+       -1.3326,
+       34.8688
+      ],
+      [
+       -1.3392,
+       34.8668
+      ],
+      [
+       -1.3468,
+       34.868
+      ]
+     ],
+     "wall": true,
+     "light": 0.18,
+     "label": [
+      "AL-MANSURA",
+      -1.3403,
+      34.8689,
+      27
+     ],
+     "grow": 0,
+     "dt": -0.35
+    }
+   ],
+   "props": [
+    {
+     "k": "ruin",
+     "id": "mr",
+     "at": [
+      -1.3398,
+      34.8708
+     ],
+     "on": "ruin",
+     "size": 104,
+     "color": "#c98f52"
+    }
+   ],
+   "guide": [
+    {
+     "on": 0.3,
+     "pose": "rest",
+     "look": [
+      -0.6,
+      0.4
+     ],
+     "sm": 0,
+     "brow": 0
+    },
+    {
+     "at": [
+      -1.3112,
+      34.8838
+     ],
+     "on": "Tlemcen",
+     "pose": "wave",
+     "look": [
+      0,
+      0
+     ],
+     "sm": 1
+    }
+   ]
+  }
+ ],
+ "end": {
+  "type": "follow",
+  "question": "8 years. Surrender,\nor *hold out?*",
+  "say": "Surrender, or hold out? One word.",
+  "sub": "Follow for tomorrow’s quiz",
+  "cam": [
+   -2.9,
+   34.0,
+   6.3,
+   985
+  ],
+  "y": 1310,
+  "unwash": [
+   "m1",
+   "c1",
+   "c3",
+   "m0"
+  ],
+  "unprop": "all",
+  "washes": [
+   {
+    "id": "m0z",
+    "color": "#1f7a5c",
+    "poly": "Marinid Sultanate",
+    "soft": [
+     [
+      -10.5,
+      32.6
+     ],
+     [
+      -7,
+      31.0
+     ],
+     [
+      -4.5,
+      31.6
+     ],
+     [
+      -2.6,
+      33.0
+     ],
+     [
+      -1.0,
+      33.7
+     ],
+     [
+      1.0,
+      34.4
+     ],
+     [
+      3.0,
+      35.2
+     ],
+     [
+      4.6,
+      35.7
+     ],
+     [
+      4.6,
+      30
+     ],
+     [
+      -10.5,
+      27
+     ]
+    ],
+    "label": [
+     "MARINID\nSULTANATE",
+     -6.3,
+     32.75,
+     42
+    ],
+    "grow": 0
+   },
+   {
+    "id": "t0z",
+    "color": "#d9a92f",
+    "poly": "Zayyanid Dynasty",
+    "soft": [
+     [
+      -10.5,
+      32.6
+     ],
+     [
+      -7,
+      31.0
+     ],
+     [
+      -4.5,
+      31.6
+     ],
+     [
+      -2.6,
+      33.0
+     ],
+     [
+      -1.0,
+      33.7
+     ],
+     [
+      1.0,
+      34.4
+     ],
+     [
+      3.0,
+      35.2
+     ],
+     [
+      4.6,
+      35.7
+     ],
+     [
+      4.6,
+      30
+     ],
+     [
+      -10.5,
+      27
+     ]
+    ],
+    "label": [
+     "KINGDOM\nOF\nTLEMCEN",
+     2.45,
+     35.35,
+     31
+    ],
+    "grow": 0
+   }
+  ],
+  "guide": [
+   {
+    "at": [
+     -1.31,
+     34.88
+    ],
+    "on": 0.9,
+    "pose": "shrug",
+    "look": [
+     0,
+     0
+    ],
+    "brow": 0
+   }
+  ]
+ }
+}
