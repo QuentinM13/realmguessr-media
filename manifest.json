@@ -419,15 +419,15 @@
    "note": "Refaite le 23 déc. avec de vraies frontières (moteur v3) ; crédit des frontières ajouté à la légende."
   },
   {
-   "file": "43_mon_tlemcen_siege.mp4",
-   "url": "https://raw.githubusercontent.com/QuentinM13/realmguessr-media/main/v/43_mon_tlemcen_siege.mp4",
+   "file": "43b_mon_tlemcen_siege.mp4",
+   "url": "https://raw.githubusercontent.com/QuentinM13/realmguessr-media/main/v/43b_mon_tlemcen_siege.mp4",
    "due": "2026-12-28T20:00:00+01:00",
    "end": "follow",
    "caption": "This siege lasted 8 years. Would you surrender, or hold out? One word. 👇\n\nIn May 1299, the Marinid sultan Abu Yaqub reached Tlemcen. The city held, so his camp grew into a city of its own, al-Mansura, with a palace, a mosque and baths. In May 1307 he was murdered there, and the siege was over. (Thirty years later the Marinids came back, and that time they got in.)\n\nTomorrow: Spain before Spain, in 3 questions. Follow so you don’t miss it.\n\n#history #geography #maps #tlemcen #algeria\n\nBorders: Cliopatria / Seshat (CC BY 4.0), simplified. City walls: approximate",
    "tiktok": "6b2f283b73b72b98a4ee26e0",
    "instagram": "6b2f283b1190b2fe84d7a3c0",
    "status": "scheduled",
-   "note": "WAIT, WHAT? raconté par la voix A et l’épingle (28,3 s). Mention IA sur les deux réseaux. Nouveau : zoom jusqu’aux remparts des deux villes et petits dessins sur la carte (moteur v6.1). Question à deux camps dès la 2e seconde (décision du bilan 3). Fiche : specs/tlemcen_siege.json."
+   "note": "WAIT, WHAT? raconté par la voix A et l’épingle (28,3 s). Mention IA sur les deux réseaux. Nouveau : zoom jusqu’aux remparts des deux villes et petits dessins sur la carte (moteur v6.1). Question à deux camps dès la 2e seconde (décision du bilan 3). Fiche : specs/tlemcen_siege.json. Version b : la question « Surrender, or hold out? » est aussi écrite à l’écran, sous l’accroche, quand la voix la dit."
   },
   {
    "file": "39d_swipe_poland_slide1-6.jpg",
@@ -488,10 +488,10 @@
    "due": "2026-12-30T20:00:00+01:00",
    "end": "follow",
    "caption": "Who left the USSR last? Write your guess before the map tells you. 🗺️\n\nThe Soviet Union was founded on 30 December 1922, 104 years ago today. Lithuania walked out first, on 11 March 1990. By November 1991, only two republics were left inside.\n\nFollow for more maps gone mad.\n\n#history #geography #maps #ussr #sovietunion\n\nBorders: Cliopatria / Seshat (CC BY 4.0), simplified",
-   "tiktok": null,
-   "instagram": null,
-   "status": "todo",
-   "note": "MAPS GONE MAD sans voix ni personnage (31 s). Même mécanique que Grenade (vendredi, avec la voix) : la comparaison de la semaine. La réponse (le Kazakhstan) n’est ni dans la légende ni dans les hashtags. Carte corrigée : la base range la Tchécoslovaquie dans l’URSS. Fiche : specs/who_left_ussr_last.json."
+   "tiktok": "6b2f30541190b2fe84da2760",
+   "instagram": "6b2f3055b240e18b87c48a46",
+   "status": "scheduled",
+   "note": "MAPS GONE MAD sans voix ni personnage (31 s). Même mécanique que Grenade (vendredi, avec la voix) : la comparaison de la semaine. La réponse (le Kazakhstan) n’est ni dans la légende ni dans les hashtags. Carte corrigée : la base range la Tchécoslovaquie dans l’URSS, et le moteur coupait la carte avant la pointe de la Sibérie. Fiche : specs/who_left_ussr_last.json."
   },
   {
    "file": "36b_thu_ask_the_map_2_ottomans_named.mp4",

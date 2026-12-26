@@ -19,6 +19,8 @@
   "year": "1299",
   "y": 1299,
   "title": "This siege lasted\n*8 years*.",
+  "ask": "Surrender, or *hold out?*",
+  "gap": 0.85,
   "say": "This siege lasted eight years. Surrender, or hold out?",
   "cam": [
    -2.9,
