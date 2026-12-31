@@ -1,5 +1,5 @@
 {
- "about": "File de publication RealmGuessr (Buffer, offre gratuite). Une entrée par vidéo ou par carrousel ; la date de publication est 'due'. status : todo (pas encore dans Buffer), scheduled, sent. tiktok / instagram : id des posts Buffer (null : pas encore programmé, ou pas de post sur ce réseau, voir 'note'). Les médias sont servis par 'url' (lien public GitHub ; une liste de liens pour un carrousel) ; supprimer les fichiers du dépôt une fois 'sent' sur les réseaux prévus. Rythme et règles : document claude/realmguessr_autopilote.md du projet. Le dossier specs/ garde les fiches des contenus prêts ou en réserve, pour pouvoir les refaire (python3 rgreel.py slides|reel fiche.json DOSSIER ; RG_GUIDE=0 devant la commande : sans les personnages ; visage de l’épingle choisi par le créateur le 24 déc. : yeux simples, réglé par défaut ; la source des frontières est seulement dans la légende, plus sur l’image).",
+ "about": "File de publication RealmGuessr (Buffer, offre gratuite). Une entrée par vidéo ou par carrousel ; la date de publication est 'due'. status : todo (pas encore dans Buffer), scheduled, sent, annule (ne pas publier : la note dit pourquoi). tiktok / instagram : id des posts Buffer (null : pas encore programmé, ou pas de post sur ce réseau, voir 'note'). Les médias sont servis par 'url' (lien public GitHub ; une liste de liens pour un carrousel) ; supprimer les fichiers du dépôt une fois 'sent' sur les réseaux prévus. Rythme et règles : document claude/realmguessr_autopilote.md du projet. Le dossier specs/ garde les fiches des contenus prêts ou en réserve, pour pouvoir les refaire : les fiches play_*.json sont filmées dans le vrai jeu (python3 rgplay.py film fiche.json DOSSIER), toutes les autres viennent du moteur des cartes (python3 rgreel.py slides|reel fiche.json DOSSIER ; RG_GUIDE=0 devant la commande : sans les personnages ; visage de l’épingle choisi par le créateur le 24 déc. : yeux simples, réglé par défaut ; la source des frontières est seulement dans la légende, plus sur l’image).",
  "items": [
   {
    "file": "01_clermont_1095_story.mp4",
@@ -372,7 +372,7 @@
    "caption": "Riyadh, 1790. Who ruled it? One of the hardest questions in RealmGuessr.\n\nNot the Ottomans: the Emirate of Diriyah, the first Saudi state. It took Riyadh in 1773 and ruled central Arabia until 1818.\n\nDid you get it? Yes or no. Follow for more of the hardest questions.\n\n#history #geography #maps #saudiarabia #arabia\n\nBorders: Cliopatria / Seshat (CC BY 4.0), simplified",
    "tiktok": "6b25e8a19707a66600602442",
    "instagram": "6b25e8a19707a66600602444",
-   "status": "scheduled",
+   "status": "sent",
    "note": "Refaite le 23 déc. avec de vraies frontières (moteur v3) ; crédit des frontières ajouté à la légende."
   },
   {
@@ -393,7 +393,7 @@
    "caption": "One city, seven maps: 750 years of borders around Constantinople. Swipe.\n\nByzantine, Latin, Byzantine again, Ottoman, Turkish: the city barely moves, the empires do. Which city should we map next?\n\n1 city + 1 date = guess who ruled it → realmguessr.com\n\n#history #geography #maps #constantinople #istanbul\n\nBorders: Cliopatria / Seshat (CC BY 4.0), simplified",
    "tiktok": "6b2b10b926d3a0dbe54e4454",
    "instagram": "6b2d3283a2e9933895e9d6b5",
-   "status": "scheduled",
+   "status": "sent",
    "note": "Carrousel TikTok ONE CITY, MANY MAPS #1 (Constantinople, 7 cartes). Recomposé le 24 déc. après-midi (capture du créateur) : TikTok rogne parfois les photos en haut et en bas (il ne garde que les pixels 268 à 1652 et écrit la légende dessous). Tout le texte tient maintenant entre 430 et 1440 : lisible dans les deux affichages. AUSSI SUR INSTAGRAM (créateur, 24 déc. : « profites-en pour les publier sur Instagram aussi, on perd pas de contenu ») : mêmes diapos découpées en 1080x1350, liens dans url_instagram.",
    "url_instagram": [
     "https://raw.githubusercontent.com/QuentinM13/realmguessr-media/main/v/35d_constantinople_insta_slide1.jpg",
@@ -415,7 +415,7 @@
    "caption": "Same questions for everyone, every day. 🔥 Warm up with these 3, then play today's Daily Challenge.\n\nIn RealmGuessr's Daily Challenge, everyone gets the same questions, and the daily leaderboard ranks you by score, then by time.\n\n1 city + 1 date = guess who ruled it → realmguessr.com\n\n#history #geography #maps #quiz #historygame\n\nAnswers: Cairo 1200 → Ayyubid Sultanate · Tripoli 1520 → Spanish Empire · Valencia 1095 → Lordship of Valencia (El Cid)\n\nBorders: Cliopatria / Seshat (CC BY 4.0), simplified",
    "tiktok": "6b25e8a22b6ec5ec49531860",
    "instagram": "6b25e8a2f769fff1151f3745",
-   "status": "scheduled",
+   "status": "sent",
    "note": "Refaite le 23 déc. avec de vraies frontières (moteur v3) ; crédit des frontières ajouté à la légende."
   },
   {
@@ -426,7 +426,7 @@
    "caption": "This siege lasted 8 years. Would you surrender, or hold out? One word. 👇\n\nIn May 1299, the Marinid sultan Abu Yaqub reached Tlemcen. The city held, so his camp grew into a city of its own, al-Mansura, with a palace, a mosque and baths. In May 1307 he was murdered there, and the siege was over. (Thirty years later the Marinids came back, and that time they got in.)\n\nTomorrow: Spain before Spain, in 3 questions. Follow so you don’t miss it.\n\n#history #geography #maps #tlemcen #algeria\n\nBorders: Cliopatria / Seshat (CC BY 4.0), simplified. City walls: approximate",
    "tiktok": "6b2f283b73b72b98a4ee26e0",
    "instagram": "6b2f283b1190b2fe84d7a3c0",
-   "status": "scheduled",
+   "status": "sent",
    "note": "WAIT, WHAT? raconté par la voix A et l’épingle (28,3 s). Mention IA sur les deux réseaux. Nouveau : zoom jusqu’aux remparts des deux villes et petits dessins sur la carte (moteur v6.1). Question à deux camps dès la 2e seconde (décision du bilan 3). Fiche : specs/tlemcen_siege.json. Version b : la question « Surrender, or hold out? » est aussi écrite à l’écran, sous l’accroche, quand la voix la dit."
   },
   {
@@ -452,7 +452,7 @@
    "caption": "Swipe to make Poland disappear. (Don’t worry, it comes back.)\n\n1772, 1793, 1795: the Kingdom of Prussia, the Russian Empire and the Habsburg Monarchy take three bites out of the Polish–Lithuanian Commonwealth. Then Napoleon’s Duchy of Warsaw, and in 1918 Poland is back, after 123 years off the map.\n\nWhich lost country should we swipe next? Comment one.\n\n1 city + 1 date = guess who ruled it → realmguessr.com\n\n#history #geography #maps #poland #polska\n\nBorders: Cliopatria / Seshat (CC BY 4.0), simplified. Last map: 1922",
    "tiktok": "6b2d0030a67e7d5caa8afc8b",
    "instagram": "6b2d3284bc1a406ff0a3a4bc",
-   "status": "scheduled",
+   "status": "sent",
    "note": "Carrousel TikTok SWIPE THE MAP #1 (nouveau concept). Refait le 24 déc. avec les VRAIS NOMS, le visage choisi par le créateur (yeux simples) et sans la source sur l’image. TEST demandé par le créateur : l’épingle sur un carrousel, oui ou non ? Celui-ci l’a, celui d’Alger (3 janv.) ne l’a pas ; à comparer. La version sans personnage (\"url_sans_personnage\") reste en réserve. Fiche : specs/swipe_poland.json. Les mots « poland 123 years off the map » et « poland disappearing » ont déjà amené des gens (808 vues en novembre) : les garder dans la légende. Recomposé le 24 déc. après-midi (capture du créateur) : TikTok rogne parfois les photos en haut et en bas (il ne garde que les pixels 268 à 1652 et écrit la légende dessous). Tout le texte tient maintenant entre 430 et 1440 : lisible dans les deux affichages. AUSSI SUR INSTAGRAM (créateur, 24 déc. : « profites-en pour les publier sur Instagram aussi, on perd pas de contenu ») : mêmes diapos découpées en 1080x1350, liens dans url_instagram.",
    "alt": [
     "Cover: Swipe to make Poland disappear. Map of 1771: the Polish–Lithuanian Commonwealth between the Kingdom of Prussia, the Russian Empire and the Habsburg Monarchy.",
@@ -479,7 +479,7 @@
    "caption": "Spain before Spain: 3 cities, 3 rulers. Hint: it’s never “Spain”. Which one fooled you: 1, 2 or 3?\n\nFor centuries, these cities were ruled from Córdoba, from Marrakesh and from Fez.\n\n1 city + 1 date = guess who ruled it → realmguessr.com\n\n#history #geography #maps #spain #españa\n\nAnswers: Seville 1200 → Almohad Caliphate · Toledo 1000 → Caliphate of Córdoba · Gibraltar 1350 → Marinid Sultanate\n\nBorders: Cliopatria / Seshat (CC BY 4.0), simplified",
    "tiktok": "6b2f2a8a20526577bb9a5ea2",
    "instagram": "6b2f2a8a2b0a871074135e5e",
-   "status": "scheduled",
+   "status": "sent",
    "note": "QUIZ EXPRESS #8, écran du jeu (point de comparaison avec le quiz sans encadrés du 5 janv.). Aucune réponse ne contient le nom de sa ville (critique de @thessaloniceus). Fiche : specs/quiz8_spain.json."
   },
   {
@@ -490,7 +490,7 @@
    "caption": "Who left the USSR last? Write your guess before the map tells you. 🗺️\n\nThe Soviet Union was founded on 30 December 1922, 104 years ago today. Lithuania walked out first, on 11 March 1990. By November 1991, only two republics were left inside.\n\nFollow for more maps gone mad.\n\n#history #geography #maps #ussr #sovietunion\n\nBorders: Cliopatria / Seshat (CC BY 4.0), simplified",
    "tiktok": "6b2f30541190b2fe84da2760",
    "instagram": "6b2f3055b240e18b87c48a46",
-   "status": "scheduled",
+   "status": "sent",
    "note": "MAPS GONE MAD sans voix ni personnage (31 s). Même mécanique que Grenade (vendredi, avec la voix) : la comparaison de la semaine. La réponse (le Kazakhstan) n’est ni dans la légende ni dans les hashtags. Carte corrigée : la base range la Tchécoslovaquie dans l’URSS, et le moteur coupait la carte avant la pointe de la Sibérie. Fiche : specs/who_left_ussr_last.json."
   },
   {
@@ -521,9 +521,9 @@
    "due": "2027-01-01T13:00:00+01:00",
    "end": "game",
    "caption": "We rebuilt our history game. RealmGuessr 2.0 is out. 🗺️\n\nOne city, one year: who ruled it? Pick an answer, and the whole country lights up on the map, inside its real borders. New: 357 flags to recognise, empires to name by their shape, and a ranking where everyone starts from zero this January.\n\nHow many did you get: 0, 1, 2 or 3? 👇\n\nPlay free, in your browser → realmguessr.com\n\n#history #geography #maps #flags #historygame\n\nAnswers: the Russian Empire (Warsaw, 1880), the Republic of Venice, and the empire of Alexander the Great.\n\nBorders: Cliopatria / Seshat (CC BY 4.0), simplified",
-   "tiktok": null,
-   "instagram": null,
-   "status": "todo",
+   "tiktok": "6b362f955871fb99d5cd07c7",
+   "instagram": "6b362f95066df54c82022e9b",
+   "status": "scheduled",
    "note": "LANCEMENT DE LA 2.0 (25 s, voix), première vidéo filmée dans le vrai jeu (rgplay.py). Avant / après, puis Varsovie 1880, le drapeau de Venise et l’empire d’Alexandre ; fin « How many did you get? 0, 1, 2 or 3? ». Fiche : specs/play_launch.json. Case IA cochée."
   },
   {
@@ -538,14 +538,25 @@
    "note": "Vidéo de l’article du 1er janv., voix A et épingle (27 s). Mention IA sur les deux réseaux. Prototype de LAST CITY STANDING. Source pour Christophe Colomb : le prologue de son journal (« I saw the royal banners […] and I saw the Moorish king come out at the gate »). Fiche : specs/granada_1492.json. Version b (31 déc.) : le téléphone de fin montre la vraie page de l’article sur le nouveau site."
   },
   {
+   "file": "51_sat_flag_quiz_1.mp4",
+   "url": "https://raw.githubusercontent.com/QuentinM13/realmguessr-media/main/v/51_sat_flag_quiz_1.mp4",
+   "due": "2027-01-02T13:00:00+01:00",
+   "end": "game",
+   "caption": "Four real flags. One of them is completely white. 🏳️ Whose are they?\n\nWhich one looks fake to you: 1, 2, 3 or 4? 👇\n\nThe flag quiz is new in RealmGuessr → realmguessr.com\n\n#history #flags #vexillology #geography #quiz\n\nAnswers: 1. France, 1815 to 1830, the white of the Bourbon kings. 2. Hungary, 1956: the communist emblem was cut out. 3. Gaddafi’s Libya, 1977 to 2011. 4. The Republic of Genoa. England flies the same cross, and medieval Georgia’s came with four smaller ones.\n\nBorders: Cliopatria / Seshat (CC BY 4.0), simplified",
+   "tiktok": null,
+   "instagram": null,
+   "status": "todo",
+   "note": "FLAG QUIZ #1 (30 s, voix), filmé dans le vrai jeu (rgplay.py). Drapeaux qui ont l’air faux : France 1815-1830, Hongrie 1956, Libye verte, Gênes. La Géorgie médiévale est une mauvaise réponse voulue par le jeu (une grande croix et quatre petites) : dit dans la légende. Fiche : specs/play_flags1.json. Case IA cochée."
+  },
+  {
    "file": "48_sat_hardest7_kirkwall.mp4",
    "url": "https://raw.githubusercontent.com/QuentinM13/realmguessr-media/main/v/48_sat_hardest7_kirkwall.mp4",
    "due": "2027-01-02T20:00:00+01:00",
    "end": "follow",
    "caption": "Kirkwall, 1200. Who ruled it? One of the hardest questions in RealmGuessr.\n\nDid you get it? Yes or no. Follow for next Saturday’s question.\n\n#history #geography #maps #orkney #scotland\n\nAnswer: the Kingdom of Norway. In 1468, King Christian I pledged Orkney to pay for his daughter’s wedding to the King of Scots. The money never came, and Scotland annexed the islands in 1472. Should they go back?\n\nBorders: Cliopatria / Seshat (CC BY 4.0), simplified",
-   "tiktok": null,
-   "instagram": null,
-   "status": "todo",
+   "tiktok": "6b362fb16fcef7f14c79a7e9",
+   "instagram": "6b362fb2bb0f54f22dce1d04",
+   "status": "scheduled",
    "note": "THE HARDEST QUESTION #7, à programmer le samedi 2 janv. Kirkwall au lieu de Salzbourg (la réponse contenait le nom de la ville). Le serpent de mer caché passe vers la 8e seconde : NE JAMAIS en parler dans la légende ; si quelqu’un le voit, lui répondre. Fiche : specs/hardest7_kirkwall.json."
   },
   {
@@ -564,10 +575,10 @@
    "due": "2027-01-03T13:00:00+01:00",
    "end": "game",
    "caption": "One city, seven maps: 1,000 years of borders around Algiers. Swipe.\n\nThe Fatimid Caliphate, the Almoravid Empire, the Almohad Caliphate, the Kingdom of Tlemcen, the Regency of Algiers, French Algeria, independent Algeria: from a small port founded around 960 to the capital of Africa's largest country.\n\nWhich city should we map next? Comment one.\n\n#history #geography #maps #algeria #algiers\n\nBorders: Cliopatria / Seshat (CC BY 4.0), simplified",
-   "tiktok": null,
-   "instagram": null,
-   "status": "todo",
-   "note": "Carrousel TikTok ONE CITY, MANY MAPS #2, prêt. À programmer le samedi 2 janv., TikTok ET Instagram. Refait le 24 déc. avec les VRAIS NOMS (califat fatimide, califat almohade, royaume de Tlemcen, régence d’Alger) et sans la source sur l’image. SANS l’épingle, exprès : à comparer avec la Pologne (29 déc.), qui l’a. 9 diapos : si celui de Constantinople (27 déc., 9 diapos aussi) est peu regardé, en garder 6 (fiche : specs/one_city_algiers.json). Recomposé le 24 déc. après-midi (capture du créateur) : TikTok rogne parfois les photos en haut et en bas (il ne garde que les pixels 268 à 1652 et écrit la légende dessous). Tout le texte tient maintenant entre 430 et 1440 : lisible dans les deux affichages. AUSSI SUR INSTAGRAM (créateur, 24 déc. : « profites-en pour les publier sur Instagram aussi, on perd pas de contenu ») : mêmes diapos découpées en 1080x1350, liens dans url_instagram.",
+   "tiktok": "6b36303ebb0f54f22dce4f27",
+   "instagram": "6b363048066df54c820278ea",
+   "status": "scheduled",
+   "note": "Carrousel TikTok ONE CITY, MANY MAPS #2, prêt. À programmer le samedi 2 janv., TikTok ET Instagram. Refait le 24 déc. avec les VRAIS NOMS (califat fatimide, califat almohade, royaume de Tlemcen, régence d’Alger) et sans la source sur l’image. SANS l’épingle, exprès : à comparer avec la Pologne (29 déc.), qui l’a. 9 diapos gardées : celui de Constantinople, 9 diapos aussi, est le deuxième meilleur score TikTok (914 vues) (fiche : specs/one_city_algiers.json). Recomposé le 24 déc. après-midi (capture du créateur) : TikTok rogne parfois les photos en haut et en bas (il ne garde que les pixels 268 à 1652 et écrit la légende dessous). Tout le texte tient maintenant entre 430 et 1440 : lisible dans les deux affichages. AUSSI SUR INSTAGRAM (créateur, 24 déc. : « profites-en pour les publier sur Instagram aussi, on perd pas de contenu ») : mêmes diapos découpées en 1080x1350, liens dans url_instagram.",
    "alt": [
     "Cover: One city, seven maps. 1,000 years of borders around Algiers.",
     "Around 960, founded by Berbers: Bologhin ibn Ziri founds the city in the name of the Fatimid caliph.",
@@ -592,15 +603,26 @@
    ]
   },
   {
-   "file": "49_sun_sundayrun8_day1.mp4",
-   "url": "https://raw.githubusercontent.com/QuentinM13/realmguessr-media/main/v/49_sun_sundayrun8_day1.mp4",
+   "file": "52_sun_empire_quiz_1.mp4",
+   "url": "https://raw.githubusercontent.com/QuentinM13/realmguessr-media/main/v/52_sun_empire_quiz_1.mp4",
    "due": "2027-01-03T20:00:00+01:00",
    "end": "game",
-   "caption": "Day 1 of your 2027 streak. 🔥 How long will you last: 7, 30 or 100 days?\n\nIn RealmGuessr, coming back every day keeps your streak alive, with rewards on the way. Warm up with these 3.\n\n1 city + 1 date = guess who ruled it → realmguessr.com\n\n#history #geography #maps #quiz #historygame\n\nAnswers: Naples 1700 → Spanish Empire · Tangier 1670 → Kingdom of England · Stralsund 1700 → Kingdom of Sweden\n\nBorders: Cliopatria / Seshat (CC BY 4.0), simplified",
+   "caption": "Can you name an empire from its shape alone? The last one is brutal.\n\nDid you get number 4? Yes or no 👇\n\nPlay free, in your browser → realmguessr.com\n\n#history #geography #maps #empire #quiz\n\nAnswers: 1. The Soviet Union, 1950. 2. The Ottoman Empire, 1600. 3. Austria-Hungary, 1900. 4. The Golden Horde, 1350.\n\nBorders: Cliopatria / Seshat (CC BY 4.0), simplified",
    "tiktok": null,
    "instagram": null,
    "status": "todo",
-   "note": "SUNDAY RUN #8, écran du jeu, à programmer le samedi 2 janv. Fiche : specs/sundayrun8_day1.json."
+   "note": "EMPIRE QUIZ #1 (27 s, voix), filmé dans le vrai jeu. Remplace SUNDAY RUN #8 (ancien écran). L’URSS en rouge dès la première image. Fiche : specs/play_empires1.json. Case IA cochée."
+  },
+  {
+   "file": "53_mon_the_closest_1.mp4",
+   "url": "https://raw.githubusercontent.com/QuentinM13/realmguessr-media/main/v/53_mon_the_closest_1.mp4",
+   "due": "2027-01-04T13:00:00+01:00",
+   "end": "game",
+   "caption": "Which city is closer to Paris: London or Lyon? 🧭 It gets harder after that.\n\nHow many did you get, out of 4? 👇\n\nPlay free, in your browser → realmguessr.com\n\n#geography #maps #europe #quiz #historygame\n\nAnswers: Paris → London (345 km, Lyon is 390) · Copenhagen → Berlin (355 km, Oslo is 485) · Rome → Tunis (605 km, Vienna is 765) · Algiers → Barcelona (520 km, Tunis is 625). Straight lines, rounded.\n\nBorders: Cliopatria / Seshat (CC BY 4.0), simplified",
+   "tiktok": null,
+   "instagram": null,
+   "status": "todo",
+   "note": "THE CLOSEST #1 (28 s, voix), filmé dans le vrai jeu. Distances vérifiées avec les coordonnées du jeu. Écarté : Stockholm → Tallinn, les deux étiquettes se chevauchent sur l’écran d’un téléphone. Fiche : specs/play_closest1.json. Case IA cochée."
   },
   {
    "file": "41_islands_sea_monsters_1_saint_barts.mp4",
@@ -608,15 +630,15 @@
    "due": "2027-01-04T20:00:00+01:00",
    "end": "follow",
    "caption": "Saint Barts was Swedish. Sound on 🔊\n\nIn 1784, the Kingdom of France hands the island over to the Kingdom of Sweden, in exchange for trading rights in Gothenburg. Its capital is named after King Gustav III: Gustavia. In 1877 the islanders vote on going back to France: 350 yes, 1 no. The flag changes in March 1878.\n\nWhich island should we visit next? Comment one.\n\n#history #geography #maps #sverige #stbarts\n\nBorders: Cliopatria / Seshat (CC BY 4.0), simplified. Coast: GSHHG",
-   "tiktok": null,
-   "instagram": null,
-   "status": "todo",
+   "tiktok": "6b362fb2bb0f54f22dce1d05",
+   "instagram": "6b362fb26fcef7f14c79a7ef",
+   "status": "scheduled",
    "note": "ISLANDS & SEA MONSTERS #1 (nouveau concept) : l’épingle raconte, le serpent de mer s’étonne. 25,6 s. VALIDÉE par le créateur le 24 déc. (visage aux yeux simples, voix du serpent n° 1, bf_lily) ; il se méfie des voix transformées : regarder si les commentaires parlent de cette voix. Prend la place du récit du lundi 4 janv. À programmer le samedi 2 janv., TikTok ET Instagram, mention IA sur les deux (isAiGenerated: true). Vise la Suède, le Royaume-Uni et les États-Unis. Fiche : specs/duo_stbarts.json."
   },
   {
    "file": "40_guess_empire2_video_france1811.mp4",
    "url": "https://raw.githubusercontent.com/QuentinM13/realmguessr-media/main/v/40_guess_empire2_video_france1811.mp4",
-   "due": "2027-01-07T13:00:00+01:00",
+   "due": "2027-01-06T13:00:00+01:00",
    "end": "follow",
    "caption": "Which empire is this? Sound on 🔊\n\nHamburg, Rome and Dubrovnik were all inside. It bordered the Ottoman Empire. And its emperor made his baby son King of Rome.\n\nWhich clue gave it away? Comment 1, 2 or 3.\n\n#history #geography #maps #guesstheempire #mapquiz\n\nBorders: Cliopatria / Seshat (CC BY 4.0), simplified",
    "tiktok": null,
@@ -627,13 +649,24 @@
   {
    "file": "42_whose_hero_1_marie_curie.mp4",
    "url": "https://raw.githubusercontent.com/QuentinM13/realmguessr-media/main/v/42_whose_hero_1_marie_curie.mp4",
-   "due": "2027-01-14T13:00:00+01:00",
+   "due": "2027-01-13T13:00:00+01:00",
    "end": "follow",
    "caption": "Marie Curie: Polish or French? One word in the comments 👇\n\nShe was born Maria Skłodowska in Warsaw, in 1867, when the city was part of the Russian Empire. In 1891 she left for Paris. In 1898, she and Pierre proposed a name for the element they had just discovered: polonium, after her homeland, then split between three empires.\n\nFollow for the next hero two countries fight over.\n\n#mariecurie #history #geography #polska #france\n\nBorders: Cliopatria / Seshat (CC BY 4.0), simplified",
    "tiktok": null,
    "instagram": null,
    "status": "todo",
    "note": "SÉRIE CONFIRMÉE par le créateur le 24 déc. à 15 h : « tant que ça parle de pays, de drapeaux, de frontières, que ça reste dans notre vibe, dans notre ADN, c'est trop bien » (sa remarque de 14 h 50, « un essai », ne compte plus). Suite : #2 Mozart le 27 janv., jour de sa naissance ; #3 Napoléon le 18 févr. LABO : WHOSE HERO? #1. 20,7 s, voix A, l’épingle en Marie Curie, le mot POLONIUM écrit à la place de la Pologne disparue, fin qui revient à la première image. À programmer le samedi 9 janv., TikTok ET Instagram, mention IA sur les deux (isAiGenerated: true). Vise la Pologne et la France. On ne tranche jamais, ni dans la vidéo, ni dans la légende. Faits et sources : claude/realmguessr_idees.md §4.10. Fiche : specs/hero_curie.json."
+  },
+  {
+   "file": "49_sun_sundayrun8_day1.mp4",
+   "url": "https://raw.githubusercontent.com/QuentinM13/realmguessr-media/main/v/49_sun_sundayrun8_day1.mp4",
+   "due": null,
+   "end": "game",
+   "caption": "Day 1 of your 2027 streak. 🔥 How long will you last: 7, 30 or 100 days?\n\nIn RealmGuessr, coming back every day keeps your streak alive, with rewards on the way. Warm up with these 3.\n\n1 city + 1 date = guess who ruled it → realmguessr.com\n\n#history #geography #maps #quiz #historygame\n\nAnswers: Naples 1700 → Spanish Empire · Tangier 1670 → Kingdom of England · Stralsund 1700 → Kingdom of Sweden\n\nBorders: Cliopatria / Seshat (CC BY 4.0), simplified",
+   "tiktok": null,
+   "instagram": null,
+   "status": "annule",
+   "note": "NE PAS PUBLIER : elle montre l’ancien écran du jeu, disparu le 30 déc. Ses trois questions (Naples 1700, Tanger 1670, Stralsund 1700) reviennent filmées dans le vrai jeu le 10 janv. (SUNDAY RUN #9). Fiche : specs/sundayrun8_day1.json."
   }
  ],
  "buffer": {
