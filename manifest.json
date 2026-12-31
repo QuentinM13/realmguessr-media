@@ -506,25 +506,25 @@
   },
   {
    "file": "46c_thu_true_or_false_7_ussr.mp4",
-   "url": "https://raw.githubusercontent.com/QuentinM13/realmguessr-media/main/v/46b_thu_true_or_false_7_ussr.mp4",
+   "url": "https://raw.githubusercontent.com/QuentinM13/realmguessr-media/main/v/46c_thu_true_or_false_7_ussr.mp4",
    "due": "2026-12-31T20:00:00+01:00",
    "end": "game",
    "caption": "The USSR was born in 1917. True or false? One number in the comments: 1917 or 1922?\n\n1 city + 1 date = guess who ruled it → realmguessr.com\n\n#history #geography #maps #ussr #truefalse\n\nAnswer: false. 1917 is the year of the Russian Revolution. The Soviet Union was founded on 30 December 1922, and dissolved on 26 December 1991.\n\nBorders: Cliopatria / Seshat (CC BY 4.0), simplified",
    "tiktok": "6b2f2a8b73b72b98a4eed90c",
    "instagram": "6b2f2a8b2b0a871074135e5f",
    "status": "scheduled",
-   "note": "TRUE OR FALSE #7 (15 s), sans encadrés : premier vrai ou faux avec une grande forme colorée dès la première image. Fiche : specs/tf7_ussr.json. Version b : l’est de la Sibérie est coloré jusqu’au bord."
+   "note": "TRUE OR FALSE #7 (15 s), sans encadrés : premier vrai ou faux avec une grande forme colorée dès la première image. Fiche : specs/tf7_ussr.json. Version b : l’est de la Sibérie est coloré jusqu’au bord. Version c (31 déc.) : le téléphone de fin montre le vrai écran de la 2.0 (Leningrad 1925), plus le dessin de l’ancien jeu."
   },
   {
-   "file": "47_fri_granada_1492.mp4",
-   "url": "https://raw.githubusercontent.com/QuentinM13/realmguessr-media/main/v/47_fri_granada_1492.mp4",
+   "file": "47b_fri_granada_1492.mp4",
+   "url": "https://raw.githubusercontent.com/QuentinM13/realmguessr-media/main/v/47b_fri_granada_1492.mp4",
    "due": "2027-01-01T20:00:00+01:00",
    "end": "article",
    "caption": "Toledo, Seville or Granada: which city fell last? Happy New Year! 🎉\n\nOn 2 January 1492, its last ruler rode out and handed over the keys. A sailor in the crowd wrote about it in his journal. You know his name.\n\nHow to guess who ruled a city in Muslim Spain: realmguessr.com/articles/al-andalus-711-1492\n\n#history #geography #maps #alandalus #españa\n\nBorders: Cliopatria / Seshat (CC BY 4.0), simplified",
    "tiktok": "6b2f2e591190b2fe84d97be7",
    "instagram": "6b2f2e591190b2fe84d97bea",
    "status": "scheduled",
-   "note": "Vidéo de l’article du 1er janv., voix A et épingle (27 s). Mention IA sur les deux réseaux. Prototype de LAST CITY STANDING. Source pour Christophe Colomb : le prologue de son journal (« I saw the royal banners […] and I saw the Moorish king come out at the gate »). Fiche : specs/granada_1492.json."
+   "note": "Vidéo de l’article du 1er janv., voix A et épingle (27 s). Mention IA sur les deux réseaux. Prototype de LAST CITY STANDING. Source pour Christophe Colomb : le prologue de son journal (« I saw the royal banners […] and I saw the Moorish king come out at the gate »). Fiche : specs/granada_1492.json. Version b (31 déc.) : le téléphone de fin montre la vraie page de l’article sur le nouveau site."
   },
   {
    "file": "48_sat_hardest7_kirkwall.mp4",
