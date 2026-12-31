@@ -1,0 +1,91 @@
+{
+ "name": "six_questions_1",
+ "title": "",
+ "beat": true,
+ "cut": true,
+ "facts": false,
+ "think": 3.0,
+ "hold": 1.5,
+ "intro": {
+  "type": "title",
+  "title": "6 questions.\n30 seconds.",
+  "map": 1500,
+  "d": 1.5,
+  "size": 6.6,
+  "top": 6,
+  "box": [
+   -13,
+   36,
+   25,
+   57
+  ]
+ },
+ "questions": [
+  {
+   "flag": "rda",
+   "choices": [
+    "empire-allemand",
+    "rda",
+    "weimar",
+    "tchecoslovaquie"
+   ]
+  },
+  {
+   "empire": "varsovie-1600",
+   "choices": [
+    "Kingdom of Sweden",
+    "Holy Roman Empire",
+    "Polish-Lithuanian Commonwealth",
+    "Kingdom of Hungary"
+   ]
+  },
+  {
+   "id": "bordeaux-1310",
+   "choices": [
+    "Kingdom of France",
+    "Kingdom of Navarre",
+    "Crown of Aragon",
+    "Kingdom of England"
+   ]
+  },
+  {
+   "tf": "barcelone-1650",
+   "claim": "Kingdom of France"
+  },
+  {
+   "near": "Berlin",
+   "among": [
+    "Munich",
+    "Frankfurt",
+    "Copenhagen",
+    "Warsaw"
+   ]
+  },
+  {
+   "flagof": "dublin-1700",
+   "flags": [
+    "irlande-1922",
+    "ecosse",
+    "irlande-harpe",
+    "norvege-lion"
+   ]
+  }
+ ],
+ "end": {
+  "q": "How many\ndid you get?",
+  "map": 1600,
+  "box": [
+   -13,
+   36,
+   25,
+   57
+  ],
+  "d": 4.0,
+  "nuit": 92,
+  "urltop": 21.6,
+  "url_line": "Free, right in your browser.<br>New season: January 2027.",
+  "arms": "12 coats of arms to earn",
+  "armstop": 35.2,
+  "armsat": 1.5
+ }
+}

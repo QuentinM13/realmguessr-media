@@ -501,7 +501,7 @@
    "caption": "You asked: \"Ottomans?\" Here they are, every year from 1305 to 1922. 🗺️\n\nA tiny principality next to Byzantium takes Constantinople in 1453, Cairo in 1517, and is stopped at Vienna in 1683. The sultanate ends in 1922, and the caliphate in 1924.\n\nWhich empire should we play next? Comment an empire, or a city + a year.\n\n#history #geography #maps #ottomanempire #istanbul\n\nBorders: Cliopatria / Seshat (CC BY 4.0), simplified",
    "tiktok": "6b2b137726d3a0dbe54faae3",
    "instagram": "6b2b137826d3a0dbe54fab00",
-   "status": "scheduled",
+   "status": "sent",
    "note": "LABO : ASK THE MAP #2, les frontières ottomanes année par année (vrai commentaire « Ottomans? »). Refaite le 23 déc. dans la nuit : pseudo de la personne (@ecggg31, demande du créateur), doré et bleu foncé, première image plus forte (« 600 years in 22 seconds. »). Même date, même légende. Fiche : specs/ask_the_map_2_ottomans.json."
   },
   {
@@ -516,15 +516,15 @@
    "note": "TRUE OR FALSE #7 (15 s), sans encadrés : premier vrai ou faux avec une grande forme colorée dès la première image. Fiche : specs/tf7_ussr.json. Version b : l’est de la Sibérie est coloré jusqu’au bord. Version c (31 déc.) : le téléphone de fin montre le vrai écran de la 2.0 (Leningrad 1925), plus le dessin de l’ancien jeu. Version d (31 déc., 13 h) : l’URSS tient en entier dans l’image, jusqu’au détroit de Béring (créateur : « coupée des deux côtés, c’est vraiment pas beau »). Fiche : specs/tf7_ussr.json."
   },
   {
-   "file": "50b_fri_launch_2_0.mp4",
-   "url": "https://raw.githubusercontent.com/QuentinM13/realmguessr-media/main/v/50b_fri_launch_2_0.mp4",
+   "file": "50c_fri_launch_2_0.mp4",
+   "url": "https://raw.githubusercontent.com/QuentinM13/realmguessr-media/main/v/50c_fri_launch_2_0.mp4",
    "due": "2027-01-01T13:00:00+01:00",
    "end": "game",
-   "caption": "We rebuilt our history game. RealmGuessr 2.0 is out. 🗺️\n\nOne city, one year: who ruled it? Pick an answer, and the whole country lights up on the map, inside its real borders. New: 357 flags to recognise, empires to name by their shape, and a new season that starts today.\n\nHow many did you get: 0, 1, 2 or 3? 👇\n\nPlay free, in your browser → realmguessr.com\n\n#history #geography #maps #flags #historygame\n\nAnswers: the First French Empire (Rome, 1810), the Holy Roman Empire, and the empire of Alexander the Great.\n\nBorders: Cliopatria / Seshat (CC BY 4.0), simplified",
+   "caption": "We rebuilt our history game. RealmGuessr 2.0 is out. 🗺️\n\nOne city, one year: who ruled it? Pick an answer, and the whole country lights up on the map, inside its real borders. New: 519 flags to recognise, empires to name by their shape, and a new season that starts today.\n\nHow many did you get: 0, 1, 2 or 3? 👇\n\nPlay free, in your browser → realmguessr.com\n\n#history #geography #maps #flags #historygame\n\nAnswers: the First French Empire (Rome, 1810), the Holy Roman Empire, and the empire of Alexander the Great.\n\nBorders: Cliopatria / Seshat (CC BY 4.0), simplified",
    "tiktok": "6b362f955871fb99d5cd07c7",
    "instagram": "6b362f95066df54c82022e9b",
    "status": "scheduled",
-   "note": "LANCEMENT DE LA 2.0 (26 s, voix), filmé dans le vrai jeu (rgplay.py). Avant / après sur l’Europe de 1300, puis Rome 1810, le drapeau du Saint-Empire et l’empire d’Alexandre ; fin « How many did you get? 0, 1, 2 or 3? » et « New season: January 2027. ». Version b (31 déc., 13 h, retours du créateur) : plus de Russie coupée des deux côtés, « new season » au lieu de « new ranking ». Fiche : specs/play_launch.json. Case IA cochée ; sur TikTok, « Your brand » aussi (il fait la promotion de notre jeu)."
+   "note": "LANCEMENT DE LA 2.0 (26 s, voix), filmé dans le vrai jeu (rgplay.py). Avant / après sur l’Europe de 1300, puis Rome 1810, le drapeau du Saint-Empire et l’empire d’Alexandre ; fin « How many did you get? 0, 1, 2 or 3? » et « New season: January 2027. ». Version b (31 déc., 13 h, retours du créateur) : plus de Russie coupée des deux côtés, « new season » au lieu de « new ranking ». Version c (31 déc., 14 h) : la barre de menu du site n’apparaît plus trois images durant au début de la première question ; « 519 flags » dans la légende (en ligne depuis le 31 déc., 11 h 42). Fiche : specs/play_launch.json. Case IA cochée ; sur TikTok, « Your brand » aussi (il fait la promotion de notre jeu)."
   },
   {
    "file": "47b_fri_granada_1492.mp4",
@@ -634,6 +634,17 @@
    "instagram": "6b362fb26fcef7f14c79a7ef",
    "status": "scheduled",
    "note": "ISLANDS & SEA MONSTERS #1 (nouveau concept) : l’épingle raconte, le serpent de mer s’étonne. 25,6 s. VALIDÉE par le créateur le 24 déc. (visage aux yeux simples, voix du serpent n° 1, bf_lily) ; il se méfie des voix transformées : regarder si les commentaires parlent de cette voix. Prend la place du récit du lundi 4 janv. À programmer le samedi 2 janv., TikTok ET Instagram, mention IA sur les deux (isAiGenerated: true). Vise la Suède, le Royaume-Uni et les États-Unis. Fiche : specs/duo_stbarts.json."
+  },
+  {
+   "file": "54_tue_six_questions_1.mp4",
+   "url": "https://raw.githubusercontent.com/QuentinM13/realmguessr-media/main/v/54_tue_six_questions_1.mp4",
+   "due": "2027-01-05T20:00:00+01:00",
+   "end": "game",
+   "caption": "6 questions. 30 seconds. 6 ways to play. ⏱️\n\nHow many did you get, out of 6? One number 👇\n\nA flag, an empire by its shape, a city, a true or false, the closest city, and the flag that flew over it. It’s all in RealmGuessr 2.0, free in your browser → realmguessr.com\n\n#history #geography #flags #maps #quiz\n\nAnswers: 1. East Germany. 2. Poland-Lithuania, 1600. 3. Bordeaux, 1310: the Kingdom of England. 4. True: Barcelona was under the King of France from 1641 to 1652. 5. Copenhagen, 355 km from Berlin (Frankfurt is 425). 6. Dublin, 1700: the golden harp. The green, white and orange flag came more than a century later.\n\nBorders: Cliopatria / Seshat (CC BY 4.0), simplified",
+   "tiktok": null,
+   "instagram": null,
+   "status": "todo",
+   "note": "SIX QUESTIONS #1 (32,5 s, SANS VOIX, musique originale du kit), filmé dans le vrai jeu : l’idée du créateur (« un avec voix et un sans voix, mais différent, pour montrer les nouvelles fonctionnalités »). Six genres de questions à la suite, coupes nettes sur la musique, les douze blasons à la fin. À comparer avec le lancement (voix). Fiche : specs/play_six_questions.json. Case IA cochée ; sur TikTok, « Your brand » aussi (il présente les nouveautés du jeu)."
   },
   {
    "file": "40_guess_empire2_video_france1811.mp4",
