@@ -1,0 +1,68 @@
+{
+ "name": "empire_quiz_1",
+ "title": "Empire quiz #1",
+ "voice": {
+  "name": "af_heart",
+  "speed": 1.12
+ },
+ "questions": [
+  {
+   "empire": "moscou-1950",
+   "choices": [
+    "Soviet Union",
+    "British Empire",
+    "Kingdom of Greece",
+    "Republic of Turkey"
+   ],
+   "think": 2.4,
+   "say": "Four empires. The last one is brutal.",
+   "sayAfter": "The Soviet Union. Easy.",
+   "hold": 2.4
+  },
+  {
+   "empire": "istanbul-1600",
+   "choices": [
+    "Republic of Venice",
+    "Habsburg Monarchy",
+    "Ottoman Empire",
+    "Safavid Empire"
+   ],
+   "think": 2.6,
+   "say": "This one?",
+   "sayAfter": "The Ottoman Empire.",
+   "hold": 2.3
+  },
+  {
+   "empire": "vienne-1900",
+   "think": 2.6,
+   "say": "A bit harder.",
+   "sayAfter": "Austria-Hungary.",
+   "hold": 2.3,
+   "choices": [
+    "German Empire",
+    "Austria-Hungary",
+    "Ottoman Empire",
+    "Kingdom of Italy"
+   ]
+  },
+  {
+   "empire": "sarai-1350",
+   "think": 3.2,
+   "say": "And now, the hard one.",
+   "sayAfter": "The Golden Horde.",
+   "hold": 2.8,
+   "choices": [
+    "Ilkhanate",
+    "Grand Duchy of Lithuania",
+    "Golden Horde",
+    "Mamluk Sultanate"
+   ]
+  }
+ ],
+ "end": {
+  "q": "Did you get\nnumber 4?",
+  "sub": "Yes or no",
+  "say": "Did you get number four? Yes, or no?",
+  "map": 1300
+ }
+}

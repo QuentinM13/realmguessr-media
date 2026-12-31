@@ -516,6 +516,17 @@
    "note": "TRUE OR FALSE #7 (15 s), sans encadrés : premier vrai ou faux avec une grande forme colorée dès la première image. Fiche : specs/tf7_ussr.json. Version b : l’est de la Sibérie est coloré jusqu’au bord. Version c (31 déc.) : le téléphone de fin montre le vrai écran de la 2.0 (Leningrad 1925), plus le dessin de l’ancien jeu."
   },
   {
+   "file": "50_fri_launch_2_0.mp4",
+   "url": "https://raw.githubusercontent.com/QuentinM13/realmguessr-media/main/v/50_fri_launch_2_0.mp4",
+   "due": "2027-01-01T13:00:00+01:00",
+   "end": "game",
+   "caption": "We rebuilt our history game. RealmGuessr 2.0 is out. 🗺️\n\nOne city, one year: who ruled it? Pick an answer, and the whole country lights up on the map, inside its real borders. New: 357 flags to recognise, empires to name by their shape, and a ranking where everyone starts from zero this January.\n\nHow many did you get: 0, 1, 2 or 3? 👇\n\nPlay free, in your browser → realmguessr.com\n\n#history #geography #maps #flags #historygame\n\nAnswers: the Russian Empire (Warsaw, 1880), the Republic of Venice, and the empire of Alexander the Great.\n\nBorders: Cliopatria / Seshat (CC BY 4.0), simplified",
+   "tiktok": null,
+   "instagram": null,
+   "status": "todo",
+   "note": "LANCEMENT DE LA 2.0 (25 s, voix), première vidéo filmée dans le vrai jeu (rgplay.py). Avant / après, puis Varsovie 1880, le drapeau de Venise et l’empire d’Alexandre ; fin « How many did you get? 0, 1, 2 or 3? ». Fiche : specs/play_launch.json. Case IA cochée."
+  },
+  {
    "file": "47b_fri_granada_1492.mp4",
    "url": "https://raw.githubusercontent.com/QuentinM13/realmguessr-media/main/v/47b_fri_granada_1492.mp4",
    "due": "2027-01-01T20:00:00+01:00",

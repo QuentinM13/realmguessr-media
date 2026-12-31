@@ -1,0 +1,12 @@
+{
+ "name": "the_closest_1",
+ "title": "The closest #1",
+ "voice": {"name": "af_heart", "speed": 1.12},
+ "questions": [
+  {"near": "Paris", "among": ["Lyon", "London", "Bordeaux", "Marseille"], "think": 2.8, "say": "Which city is the closest to Paris?", "sayAfter": "London! Closer than Lyon.", "hold": 2.7},
+  {"near": "Stockholm", "among": ["Oslo", "Copenhagen", "Helsinki", "Tallinn"], "think": 2.8, "say": "And to Stockholm?", "sayAfter": "Tallinn. Closer than Oslo.", "hold": 2.7},
+  {"near": "Rome", "among": ["Vienna", "Tunis", "Barcelona", "Athens"], "think": 2.8, "say": "Now, Rome.", "sayAfter": "Tunis. In Africa.", "hold": 2.7},
+  {"near": "Algiers", "among": ["Tunis", "Madrid", "Barcelona", "Marseille"], "think": 2.8, "say": "Last one. Algiers.", "sayAfter": "Barcelona.", "hold": 2.7}
+ ],
+ "end": {"q": "How many\ndid you get?", "sub": "Out of 4", "say": "How many did you get?", "map": 1950}
+}
