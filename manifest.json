@@ -543,9 +543,9 @@
    "due": "2027-01-02T13:00:00+01:00",
    "end": "game",
    "caption": "Four real flags. One of them is completely white. 🏳️ Whose are they?\n\nWhich one looks fake to you: 1, 2, 3 or 4? 👇\n\nThe flag quiz is new in RealmGuessr → realmguessr.com\n\n#history #flags #vexillology #geography #quiz\n\nAnswers: 1. France, 1815 to 1830, the white of the Bourbon kings. 2. Hungary, 1956: the communist emblem was cut out. 3. Gaddafi’s Libya, 1977 to 2011. 4. The Republic of Genoa. England flies the same cross, and medieval Georgia’s came with four smaller ones.\n\nBorders: Cliopatria / Seshat (CC BY 4.0), simplified",
-   "tiktok": null,
-   "instagram": null,
-   "status": "todo",
+   "tiktok": "6b36328f6fcef7f14c7aa2ca",
+   "instagram": "6b363290066df54c8203345f",
+   "status": "scheduled",
    "note": "FLAG QUIZ #1 (30 s, voix), filmé dans le vrai jeu (rgplay.py). Drapeaux qui ont l’air faux : France 1815-1830, Hongrie 1956, Libye verte, Gênes. La Géorgie médiévale est une mauvaise réponse voulue par le jeu (une grande croix et quatre petites) : dit dans la légende. Fiche : specs/play_flags1.json. Case IA cochée."
   },
   {
@@ -608,9 +608,9 @@
    "due": "2027-01-03T20:00:00+01:00",
    "end": "game",
    "caption": "Can you name an empire from its shape alone? The last one is brutal.\n\nDid you get number 4? Yes or no 👇\n\nPlay free, in your browser → realmguessr.com\n\n#history #geography #maps #empire #quiz\n\nAnswers: 1. The Soviet Union, 1950. 2. The Ottoman Empire, 1600. 3. Austria-Hungary, 1900. 4. The Golden Horde, 1350.\n\nBorders: Cliopatria / Seshat (CC BY 4.0), simplified",
-   "tiktok": null,
-   "instagram": null,
-   "status": "todo",
+   "tiktok": "6b363290066df54c82033460",
+   "instagram": "6b363290bb0f54f22dcefe98",
+   "status": "scheduled",
    "note": "EMPIRE QUIZ #1 (27 s, voix), filmé dans le vrai jeu. Remplace SUNDAY RUN #8 (ancien écran). L’URSS en rouge dès la première image. Fiche : specs/play_empires1.json. Case IA cochée."
   },
   {
@@ -618,11 +618,11 @@
    "url": "https://raw.githubusercontent.com/QuentinM13/realmguessr-media/main/v/53_mon_the_closest_1.mp4",
    "due": "2027-01-04T13:00:00+01:00",
    "end": "game",
-   "caption": "Which city is closer to Paris: London or Lyon? 🧭 It gets harder after that.\n\nHow many did you get, out of 4? 👇\n\nPlay free, in your browser → realmguessr.com\n\n#geography #maps #europe #quiz #historygame\n\nAnswers: Paris → London (345 km, Lyon is 390) · Copenhagen → Berlin (355 km, Oslo is 485) · Rome → Tunis (605 km, Vienna is 765) · Algiers → Barcelona (520 km, Tunis is 625). Straight lines, rounded.\n\nBorders: Cliopatria / Seshat (CC BY 4.0), simplified",
+   "caption": "Which city is closer to Paris: London or Lyon? 🧭 It gets harder after that.\n\nHow many did you get, out of 4? 👇\n\nPlay free, in your browser → realmguessr.com\n\n#geography #maps #europe #quiz #historygame\n\nAnswers: Paris → London (345 km, Lyon is 390) · Rome → Tunis (605 km, Vienna is 765) · Algiers → Barcelona (520 km, Tunis is 625) · Istanbul → Bucharest (450 km, Athens is 565). Straight lines, rounded.\n\nBorders: Cliopatria / Seshat (CC BY 4.0), simplified",
    "tiktok": null,
    "instagram": null,
    "status": "todo",
-   "note": "THE CLOSEST #1 (28 s, voix), filmé dans le vrai jeu. Distances vérifiées avec les coordonnées du jeu. Écarté : Stockholm → Tallinn, les deux étiquettes se chevauchent sur l’écran d’un téléphone. Fiche : specs/play_closest1.json. Case IA cochée."
+   "note": "THE CLOSEST #1 (28 s, voix), filmé dans le vrai jeu. Distances mesurées par le jeu. Du nord vers le sud, puis l’est, exprès : quand la caméra remonte, l’étiquette de la ville passe derrière le titre. Écartés : Stockholm → Tallinn et Rome avec Barcelone (les étiquettes se chevauchent sur un écran de téléphone). Fiche : specs/play_closest1.json. Case IA cochée."
   },
   {
    "file": "41_islands_sea_monsters_1_saint_barts.mp4",
