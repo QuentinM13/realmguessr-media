@@ -7,17 +7,17 @@
  },
  "questions": [
   {
-   "empire": "moscou-1950",
+   "empire": "rome-100",
    "choices": [
-    "Soviet Union",
-    "British Empire",
-    "Kingdom of Greece",
-    "Republic of Turkey"
+    "Carthage",
+    "Macedonian Empire",
+    "Roman Empire",
+    "Parthian Empire"
    ],
    "think": 2.4,
    "say": "Four empires. The last one is brutal.",
-   "sayAfter": "The Soviet Union. Easy.",
-   "hold": 2.4
+   "sayAfter": "The Roman Empire. Easy.",
+   "hold": 2.6
   },
   {
    "empire": "istanbul-1600",
@@ -63,6 +63,12 @@
   "q": "Did you get\nnumber 4?",
   "sub": "Yes or no",
   "say": "Did you get number four? Yes, or no?",
-  "map": 1300
+  "map": 1300,
+  "box": [
+   -13,
+   36,
+   25,
+   57
+  ]
  }
 }

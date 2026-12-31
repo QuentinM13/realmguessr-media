@@ -10,38 +10,44 @@
   "old": "~/rg/ancien_rome.png",
   "title": "We rebuilt our\nhistory game.",
   "say": "We rebuilt our history game.",
-  "map": 1812,
+  "map": 1300,
   "d": 2.5,
   "size": 6.1,
   "dy": 14,
-  "ly": 20.2
+  "ly": 20.2,
+  "box": [
+   -13,
+   36,
+   25,
+   57
+  ]
  },
  "questions": [
   {
-   "id": "varsovie-1880",
+   "id": "rome-1810",
    "choices": [
-    "German Empire",
-    "Russian Empire",
-    "Austria-Hungary",
-    "Ottoman Empire"
+    "Papal States",
+    "First French Empire",
+    "Austrian Empire",
+    "Kingdom of Sicily"
    ],
    "think": 3.0,
-   "say": "One city, one year. Who ruled Warsaw in 1880?",
-   "sayAfter": "Russia. Poland wasn't on the map.",
+   "say": "One city, one year. Who ruled Rome in 1810?",
+   "sayAfter": "Napoleon! Rome was a French city.",
    "hold": 3.1
   },
   {
-   "flag": "venise",
+   "flag": "saint-empire",
    "choices": [
-    "genes",
-    "byzance",
-    "venise",
-    "chypre"
+    "ecosse-lion",
+    "danemark",
+    "saint-empire",
+    "serbie-dusan"
    ],
    "think": 2.6,
    "say": "New: flags! Whose is this one?",
-   "sayAfter": "Venice, and its winged lion.",
-   "hold": 2.7
+   "sayAfter": "The Holy Roman Empire. One eagle, two heads.",
+   "hold": 3.3
   },
   {
    "empire": "tyr--330",
@@ -62,6 +68,12 @@
   "sub": "0, 1, 2 or 3?",
   "say": "So, how many did you get? It's free to play.",
   "map": 1560,
-  "url_line": "Free, right in your browser.<br>New ranking: everyone starts at 0."
+  "url_line": "Free, right in your browser.<br>New season: January 2027.",
+  "box": [
+   -13,
+   36,
+   25,
+   57
+  ]
  }
 }

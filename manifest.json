@@ -516,15 +516,15 @@
    "note": "TRUE OR FALSE #7 (15 s), sans encadrés : premier vrai ou faux avec une grande forme colorée dès la première image. Fiche : specs/tf7_ussr.json. Version b : l’est de la Sibérie est coloré jusqu’au bord. Version c (31 déc.) : le téléphone de fin montre le vrai écran de la 2.0 (Leningrad 1925), plus le dessin de l’ancien jeu. Version d (31 déc., 13 h) : l’URSS tient en entier dans l’image, jusqu’au détroit de Béring (créateur : « coupée des deux côtés, c’est vraiment pas beau »). Fiche : specs/tf7_ussr.json."
   },
   {
-   "file": "50_fri_launch_2_0.mp4",
-   "url": "https://raw.githubusercontent.com/QuentinM13/realmguessr-media/main/v/50_fri_launch_2_0.mp4",
+   "file": "50b_fri_launch_2_0.mp4",
+   "url": "https://raw.githubusercontent.com/QuentinM13/realmguessr-media/main/v/50b_fri_launch_2_0.mp4",
    "due": "2027-01-01T13:00:00+01:00",
    "end": "game",
-   "caption": "We rebuilt our history game. RealmGuessr 2.0 is out. 🗺️\n\nOne city, one year: who ruled it? Pick an answer, and the whole country lights up on the map, inside its real borders. New: 357 flags to recognise, empires to name by their shape, and a ranking where everyone starts from zero this January.\n\nHow many did you get: 0, 1, 2 or 3? 👇\n\nPlay free, in your browser → realmguessr.com\n\n#history #geography #maps #flags #historygame\n\nAnswers: the Russian Empire (Warsaw, 1880), the Republic of Venice, and the empire of Alexander the Great.\n\nBorders: Cliopatria / Seshat (CC BY 4.0), simplified",
+   "caption": "We rebuilt our history game. RealmGuessr 2.0 is out. 🗺️\n\nOne city, one year: who ruled it? Pick an answer, and the whole country lights up on the map, inside its real borders. New: 357 flags to recognise, empires to name by their shape, and a new season that starts today.\n\nHow many did you get: 0, 1, 2 or 3? 👇\n\nPlay free, in your browser → realmguessr.com\n\n#history #geography #maps #flags #historygame\n\nAnswers: the First French Empire (Rome, 1810), the Holy Roman Empire, and the empire of Alexander the Great.\n\nBorders: Cliopatria / Seshat (CC BY 4.0), simplified",
    "tiktok": "6b362f955871fb99d5cd07c7",
    "instagram": "6b362f95066df54c82022e9b",
    "status": "scheduled",
-   "note": "LANCEMENT DE LA 2.0 (25 s, voix), première vidéo filmée dans le vrai jeu (rgplay.py). Avant / après, puis Varsovie 1880, le drapeau de Venise et l’empire d’Alexandre ; fin « How many did you get? 0, 1, 2 or 3? ». Fiche : specs/play_launch.json. Case IA cochée."
+   "note": "LANCEMENT DE LA 2.0 (26 s, voix), filmé dans le vrai jeu (rgplay.py). Avant / après sur l’Europe de 1300, puis Rome 1810, le drapeau du Saint-Empire et l’empire d’Alexandre ; fin « How many did you get? 0, 1, 2 or 3? » et « New season: January 2027. ». Version b (31 déc., 13 h, retours du créateur) : plus de Russie coupée des deux côtés, « new season » au lieu de « new ranking ». Fiche : specs/play_launch.json. Case IA cochée ; sur TikTok, « Your brand » aussi (il fait la promotion de notre jeu)."
   },
   {
    "file": "47b_fri_granada_1492.mp4",
@@ -603,15 +603,15 @@
    ]
   },
   {
-   "file": "52_sun_empire_quiz_1.mp4",
-   "url": "https://raw.githubusercontent.com/QuentinM13/realmguessr-media/main/v/52_sun_empire_quiz_1.mp4",
+   "file": "52b_sun_empire_quiz_1.mp4",
+   "url": "https://raw.githubusercontent.com/QuentinM13/realmguessr-media/main/v/52b_sun_empire_quiz_1.mp4",
    "due": "2027-01-03T20:00:00+01:00",
    "end": "game",
-   "caption": "Can you name an empire from its shape alone? The last one is brutal.\n\nDid you get number 4? Yes or no 👇\n\nPlay free, in your browser → realmguessr.com\n\n#history #geography #maps #empire #quiz\n\nAnswers: 1. The Soviet Union, 1950. 2. The Ottoman Empire, 1600. 3. Austria-Hungary, 1900. 4. The Golden Horde, 1350.\n\nBorders: Cliopatria / Seshat (CC BY 4.0), simplified",
+   "caption": "Can you name an empire from its shape alone? The last one is brutal.\n\nDid you get number 4? Yes or no 👇\n\nPlay free, in your browser → realmguessr.com\n\n#history #geography #maps #empire #quiz\n\nAnswers: 1. The Roman Empire, 100. 2. The Ottoman Empire, 1600. 3. Austria-Hungary, 1900. 4. The Golden Horde, 1350.\n\nBorders: Cliopatria / Seshat (CC BY 4.0), simplified",
    "tiktok": "6b363290066df54c82033460",
    "instagram": "6b363290bb0f54f22dcefe98",
    "status": "scheduled",
-   "note": "EMPIRE QUIZ #1 (27 s, voix), filmé dans le vrai jeu. Remplace SUNDAY RUN #8 (ancien écran). L’URSS en rouge dès la première image. Fiche : specs/play_empires1.json. Case IA cochée."
+   "note": "EMPIRE QUIZ #1 (28 s, voix), filmé dans le vrai jeu. Remplace SUNDAY RUN #8 (ancien écran). Version b (31 déc.) : l’Empire romain, entier dès la première image, à la place de l’URSS coupée des deux côtés. Fiche : specs/play_empires1.json. Case IA cochée."
   },
   {
    "file": "53_mon_the_closest_1.mp4",
