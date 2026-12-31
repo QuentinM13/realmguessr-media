@@ -1,5 +1,5 @@
 {
- "name": "tf7_ussr1917",
+ "name": "tf7_ussr1917_v4",
  "format": "quiz",
  "skin": "tf",
  "series": "TRUE OR FALSE",
@@ -13,20 +13,20 @@
    "year": 1922,
    "y0": 1922,
    "cam": [
-    78,
+    108.3,
     60,
-    3.32
+    2.8
    ],
-   "z0": 3.05,
+   "z0": 2.82,
    "before": [
     {
      "id": "q0",
      "color": "#c0272d",
      "label": [
       "?",
-      95,
+      102,
       62,
-      170
+      140
      ],
      "poly": "Union of Soviet Socialist Republics",
      "y": 1922,
@@ -43,9 +43,9 @@
      "color": "#c0272d",
      "label": [
       "SOVIET UNION, 1922",
-      96,
+      102,
       62,
-      56
+      54
      ],
      "grow": 0,
      "poly": "Union of Soviet Socialist Republics",
@@ -57,9 +57,9 @@
     }
    ],
    "cam2": [
-    94.5,
-    66,
-    3.2
+    108.3,
+    62,
+    2.98
    ]
   }
  ],
