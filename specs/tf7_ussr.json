@@ -67,9 +67,8 @@
   "type": "game",
   "question": "What did you say:\n*1917 or 1922?*",
   "sub": "One number in the comments ⬇",
-  "city": "Vyborg",
-  "year": "1930",
-  "mode": "Classic",
+  "city": "Leningrad",
+  "year": "1925",
   "cam": [
    40,
    57,
@@ -80,6 +79,7 @@
    28.75,
    60.71,
    5.4
-  ]
+  ],
+  "shot": "~/rg/phone_leningrad.png"
  }
 }
