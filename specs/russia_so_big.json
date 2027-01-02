@@ -1,0 +1,319 @@
+{
+ "name": "russia_so_big",
+ "format": "story",
+ "series": "EVERY YEAR",
+ "legend": [
+  [
+   1300,
+   "PRINCIPALITY OF MOSCOW"
+  ],
+  [
+   1328,
+   "GRAND DUCHY OF MOSCOW"
+  ],
+  [
+   1547,
+   "TSARDOM OF RUSSIA"
+  ],
+  [
+   1721,
+   "RUSSIAN EMPIRE"
+  ]
+ ],
+ "hook": {
+  "city": "Russian Empire",
+  "year": "1914",
+  "y": 1914,
+  "title": "How did Russia\nget *so big?*",
+  "ask": {
+   "text": "Gold, oil or fur?",
+   "on": 0.8
+  },
+  "cam": [
+   104.5,
+   62.6,
+   2.92,
+   2.97,
+   1010
+  ],
+  "d": 2.5,
+  "washes": [
+   {
+    "id": "now",
+    "color": "#2e7d4f",
+    "poly": "Russian Empire",
+    "y": 1914,
+    "label": [
+     "RUSSIAN EMPIRE",
+     97,
+     62.6,
+     66
+    ],
+    "ok": [
+     "nobody"
+    ]
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "text": "In 1300, Moscow ruled only *this*.",
+   "d": 4.3,
+   "fly": 1.25,
+   "unwash": [
+    "now"
+   ],
+   "pins": [
+    [
+     "Moscow",
+     37.62,
+     55.75,
+     "dot",
+     {
+      "side": "r"
+     }
+    ]
+   ],
+   "run": {
+    "id": "ru",
+    "poly": [
+     "Grand Principality of Moscow",
+     "Tsardom of Russia",
+     "Russian Empire"
+    ],
+    "from": 1300,
+    "to": 1552,
+    "wait": 1.9,
+    "rest": 0.35,
+    "color": "#2e7d4f",
+    "zmax": 6.7
+   }
+  },
+  {
+   "text": "1552: Ivan the Terrible takes *Kazan*. East is open.",
+   "d": 3.8,
+   "fly": 0.9,
+   "unpin": [
+    "Moscow"
+   ],
+   "pins": [
+    [
+     "Kazan",
+     49.12,
+     55.79,
+     "dot",
+     {
+      "side": "b"
+     }
+    ]
+   ],
+   "props": [
+    {
+     "k": "flag",
+     "at": [
+      49.12,
+      55.79
+     ],
+     "on": 1.3,
+     "size": 92
+    }
+   ],
+   "run": {
+    "id": "ru",
+    "poly": [
+     "Grand Principality of Moscow",
+     "Tsardom of Russia",
+     "Russian Empire"
+    ],
+    "from": 1552,
+    "to": 1581,
+    "wait": 1.9,
+    "rest": 0.3,
+    "color": "#2e7d4f"
+   }
+  },
+  {
+   "text": "1581: *Cossacks* cross the Urals. One lifetime later: the *Pacific*.",
+   "d": 5.6,
+   "fly": 0.9,
+   "unpin": [
+    "Kazan"
+   ],
+   "unprop": [
+    "flag"
+   ],
+   "props": [
+    {
+     "k": "fort",
+     "id": "f1",
+     "at": [
+      68.25,
+      58.2
+     ],
+     "on": 1.5,
+     "size": 74
+    },
+    {
+     "k": "fort",
+     "id": "f2",
+     "at": [
+      92.2,
+      58.45
+     ],
+     "on": 3.15,
+     "size": 74
+    },
+    {
+     "k": "fort",
+     "id": "f3",
+     "at": [
+      129.7,
+      62.0
+     ],
+     "on": 4.2,
+     "size": 74
+    },
+    {
+     "k": "ship",
+     "at": [
+      149.5,
+      55.2
+     ],
+     "on": 4.85,
+     "size": 84
+    }
+   ],
+   "run": {
+    "id": "ru",
+    "poly": [
+     "Grand Principality of Moscow",
+     "Tsardom of Russia",
+     "Russian Empire"
+    ],
+    "from": 1581,
+    "to": 1655,
+    "wait": 1.1,
+    "rest": 0.55,
+    "color": "#2e7d4f"
+   },
+   "when": {
+    "One": 2.4,
+    "Pacific": 4.5
+   }
+  },
+  {
+   "text": "What were they chasing? *Gold, oil or fur?*",
+   "d": 1.9,
+   "fly": 0.8,
+   "unprop": "all",
+   "cam": [
+    102.5,
+    62.2,
+    3.0,
+    900
+   ],
+   "count": {
+    "n": 3,
+    "at": [
+     100,
+     62.4
+    ],
+    "step": 0.72
+   }
+  },
+  {
+   "text": "*Fur!* Sable was so precious, they called it “soft gold”.",
+   "d": 3.9,
+   "fly": 0.6,
+   "cam": [
+    102.5,
+    62.2,
+    3.02,
+    900
+   ],
+   "reveal": true,
+   "props": [
+    {
+     "k": "sable",
+     "id": "s1",
+     "at": [
+      63,
+      59.3
+     ],
+     "to": [
+      133,
+      62.5
+     ],
+     "on": 0.3,
+     "wait": 0.45,
+     "dur": 2.5,
+     "hops": 6,
+     "size": 175,
+     "flip": true
+    }
+   ],
+   "drift": 0.05
+  },
+  {
+   "text": "And the land they crossed is *bigger than Europe*.",
+   "d": 3.5,
+   "fly": 0.9,
+   "cam": [
+    102.5,
+    62.2,
+    3.0,
+    900
+   ],
+   "unprop": [
+    "sable"
+   ],
+   "big": {
+    "text": "SIBERIA",
+    "at": [
+     101,
+     62.6
+    ],
+    "on": 0.35,
+    "size": 118
+   },
+   "drift": 0.06
+  }
+ ],
+ "end": {
+  "type": "follow",
+  "question": "Which empire next?\n*One word.*",
+  "sub": "We pick one comment",
+  "cam": [
+   104.5,
+   62.6,
+   2.94,
+   1010
+  ],
+  "y": 1914,
+  "unprop": "all",
+  "unbig": true,
+  "run": {
+   "id": "ru",
+   "poly": [
+    "Grand Principality of Moscow",
+    "Tsardom of Russia",
+    "Russian Empire"
+   ],
+   "from": 1655,
+   "to": 1914,
+   "wait": 0.35,
+   "rest": 0.3,
+   "d": 2.4,
+   "color": "#2e7d4f"
+  }
+ },
+ "egg": {
+  "at": [
+   152,
+   77.6
+  ],
+  "t": 22.4,
+  "d": 2.3,
+  "size": 118
+ }
+}

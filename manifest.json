@@ -648,12 +648,12 @@
    "due": "2027-01-05T13:00:00+01:00",
    "end": "game",
    "caption": "Swipe to shrink the Ottoman Empire. Five swipes, 240 years.\n\nHungary in 1699, Greece and Algiers in 1830, Cyprus, Tunis and Cairo by 1882, Libya and most of the Balkans by 1913. Lighter red: vassals, or land that was Ottoman on paper only.\n\nWhich empire should we swipe next? Comment one.\n\n1 city + 1 date = guess who ruled it → realmguessr.com\n\n#history #geography #maps #ottomanempire #türkiye\n\nBorders: Cliopatria / Seshat (CC BY 4.0), simplified. Last map: 1924",
-   "tiktok": null,
-   "instagram": null,
-   "status": "todo",
+   "tiktok": "6b385dc97dc5efb2738ffe4a",
+   "instagram": "6b385dc957624d7ef7149b9b",
+   "status": "scheduled",
    "note": "Carrousel SWIPE THE MAP #2, fait le 2 janv. SANS l’épingle (RG_GUIDE=0), pour comparer avec le #1 (Pologne, avec). 6 diapos : 1683, 1699, 1830, 1882, 1913, 1923 (la carte de 1920 est laissée de côté : le traité de Sèvres n’a jamais été appliqué). Deux teintes : foncé = gouverné depuis Istanbul ; clair = vassal, ou ottoman « sur le papier » (Égypte, Tunis, Bulgarie…), comme dans l’article du 8 janv. Faits repris de cet article, déjà vérifié. L’empire tient en entier dans l’image à chaque date. Fiche : specs/swipe_ottomans.json.",
    "alt": [
-    "Cover: Swipe to shrink the Ottoman Empire. Map of 1683: the empire and its vassals, from Algiers to the Persian Gulf and from Hungary to Yemen’s coast.",
+    "Cover: Swipe to shrink the Ottoman Empire. Map of 1683: the empire and its vassals, from Algiers to the Persian Gulf and from Hungary to the Red Sea.",
     "1699, Hungary goes: beaten at Vienna, the sultan signs it away.",
     "1830, Greece and Algiers: Greece wins its freedom, France takes Algiers. Egypt is Ottoman on paper.",
     "1882, Tunis and Cairo: France is in one, Britain in the other.",
@@ -690,6 +690,17 @@
    "instagram": "6b3857165871fb99d5bc924f",
    "status": "scheduled",
    "note": "LABO : GUESS THE EMPIRE #2 en vidéo (24,5 s : voix A, trois indices, compte à rebours, l’épingle qui raconte). Refaite le 24 déc. avec le visage choisi par le créateur (yeux simples) et sans la source sur l’image ; la réponse est « The First French Empire ». VALIDÉE. Programmée le 2 janv. sur les deux réseaux, mention IA sur les deux. Ne pas donner la réponse dans la légende ni dans les hashtags. Fiche : specs/guess_france1811.json."
+  },
+  {
+   "file": "56_wed_russia_so_big.mp4",
+   "url": "https://raw.githubusercontent.com/QuentinM13/realmguessr-media/main/v/56_wed_russia_so_big.mp4",
+   "due": "2027-01-06T20:00:00+01:00",
+   "end": "follow",
+   "caption": "How did Russia get so big? Gold, oil or fur? Write your guess before the end. 👇\n\nIn 1300, the Principality of Moscow is a dot on the map. In 1581, Cossacks cross the Urals. In 1639, the first of them reach the Pacific.\n\nWhich empire should we grow next? One word: we pick one comment.\n\n#history #geography #maps #russia #siberia\n\nThe answer: fur. Sable was the “soft gold” that drew them east, and the peoples of Siberia had to pay for it in pelts, a tribute called yasak.\n\nBorders: Cliopatria / Seshat (CC BY 4.0), simplified",
+   "tiktok": null,
+   "instagram": null,
+   "status": "todo",
+   "note": "EVERY YEAR (30,7 s, sans voix ni personnage), valeur sûre n° 1 : la suite de l’URSS du 30 déc. Première vidéo de la décision 1 du bilan de fin d’année : la question sur la première image (« Gold, oil or fur? »), la réponse dans les dernières secondes. Le pays tient en entier à chaque date : la caméra recule avec lui (moteur v6.2, \"run\"). Le serpent de mer caché passe vers la 23e seconde dans l’Arctique : NE JAMAIS en parler ; si quelqu’un le voit, lui répondre. « We pick one comment » : tenir parole, prendre un empire demandé sous cette vidéo pour un prochain EVERY YEAR. Sources : loc.gov (Meeting of Frontiers, « The Russian Discovery of Siberia » : Oural 1581, Pacifique 1639), en.wikipedia.org/wiki/Siberian_fur_trade (Lincoln 1994, Bobrick 1992), en.wikipedia.org/wiki/Ivan_Moskvitin, en.wikipedia.org/wiki/Siberia (13,1 millions de km2 ; l’Europe, 10,2). La base ne donne la côte du Pacifique au tsarat qu’en 1653 : la course s’arrête donc en 1655 et le texte dit « one lifetime later ». Arrêt à 1914, rien d’actuel. Fiche : specs/russia_so_big.json. Case IA cochée."
   },
   {
    "file": "42_whose_hero_1_marie_curie.mp4",
