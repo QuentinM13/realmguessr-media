@@ -512,7 +512,7 @@
    "caption": "The USSR was born in 1917. True or false? One number in the comments: 1917 or 1922?\n\n1 city + 1 date = guess who ruled it → realmguessr.com\n\n#history #geography #maps #ussr #truefalse\n\nAnswer: false. 1917 is the year of the Russian Revolution. The Soviet Union was founded on 30 December 1922, and dissolved on 26 December 1991.\n\nBorders: Cliopatria / Seshat (CC BY 4.0), simplified",
    "tiktok": "6b2f2a8b73b72b98a4eed90c",
    "instagram": "6b2f2a8b2b0a871074135e5f",
-   "status": "scheduled",
+   "status": "sent",
    "note": "TRUE OR FALSE #7 (15 s), sans encadrés : premier vrai ou faux avec une grande forme colorée dès la première image. Fiche : specs/tf7_ussr.json. Version b : l’est de la Sibérie est coloré jusqu’au bord. Version c (31 déc.) : le téléphone de fin montre le vrai écran de la 2.0 (Leningrad 1925), plus le dessin de l’ancien jeu. Version d (31 déc., 13 h) : l’URSS tient en entier dans l’image, jusqu’au détroit de Béring (créateur : « coupée des deux côtés, c’est vraiment pas beau »). Fiche : specs/tf7_ussr.json."
   },
   {
@@ -523,7 +523,7 @@
    "caption": "We rebuilt our history game. RealmGuessr 2.0 is out. 🗺️\n\nOne city, one year: who ruled it? Pick an answer, and the whole country lights up on the map, inside its real borders. New: 519 flags to recognise, empires to name by their shape, and a new season that starts today.\n\nHow many did you get: 0, 1, 2 or 3? 👇\n\nPlay free, in your browser → realmguessr.com\n\n#history #geography #maps #flags #historygame\n\nAnswers: the First French Empire (Rome, 1810), the Holy Roman Empire, and the empire of Alexander the Great.\n\nBorders: Cliopatria / Seshat (CC BY 4.0), simplified",
    "tiktok": "6b362f955871fb99d5cd07c7",
    "instagram": "6b362f95066df54c82022e9b",
-   "status": "scheduled",
+   "status": "sent",
    "note": "LANCEMENT DE LA 2.0 (26 s, voix), filmé dans le vrai jeu (rgplay.py). Avant / après sur l’Europe de 1300, puis Rome 1810, le drapeau du Saint-Empire et l’empire d’Alexandre ; fin « How many did you get? 0, 1, 2 or 3? » et « New season: January 2027. ». Version b (31 déc., 13 h, retours du créateur) : plus de Russie coupée des deux côtés, « new season » au lieu de « new ranking ». Version c (31 déc., 14 h) : la barre de menu du site n’apparaît plus trois images durant au début de la première question ; « 519 flags » dans la légende (en ligne depuis le 31 déc., 11 h 42). Fiche : specs/play_launch.json. Case IA cochée ; sur TikTok, « Your brand » aussi (il fait la promotion de notre jeu)."
   },
   {
@@ -534,7 +534,7 @@
    "caption": "Toledo, Seville or Granada: which city fell last? Happy New Year! 🎉\n\nOn 2 January 1492, its last ruler rode out and handed over the keys. A sailor in the crowd wrote about it in his journal. You know his name.\n\nHow to guess who ruled a city in Muslim Spain: realmguessr.com/articles/al-andalus-711-1492\n\n#history #geography #maps #alandalus #españa\n\nBorders: Cliopatria / Seshat (CC BY 4.0), simplified",
    "tiktok": "6b2f2e591190b2fe84d97be7",
    "instagram": "6b2f2e591190b2fe84d97bea",
-   "status": "scheduled",
+   "status": "sent",
    "note": "Vidéo de l’article du 1er janv., voix A et épingle (27 s). Mention IA sur les deux réseaux. Prototype de LAST CITY STANDING. Source pour Christophe Colomb : le prologue de son journal (« I saw the royal banners […] and I saw the Moorish king come out at the gate »). Fiche : specs/granada_1492.json. Version b (31 déc.) : le téléphone de fin montre la vraie page de l’article sur le nouveau site."
   },
   {
@@ -652,10 +652,10 @@
    "due": "2027-01-06T13:00:00+01:00",
    "end": "follow",
    "caption": "Which empire is this? Sound on 🔊\n\nHamburg, Rome and Dubrovnik were all inside. It bordered the Ottoman Empire. And its emperor made his baby son King of Rome.\n\nWhich clue gave it away? Comment 1, 2 or 3.\n\n#history #geography #maps #guesstheempire #mapquiz\n\nBorders: Cliopatria / Seshat (CC BY 4.0), simplified",
-   "tiktok": null,
-   "instagram": null,
-   "status": "todo",
-   "note": "LABO : GUESS THE EMPIRE #2 en vidéo (24,5 s : voix A, trois indices, compte à rebours, l’épingle qui raconte). Refaite le 24 déc. avec le visage choisi par le créateur (yeux simples) et sans la source sur l’image ; la réponse est « The First French Empire ». VALIDÉE. À programmer le samedi 2 janv., TikTok ET Instagram, mention IA sur les deux (isAiGenerated: true). Ne pas donner la réponse dans la légende ni dans les hashtags. Fiche : specs/guess_france1811.json."
+   "tiktok": "6b38571685d68a419c868c29",
+   "instagram": "6b3857165871fb99d5bc924f",
+   "status": "scheduled",
+   "note": "LABO : GUESS THE EMPIRE #2 en vidéo (24,5 s : voix A, trois indices, compte à rebours, l’épingle qui raconte). Refaite le 24 déc. avec le visage choisi par le créateur (yeux simples) et sans la source sur l’image ; la réponse est « The First French Empire ». VALIDÉE. Programmée le 2 janv. sur les deux réseaux, mention IA sur les deux. Ne pas donner la réponse dans la légende ni dans les hashtags. Fiche : specs/guess_france1811.json."
   },
   {
    "file": "42_whose_hero_1_marie_curie.mp4",
