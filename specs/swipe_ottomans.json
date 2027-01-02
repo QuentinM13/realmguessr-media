@@ -1,0 +1,282 @@
+{
+ "name": "swipe_ottomans",
+ "format": "slides",
+ "series": "SWIPE THE MAP",
+ "number": 2,
+ "cam": [
+  24.9,
+  33.5,
+  4.58,
+  1040
+ ],
+ "slides": [
+  {
+   "kind": "cover",
+   "y": 1683,
+   "year": "1683",
+   "title": "Swipe to shrink\nthe Ottoman *Empire.*",
+   "size": 91,
+   "hint": "1683. Swipe",
+   "washes": [
+    {
+     "id": "ott",
+     "poly": "Ottoman Empire",
+     "color": "#b3262c",
+     "label": [
+      "OTTOMAN\nEMPIRE",
+      35.0,
+      38.7,
+      50
+     ],
+     "ok": [
+      "Spanish Empire"
+     ]
+    },
+    {
+     "id": "wa",
+     "poly": "Principality of Wallachia",
+     "color": "#b3262c",
+     "light": 0.2
+    },
+    {
+     "id": "mo",
+     "poly": "Principality of Moldavia",
+     "color": "#b3262c",
+     "light": 0.2
+    },
+    {
+     "id": "tr",
+     "poly": "Principality of Transylvania",
+     "color": "#b3262c",
+     "light": 0.2
+    },
+    {
+     "id": "cr",
+     "poly": "Crimean Khanate",
+     "color": "#b3262c",
+     "light": 0.2
+    },
+    {
+     "id": "uh",
+     "poly": "Principality of Upper Hungary",
+     "color": "#b3262c",
+     "light": 0.2
+    }
+   ]
+  },
+  {
+   "kind": "step",
+   "y": 1700,
+   "year": "1699",
+   "title": "Hungary goes.",
+   "text": "Beaten at Vienna, the sultan signs it away.",
+   "next": "Two at once",
+   "washes": [
+    {
+     "id": "ott",
+     "poly": "Ottoman Empire",
+     "color": "#b3262c",
+     "label": [
+      "OTTOMAN\nEMPIRE",
+      35.0,
+      38.7,
+      50
+     ],
+     "ok": [
+      "Spanish Empire"
+     ]
+    },
+    {
+     "id": "wa",
+     "poly": "Principality of Wallachia",
+     "color": "#b3262c",
+     "light": 0.2
+    },
+    {
+     "id": "mo",
+     "poly": "Principality of Moldavia",
+     "color": "#b3262c",
+     "light": 0.2
+    },
+    {
+     "id": "cr",
+     "poly": "Crimean Khanate",
+     "color": "#b3262c",
+     "light": 0.2
+    }
+   ]
+  },
+  {
+   "kind": "step",
+   "y": 1830,
+   "year": "1830",
+   "title": "Greece. Algiers.",
+   "text": "Greece wins its freedom. France takes Algiers.",
+   "next": "It speeds up",
+   "washes": [
+    {
+     "id": "ott",
+     "poly": "Ottoman Empire",
+     "color": "#b3262c",
+     "label": [
+      "OTTOMAN\nEMPIRE",
+      35.0,
+      38.7,
+      50
+     ]
+    },
+    {
+     "id": "eg",
+     "poly": "Muhammad Ali Dynasty",
+     "color": "#b3262c",
+     "light": 0.2,
+     "label": [
+      "ON PAPER",
+      29.6,
+      28.4,
+      29
+     ],
+     "in": [
+      [
+       24.0,
+       32.2
+      ],
+      [
+       34.9,
+       32.2
+      ],
+      [
+       37.4,
+       21.9
+      ],
+      [
+       24.0,
+       21.9
+      ]
+     ]
+    },
+    {
+     "id": "ka",
+     "poly": "Karamanli Dynasty",
+     "color": "#b3262c",
+     "light": 0.2
+    },
+    {
+     "id": "tu",
+     "poly": "Beylik of Tunis",
+     "color": "#b3262c",
+     "light": 0.2
+    },
+    {
+     "id": "se",
+     "poly": "Principality of Serbia",
+     "color": "#b3262c",
+     "light": 0.2
+    }
+   ]
+  },
+  {
+   "kind": "step",
+   "y": 1882,
+   "year": "1882",
+   "title": "Tunis. Cairo.",
+   "text": "France is in one, Britain in the other.",
+   "next": "And Europe?",
+   "washes": [
+    {
+     "id": "ott",
+     "poly": [
+      "Ottoman Empire",
+      "Ottoman Tripolitania"
+     ],
+     "color": "#b3262c",
+     "label": [
+      "OTTOMAN\nEMPIRE",
+      35.0,
+      38.7,
+      50
+     ]
+    },
+    {
+     "id": "eg",
+     "poly": "Khedivate of Egypt",
+     "color": "#b3262c",
+     "light": 0.2,
+     "label": [
+      "ON PAPER",
+      29.6,
+      28.4,
+      29
+     ],
+     "in": [
+      [
+       24.0,
+       32.2
+      ],
+      [
+       34.9,
+       32.2
+      ],
+      [
+       37.4,
+       21.9
+      ],
+      [
+       24.0,
+       21.9
+      ]
+     ]
+    },
+    {
+     "id": "bu",
+     "poly": "Principality of Bulgaria",
+     "color": "#b3262c",
+     "light": 0.2
+    }
+   ]
+  },
+  {
+   "kind": "step",
+   "y": 1913,
+   "year": "1913",
+   "title": "Goodbye, Europe.",
+   "text": "Libya, then the Balkans: three wars in two years.",
+   "next": "Last swipe",
+   "washes": [
+    {
+     "id": "ott",
+     "poly": "Ottoman Empire",
+     "color": "#b3262c",
+     "label": [
+      "OTTOMAN\nEMPIRE",
+      35.0,
+      38.7,
+      50
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "step",
+   "y": 1924,
+   "year": "1923",
+   "title": "No more sultan.",
+   "text": "Now it’s the Republic of Turkey.",
+   "ask": "Which empire next?",
+   "site": true,
+   "washes": [
+    {
+     "id": "tk",
+     "poly": "Republic of Turkey",
+     "color": "#b3262c",
+     "label": [
+      "REPUBLIC OF\nTURKEY",
+      34.3,
+      39.0,
+      42
+     ]
+    }
+   ]
+  }
+ ]
+}

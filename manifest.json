@@ -636,6 +636,40 @@
    "note": "ISLANDS & SEA MONSTERS #1 (nouveau concept) : l’épingle raconte, le serpent de mer s’étonne. 25,6 s. VALIDÉE par le créateur le 24 déc. (visage aux yeux simples, voix du serpent n° 1, bf_lily) ; il se méfie des voix transformées : regarder si les commentaires parlent de cette voix. Prend la place du récit du lundi 4 janv. À programmer le samedi 2 janv., TikTok ET Instagram, mention IA sur les deux (isAiGenerated: true). Vise la Suède, le Royaume-Uni et les États-Unis. Fiche : specs/duo_stbarts.json."
   },
   {
+   "file": "55_swipe_ottomans_slide1-6.jpg",
+   "url": [
+    "https://raw.githubusercontent.com/QuentinM13/realmguessr-media/main/v/55_swipe_ottomans_slide1.jpg",
+    "https://raw.githubusercontent.com/QuentinM13/realmguessr-media/main/v/55_swipe_ottomans_slide2.jpg",
+    "https://raw.githubusercontent.com/QuentinM13/realmguessr-media/main/v/55_swipe_ottomans_slide3.jpg",
+    "https://raw.githubusercontent.com/QuentinM13/realmguessr-media/main/v/55_swipe_ottomans_slide4.jpg",
+    "https://raw.githubusercontent.com/QuentinM13/realmguessr-media/main/v/55_swipe_ottomans_slide5.jpg",
+    "https://raw.githubusercontent.com/QuentinM13/realmguessr-media/main/v/55_swipe_ottomans_slide6.jpg"
+   ],
+   "due": "2027-01-05T13:00:00+01:00",
+   "end": "game",
+   "caption": "Swipe to shrink the Ottoman Empire. Five swipes, 240 years.\n\nHungary in 1699, Greece and Algiers in 1830, Cyprus, Tunis and Cairo by 1882, Libya and most of the Balkans by 1913. Lighter red: vassals, or land that was Ottoman on paper only.\n\nWhich empire should we swipe next? Comment one.\n\n1 city + 1 date = guess who ruled it → realmguessr.com\n\n#history #geography #maps #ottomanempire #türkiye\n\nBorders: Cliopatria / Seshat (CC BY 4.0), simplified. Last map: 1924",
+   "tiktok": null,
+   "instagram": null,
+   "status": "todo",
+   "note": "Carrousel SWIPE THE MAP #2, fait le 2 janv. SANS l’épingle (RG_GUIDE=0), pour comparer avec le #1 (Pologne, avec). 6 diapos : 1683, 1699, 1830, 1882, 1913, 1923 (la carte de 1920 est laissée de côté : le traité de Sèvres n’a jamais été appliqué). Deux teintes : foncé = gouverné depuis Istanbul ; clair = vassal, ou ottoman « sur le papier » (Égypte, Tunis, Bulgarie…), comme dans l’article du 8 janv. Faits repris de cet article, déjà vérifié. L’empire tient en entier dans l’image à chaque date. Fiche : specs/swipe_ottomans.json.",
+   "alt": [
+    "Cover: Swipe to shrink the Ottoman Empire. Map of 1683: the empire and its vassals, from Algiers to the Persian Gulf and from Hungary to Yemen’s coast.",
+    "1699, Hungary goes: beaten at Vienna, the sultan signs it away.",
+    "1830, Greece and Algiers: Greece wins its freedom, France takes Algiers. Egypt is Ottoman on paper.",
+    "1882, Tunis and Cairo: France is in one, Britain in the other.",
+    "1913, goodbye Europe: Libya, then the Balkans, three wars in two years.",
+    "1923, no more sultan: the Republic of Turkey. Which empire next? realmguessr.com"
+   ],
+   "url_instagram": [
+    "https://raw.githubusercontent.com/QuentinM13/realmguessr-media/main/v/55_swipe_ottomans_insta_slide1.jpg",
+    "https://raw.githubusercontent.com/QuentinM13/realmguessr-media/main/v/55_swipe_ottomans_insta_slide2.jpg",
+    "https://raw.githubusercontent.com/QuentinM13/realmguessr-media/main/v/55_swipe_ottomans_insta_slide3.jpg",
+    "https://raw.githubusercontent.com/QuentinM13/realmguessr-media/main/v/55_swipe_ottomans_insta_slide4.jpg",
+    "https://raw.githubusercontent.com/QuentinM13/realmguessr-media/main/v/55_swipe_ottomans_insta_slide5.jpg",
+    "https://raw.githubusercontent.com/QuentinM13/realmguessr-media/main/v/55_swipe_ottomans_insta_slide6.jpg"
+   ]
+  },
+  {
    "file": "54_tue_six_questions_1.mp4",
    "url": "https://raw.githubusercontent.com/QuentinM13/realmguessr-media/main/v/54_tue_six_questions_1.mp4",
    "due": "2027-01-05T20:00:00+01:00",
