@@ -1,0 +1,75 @@
+{
+ "name": "flag_quiz_2",
+ "title": "Flag quiz #2",
+ "voice": {
+  "name": "af_heart",
+  "speed": 1.1
+ },
+ "questions": [
+  {
+   "flag": "savoie",
+   "think": 2.8,
+   "choices": [
+    "danemark",
+    "suisse",
+    "savoie",
+    "genes"
+   ],
+   "say": "These four flags will fool you. Whose is this?",
+   "sayAfter": "Not Denmark! The Duchy of Savoy, in the Alps.",
+   "hold": 2.8
+  },
+  {
+   "flag": "serbie-1882",
+   "think": 2.6,
+   "choices": [
+    "russie-1883",
+    "serbie-1882",
+    "provinces-unies",
+    "yougoslavie-royaume"
+   ],
+   "say": "Look twice at this one.",
+   "sayAfter": "Serbia! The Russian flag, upside down.",
+   "hold": 2.6
+  },
+  {
+   "flag": "hesse",
+   "think": 2.6,
+   "choices": [
+    "pologne",
+    "autriche-1918",
+    "cracovie",
+    "hesse"
+   ],
+   "say": "Red on top. White below.",
+   "sayAfter": "Hesse, in Germany. Monaco has exactly the same one.",
+   "hold": 2.8
+  },
+  {
+   "flag": "crete",
+   "think": 2.8,
+   "choices": [
+    "grece-royaume",
+    "crete",
+    "samos",
+    "finlande"
+   ],
+   "say": "Last one. Mind the corner.",
+   "sayAfter": "Crete! That red corner means: still Ottoman, on paper.",
+   "hold": 3.0
+  }
+ ],
+ "end": {
+  "q": "Which one\nfooled you?",
+  "sub": "1, 2, 3 or 4?",
+  "say": "Which one fooled you?",
+  "map": 1900,
+  "d": 3.8,
+  "box": [
+   -13,
+   36,
+   25,
+   57
+  ]
+ }
+}

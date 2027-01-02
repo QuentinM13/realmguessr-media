@@ -1,0 +1,64 @@
+{
+ "name": "harder_greece",
+ "title": "You asked for it",
+ "voice": {
+  "name": "af_heart",
+  "speed": 1.1
+ },
+ "intro": {
+  "type": "comment",
+  "who": "@thessaloniceus",
+  "text": "…couldn’t you make it at least a bit more difficult?",
+  "title": "You wanted\nit harder.",
+  "say": "You wanted it harder? Three Greek cities. This time, the names won't help you.",
+  "map": 1400,
+  "box": [
+   12,
+   33,
+   34,
+   45
+  ]
+ },
+ "questions": [
+  {
+   "id": "rhodes-1400",
+   "think": 2.6,
+   "choices": [
+    "Ottoman Empire",
+    "Republic of Venice",
+    "Order of Saint John",
+    "Byzantine Empire"
+   ],
+   "say": "Rhodes, 1400.",
+   "sayAfter": "Knights! The Order of Saint John had its own state here.",
+   "hold": 2.8
+  },
+  {
+   "id": "thebes-1298",
+   "think": 2.6,
+   "say": "Thebes, 1298. Careful with the names.",
+   "sayAfter": "The Duchy of Athens! Its real capital was Thebes.",
+   "hold": 2.8
+  },
+  {
+   "id": "mistra-1450",
+   "think": 3.0,
+   "say": "And Mystras, 1450.",
+   "sayAfter": "The Despotate of the Morea. It outlived Constantinople by seven years.",
+   "hold": 3.0
+  }
+ ],
+ "end": {
+  "q": "Hard enough\nnow?",
+  "sub": "Yes or no",
+  "say": "Hard enough now? Yes, or no?",
+  "map": 1450,
+  "box": [
+   12,
+   33,
+   34,
+   45
+  ],
+  "d": 4.0
+ }
+}
