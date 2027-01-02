@@ -736,15 +736,15 @@
    "note": "ASK THE MAP dans le jeu (30,3 s, voix) : réponse à @thessaloniceus (TikTok, novembre : nos quiz se devinent « just by the names »). Son commentaire, cité mot pour mot, ouvre la vidéo avec son pseudo et une pastille à son initiale. Trois villes grecques, aucune réponse ne contient le nom de sa ville ; Thèbes → duché d’Athènes : le nom trompe. Pas de @ dans la légende : sur Instagram, ce pseudo est peut-être quelqu’un d’autre. Source pour Mistra (30 mai 1460) : en.wikipedia.org/wiki/Ottoman_conquest_of_the_Morea. Case IA à cocher sur les deux réseaux. Fiche : specs/play_harder_greece.json."
   },
   {
-   "file": "42_whose_hero_1_marie_curie.mp4",
-   "url": "https://raw.githubusercontent.com/QuentinM13/realmguessr-media/main/v/42_whose_hero_1_marie_curie.mp4",
+   "file": "42b_whose_hero_1_marie_curie.mp4",
+   "url": "https://raw.githubusercontent.com/QuentinM13/realmguessr-media/main/v/42b_whose_hero_1_marie_curie.mp4",
    "due": "2027-01-13T13:00:00+01:00",
    "end": "follow",
    "caption": "Marie Curie: Polish or French? One word in the comments 👇\n\nShe was born Maria Skłodowska in Warsaw, in 1867, when the city was part of the Russian Empire. In 1891 she left for Paris. In 1898, she and Pierre proposed a name for the element they had just discovered: polonium, after her homeland, then split between three empires.\n\nFollow for the next hero two countries fight over.\n\n#mariecurie #history #geography #polska #france\n\nBorders: Cliopatria / Seshat (CC BY 4.0), simplified",
    "tiktok": null,
    "instagram": null,
    "status": "todo",
-   "note": "SÉRIE CONFIRMÉE par le créateur le 24 déc. à 15 h : « tant que ça parle de pays, de drapeaux, de frontières, que ça reste dans notre vibe, dans notre ADN, c'est trop bien » (sa remarque de 14 h 50, « un essai », ne compte plus). Suite : #2 Mozart le 27 janv., jour de sa naissance ; #3 Napoléon le 18 févr. LABO : WHOSE HERO? #1. 20,7 s, voix A, l’épingle en Marie Curie, le mot POLONIUM écrit à la place de la Pologne disparue, fin qui revient à la première image. À programmer le samedi 9 janv., TikTok ET Instagram, mention IA sur les deux (isAiGenerated: true). Vise la Pologne et la France. On ne tranche jamais, ni dans la vidéo, ni dans la légende. Faits et sources : claude/realmguessr_idees.md §4.10. Fiche : specs/hero_curie.json."
+   "note": "RECADRÉE le 2 janv. 2027 (le pays montré tient entier dans l’image) : l’Empire russe est entier en 1867, et sous le mot POLONIUM l’ancienne Pologne (formes de 1771) est coloriée en trois couleurs, une par empire. SÉRIE CONFIRMÉE par le créateur le 24 déc. à 15 h : « tant que ça parle de pays, de drapeaux, de frontières, que ça reste dans notre vibe, dans notre ADN, c'est trop bien » (sa remarque de 14 h 50, « un essai », ne compte plus). Suite : #2 Mozart le 27 janv., jour de sa naissance ; #3 Napoléon le 18 févr. LABO : WHOSE HERO? #1. 20,7 s, voix A, l’épingle en Marie Curie, le mot POLONIUM écrit à la place de la Pologne disparue, fin qui revient à la première image. À programmer le mercredi 13 janv. à 13 h, TikTok ET Instagram, mention IA sur les deux (isAiGenerated: true). Vise la Pologne et la France. On ne tranche jamais, ni dans la vidéo, ni dans la légende. Faits et sources : claude/realmguessr_idees.md §4.10. Fiche : specs/hero_curie.json."
   },
   {
    "file": "49_sun_sundayrun8_day1.mp4",
