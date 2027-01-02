@@ -1,0 +1,1230 @@
+{
+ "name": "germany_39",
+ "format": "story",
+ "series": "39 COUNTRIES",
+ "voice": {
+  "name": "af_heart",
+  "speed": 1.1,
+  "gap": 0.22
+ },
+ "guide": {
+  "size": 0.58
+ },
+ "hook": {
+  "city": "Germany",
+  "year": "1815",
+  "y": 1845,
+  "checked": true,
+  "title": "Germany was\n*39 countries.*",
+  "ask": "Which one joined *last?*",
+  "say": "Germany was thirty-nine countries. Which one joined last?",
+  "gap": 0.4,
+  "cam": [
+   14.4,
+   50.9,
+   6.02,
+   6.12,
+   1085
+  ],
+  "washes": [
+   {
+    "id": "at",
+    "color": "#e0ac00",
+    "poly": "Austrian Empire",
+    "y": 1850,
+    "checked": true,
+    "in": [
+     [
+      9.3,
+      48.0
+     ],
+     [
+      9.3,
+      47.05
+     ],
+     [
+      9.6,
+      46.9
+     ],
+     [
+      10.1,
+      46.85
+     ],
+     [
+      10.45,
+      46.53
+     ],
+     [
+      10.55,
+      46.25
+     ],
+     [
+      10.5,
+      46.1
+     ],
+     [
+      10.5,
+      45.8
+     ],
+     [
+      10.82,
+      45.84
+     ],
+     [
+      10.87,
+      45.72
+     ],
+     [
+      10.93,
+      45.69
+     ],
+     [
+      11.18,
+      45.8
+     ],
+     [
+      11.45,
+      45.97
+     ],
+     [
+      11.7,
+      45.97
+     ],
+     [
+      11.85,
+      46.1
+     ],
+     [
+      11.85,
+      46.43
+     ],
+     [
+      12.0,
+      46.53
+     ],
+     [
+      12.15,
+      46.47
+     ],
+     [
+      12.38,
+      46.62
+     ],
+     [
+      12.7,
+      46.61
+     ],
+     [
+      13.2,
+      46.59
+     ],
+     [
+      13.45,
+      46.52
+     ],
+     [
+      13.45,
+      46.4
+     ],
+     [
+      13.45,
+      46.2
+     ],
+     [
+      13.5,
+      46.0
+     ],
+     [
+      13.4,
+      45.85
+     ],
+     [
+      13.33,
+      45.72
+     ],
+     [
+      13.3,
+      45.5
+     ],
+     [
+      13.6,
+      45.45
+     ],
+     [
+      14.0,
+      45.42
+     ],
+     [
+      14.35,
+      45.42
+     ],
+     [
+      14.6,
+      45.5
+     ],
+     [
+      15.0,
+      45.47
+     ],
+     [
+      15.3,
+      45.44
+     ],
+     [
+      15.42,
+      45.62
+     ],
+     [
+      15.28,
+      45.74
+     ],
+     [
+      15.72,
+      45.85
+     ],
+     [
+      15.68,
+      46.05
+     ],
+     [
+      15.6,
+      46.2
+     ],
+     [
+      15.8,
+      46.25
+     ],
+     [
+      15.9,
+      46.35
+     ],
+     [
+      16.2,
+      46.4
+     ],
+     [
+      16.35,
+      46.5
+     ],
+     [
+      16.1,
+      46.68
+     ],
+     [
+      16.2,
+      46.87
+     ],
+     [
+      16.3,
+      47.3
+     ],
+     [
+      16.6,
+      47.6
+     ],
+     [
+      16.7,
+      47.85
+     ],
+     [
+      17.2,
+      48.0
+     ],
+     [
+      17.3,
+      48.3
+     ],
+     [
+      17.3,
+      48.6
+     ],
+     [
+      17.9,
+      48.8
+     ],
+     [
+      18.3,
+      49.05
+     ],
+     [
+      18.7,
+      49.35
+     ],
+     [
+      18.9,
+      49.45
+     ],
+     [
+      19.05,
+      49.5
+     ],
+     [
+      19.05,
+      49.95
+     ],
+     [
+      18.9,
+      50.3
+     ],
+     [
+      18.0,
+      50.6
+     ],
+     [
+      16.5,
+      51.2
+     ],
+     [
+      14.8,
+      51.3
+     ],
+     [
+      12.0,
+      50.6
+     ],
+     [
+      11.8,
+      50.2
+     ],
+     [
+      12.3,
+      49.5
+     ],
+     [
+      13.0,
+      48.6
+     ],
+     [
+      12.5,
+      47.9
+     ],
+     [
+      10.5,
+      47.8
+     ]
+    ],
+    "label": [
+     "AUSTRIAN\nEMPIRE",
+     14.7,
+     47.6,
+     34
+    ],
+    "ok": [
+     "nobody"
+    ]
+   },
+   {
+    "id": "pr",
+    "color": "#2f5d8c",
+    "poly": "German Confederation",
+    "y": 1845,
+    "checked": true,
+    "label": [
+     "KINGDOM OF\nPRUSSIA",
+     17.0,
+     53.15,
+     36
+    ]
+   },
+   {
+    "id": "ba",
+    "color": "#3aa0d8",
+    "poly": "Kingdom of Bavaria",
+    "y": 1845,
+    "checked": true,
+    "label": [
+     "KINGDOM OF\nBAVARIA",
+     11.7,
+     48.8,
+     25
+    ]
+   },
+   {
+    "id": "wu",
+    "color": "#d4574b",
+    "poly": "Kingdom of Württemberg",
+    "y": 1845,
+    "checked": true
+   },
+   {
+    "id": "bd",
+    "color": "#f0a22e",
+    "poly": "Grand Duchy of Baden",
+    "y": 1845,
+    "checked": true
+   },
+   {
+    "id": "hd",
+    "color": "#8a5bb0",
+    "poly": "Grand Duchy of Hesse",
+    "y": 1845,
+    "checked": true
+   },
+   {
+    "id": "hk",
+    "color": "#c2407a",
+    "poly": "Electorate of Hesse",
+    "y": 1845,
+    "checked": true
+   },
+   {
+    "id": "ha",
+    "color": "#e07b39",
+    "poly": "Kingdom of Hanover",
+    "y": 1845,
+    "checked": true
+   },
+   {
+    "id": "sx",
+    "color": "#2e8b57",
+    "poly": "Kingdom of Saxony",
+    "y": 1845,
+    "checked": true
+   },
+   {
+    "id": "me",
+    "color": "#7cb342",
+    "poly": "Duchy of Mecklenburg",
+    "y": 1845,
+    "checked": true
+   },
+   {
+    "id": "ol",
+    "color": "#00897b",
+    "poly": "Duchy of Oldenburg",
+    "y": 1845,
+    "checked": true
+   },
+   {
+    "id": "br",
+    "color": "#b5651d",
+    "poly": "Duchy of Brunswick",
+    "y": 1845,
+    "checked": true
+   },
+   {
+    "id": "na",
+    "color": "#5e8f3a",
+    "poly": "Duchy of Nassau",
+    "y": 1845,
+    "checked": true
+   },
+   {
+    "id": "sw",
+    "color": "#d81b60",
+    "poly": "Grand Duchy of Saxe-Weimar-Eisenach",
+    "y": 1845,
+    "checked": true
+   },
+   {
+    "id": "sc",
+    "color": "#5e35b1",
+    "poly": "Saxe-Coburg and Gotha",
+    "y": 1845,
+    "checked": true
+   },
+   {
+    "id": "sa",
+    "color": "#00a0b4",
+    "poly": "Saxe-Altenburg",
+    "y": 1845,
+    "checked": true
+   },
+   {
+    "id": "re",
+    "color": "#8d6e63",
+    "poly": "Principality of Reuss-Gera",
+    "y": 1845,
+    "checked": true
+   },
+   {
+    "id": "an",
+    "color": "#c9a400",
+    "poly": "Duchy of Anhalt",
+    "y": 1845,
+    "checked": true
+   },
+   {
+    "id": "su",
+    "color": "#e0609a",
+    "poly": "Schwarzburg-Rudolstadt",
+    "y": 1845,
+    "checked": true
+   },
+   {
+    "id": "wa",
+    "color": "#26a69a",
+    "poly": "Principality of Waldeck and Pyrmont",
+    "y": 1845,
+    "checked": true
+   },
+   {
+    "id": "li",
+    "color": "#ef8a17",
+    "poly": "Principality of Lippe",
+    "y": 1845,
+    "checked": true
+   },
+   {
+    "id": "lu",
+    "color": "#c8342f",
+    "poly": "Free City of Lübeck",
+    "y": 1845,
+    "checked": true
+   },
+   {
+    "id": "hh",
+    "color": "#c8342f",
+    "poly": "Free City of Hamburg",
+    "y": 1845,
+    "checked": true
+   },
+   {
+    "id": "hb",
+    "color": "#c8342f",
+    "poly": "Free City of Bremen",
+    "y": 1845,
+    "checked": true
+   },
+   {
+    "id": "ff",
+    "color": "#c8342f",
+    "poly": "Free City of Frankfurt",
+    "y": 1845,
+    "checked": true
+   },
+   {
+    "id": "hz",
+    "color": "#9e9d24",
+    "poly": "Principality of Hohenzollern-Sigmaringen",
+    "y": 1845,
+    "checked": true
+   },
+   {
+    "id": "ho",
+    "color": "#6a4fb0",
+    "poly": "Duchy of Holstein",
+    "y": 1850,
+    "checked": true
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "text": "Kingdoms, duchies, even four *free cities*.",
+   "say": "Kingdoms, duchies, even four free cities.",
+   "year": 1815,
+   "y": 1845,
+   "checked": true,
+   "cam": [
+    14.4,
+    50.9,
+    5.86,
+    800
+   ],
+   "fly": 1.0,
+   "props": [
+    {
+     "k": "flag",
+     "id": "v0",
+     "at": [
+      8.8,
+      53.08
+     ],
+     "on": "even",
+     "size": 66,
+     "color": "#c8342f"
+    },
+    {
+     "k": "flag",
+     "id": "v1",
+     "at": [
+      9.99,
+      53.55
+     ],
+     "on": "four",
+     "size": 66,
+     "color": "#c8342f"
+    },
+    {
+     "k": "flag",
+     "id": "v2",
+     "at": [
+      10.69,
+      53.87
+     ],
+     "on": "free",
+     "size": 66,
+     "color": "#c8342f"
+    },
+    {
+     "k": "flag",
+     "id": "v3",
+     "at": [
+      8.68,
+      50.11
+     ],
+     "on": "cities",
+     "size": 66,
+     "color": "#c8342f"
+    }
+   ]
+  },
+  {
+   "text": "1866: [Prussia] swallows its neighbours. *Austria* is thrown out.",
+   "say": "In 1866, Prussia swallows its neighbours. And Austria is thrown out.",
+   "mark": "#2f5d8c",
+   "year": 1866,
+   "y": 1865,
+   "checked": true,
+   "cam": [
+    14.4,
+    50.9,
+    5.86,
+    800
+   ],
+   "fly": 0.6,
+   "unwash": [
+    "pr",
+    "ha",
+    "hk",
+    "na",
+    "ff",
+    "hz",
+    "ho",
+    [
+     "at",
+     "thrown"
+    ]
+   ],
+   "washes": [
+    {
+     "id": "p2",
+     "color": "#2f5d8c",
+     "poly": [
+      "German Confederation",
+      "Kingdom of Hanover",
+      "Electorate of Hesse",
+      "Duchy of Nassau",
+      "Free City of Frankfurt"
+     ],
+     "y": 1865,
+     "checked": true,
+     "label": [
+      "KINGDOM OF\nPRUSSIA",
+      18.5,
+      53.25,
+      33
+     ],
+     "from": [
+      [
+       13.4,
+       52.52
+      ]
+     ],
+     "grow": 1.3,
+     "dt": 0.2,
+     "add": {
+      "poly": "Austrian Empire",
+      "in": [
+       [
+        8.5,
+        53.4
+       ],
+       [
+        11.3,
+        53.4
+       ],
+       [
+        11.3,
+        54.6
+       ],
+       [
+        8.5,
+        54.6
+       ]
+      ]
+     },
+     "ok": [
+      "Duchy of Mecklenburg",
+      "Free City of Lübeck",
+      "Duchy of Brunswick",
+      "Grand Duchy of Hesse",
+      "Duchy of Oldenburg",
+      "Free City of Bremen",
+      "Principality of Waldeck and Pyrmont",
+      "Principality of Lippe",
+      "Austrian Empire"
+     ]
+    }
+   ],
+   "guide": [
+    {
+     "at": [
+      13.4,
+      52.52
+     ],
+     "on": "Prussia",
+     "as": "kaiser",
+     "pose": "hip",
+     "look": [
+      -0.6,
+      0.1
+     ]
+    },
+    {
+     "on": "Austria",
+     "pose": "down",
+     "look": [
+      0.2,
+      0.9
+     ]
+    }
+   ],
+   "unprop": "all"
+  },
+  {
+   "text": "1867: the whole *north* signs up.",
+   "say": "Then, the whole north signs up.",
+   "year": 1867,
+   "y": 1865,
+   "checked": true,
+   "cam": [
+    14.4,
+    50.9,
+    5.86,
+    800
+   ],
+   "fly": 0.6,
+   "unwash": [
+    [
+     "p2",
+     "north"
+    ],
+    [
+     "sx",
+     "north"
+    ],
+    [
+     "me",
+     "north"
+    ],
+    [
+     "ol",
+     "north"
+    ],
+    [
+     "br",
+     "north"
+    ],
+    [
+     "sw",
+     "north"
+    ],
+    [
+     "sc",
+     "north"
+    ],
+    [
+     "sa",
+     "north"
+    ],
+    [
+     "re",
+     "north"
+    ],
+    [
+     "an",
+     "north"
+    ],
+    [
+     "su",
+     "north"
+    ],
+    [
+     "wa",
+     "north"
+    ],
+    [
+     "li",
+     "north"
+    ],
+    [
+     "lu",
+     "north"
+    ],
+    [
+     "hh",
+     "north"
+    ],
+    [
+     "hb",
+     "north"
+    ]
+   ],
+   "washes": [
+    {
+     "id": "n3",
+     "color": "#2f5d8c",
+     "poly": [
+      "German Confederation",
+      "Kingdom of Hanover",
+      "Electorate of Hesse",
+      "Duchy of Nassau",
+      "Free City of Frankfurt",
+      "Duchy of Mecklenburg",
+      "Duchy of Oldenburg",
+      "Duchy of Brunswick",
+      "Kingdom of Saxony",
+      "Grand Duchy of Saxe-Weimar-Eisenach",
+      "Saxe-Coburg and Gotha",
+      "Saxe-Altenburg",
+      "Principality of Reuss-Gera",
+      "Duchy of Anhalt",
+      "Schwarzburg-Rudolstadt",
+      "Principality of Waldeck and Pyrmont",
+      "Principality of Lippe",
+      "Free City of Lübeck",
+      "Free City of Hamburg",
+      "Free City of Bremen"
+     ],
+     "y": 1865,
+     "checked": true,
+     "label": [
+      "NORTH GERMAN\nCONFEDERATION",
+      18.75,
+      53.3,
+      29
+     ],
+     "grow": 0,
+     "add": {
+      "poly": "Austrian Empire",
+      "in": [
+       [
+        8.5,
+        53.4
+       ],
+       [
+        11.3,
+        53.4
+       ],
+       [
+        11.3,
+        54.6
+       ],
+       [
+        8.5,
+        54.6
+       ]
+      ]
+     },
+     "ok": [
+      "Duchy of Mecklenburg",
+      "Free City of Lübeck",
+      "Duchy of Brunswick",
+      "Grand Duchy of Hesse",
+      "Duchy of Oldenburg",
+      "Free City of Bremen",
+      "Principality of Waldeck and Pyrmont",
+      "Principality of Lippe",
+      "Austrian Empire"
+     ],
+     "on": "north"
+    }
+   ],
+   "guide": [
+    {
+     "on": "north",
+     "pose": "wow",
+     "look": [
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Four are left. *Who says yes last?*",
+   "say": "Four are left, in the south. Who says yes last?",
+   "year": 1870,
+   "y": 1865,
+   "checked": true,
+   "cam": [
+    14.4,
+    51.4,
+    6.13,
+    800
+   ],
+   "fly": 1.0,
+   "pins": [
+    [
+     "Hesse",
+     8.9,
+     50.62,
+     "dot",
+     {
+      "side": "l"
+     }
+    ],
+    [
+     "Baden",
+     8.45,
+     48.72,
+     "dot",
+     {
+      "side": "t"
+     }
+    ],
+    [
+     "Württemberg",
+     9.75,
+     48.0,
+     "dot",
+     {
+      "side": "b"
+     }
+    ]
+   ],
+   "count": {
+    "n": 3,
+    "at": [
+     15.2,
+     51.0
+    ],
+    "step": 0.66
+   },
+   "guide": [
+    {
+     "at": [
+      13.4,
+      52.52
+     ],
+     "on": 0.2,
+     "pose": "shrug",
+     "look": [
+      -0.3,
+      0.8
+     ]
+    }
+   ],
+   "drift": 0.06
+  },
+  {
+   "text": "Hesse. Baden. Württemberg.",
+   "say": "Hesse. Baden. Württemberg.",
+   "year": 1870,
+   "y": 1865,
+   "checked": true,
+   "cam": [
+    14.4,
+    51.4,
+    6.16,
+    800
+   ],
+   "fly": 0.3,
+   "drift": 0.03,
+   "gap": 0.5,
+   "unwash": [
+    [
+     "hd",
+     "Hesse"
+    ],
+    [
+     "bd",
+     "Baden"
+    ],
+    [
+     "wu",
+     "Württemberg"
+    ]
+   ],
+   "unpin": [
+    "Hesse",
+    "Baden",
+    "Württemberg"
+   ],
+   "washes": [
+    {
+     "id": "h5",
+     "color": "#2f5d8c",
+     "poly": "Grand Duchy of Hesse",
+     "on": "Hesse",
+     "grow": 0.45,
+     "y": 1865,
+     "checked": true,
+     "ok": [
+      "nobody"
+     ]
+    },
+    {
+     "id": "b5",
+     "color": "#2f5d8c",
+     "poly": "Grand Duchy of Baden",
+     "on": "Baden",
+     "grow": 0.45,
+     "y": 1865,
+     "checked": true,
+     "ok": [
+      "nobody"
+     ]
+    },
+    {
+     "id": "w5",
+     "color": "#2f5d8c",
+     "poly": "Kingdom of Württemberg",
+     "on": "Württemberg",
+     "grow": 0.45,
+     "y": 1865,
+     "checked": true,
+     "ok": [
+      "nobody"
+     ]
+    }
+   ],
+   "guide": [
+    {
+     "on": "Hesse",
+     "pose": "hip",
+     "look": [
+      -0.8,
+      0.8
+     ]
+    }
+   ]
+  },
+  {
+   "text": "18 January 1871: the *German Empire* is born.",
+   "say": "January, 1871. The German Empire is born.",
+   "year": 1871,
+   "y": 1865,
+   "checked": true,
+   "cam": [
+    14.4,
+    51.4,
+    6.13,
+    800
+   ],
+   "fly": 0.7,
+   "unwash": [
+    "n3",
+    "h5",
+    "b5",
+    "w5"
+   ],
+   "washes": [
+    {
+     "id": "e6",
+     "color": "#2f5d8c",
+     "poly": [
+      "German Confederation",
+      "Kingdom of Hanover",
+      "Electorate of Hesse",
+      "Duchy of Nassau",
+      "Free City of Frankfurt",
+      "Duchy of Mecklenburg",
+      "Duchy of Oldenburg",
+      "Duchy of Brunswick",
+      "Kingdom of Saxony",
+      "Grand Duchy of Saxe-Weimar-Eisenach",
+      "Saxe-Coburg and Gotha",
+      "Saxe-Altenburg",
+      "Principality of Reuss-Gera",
+      "Duchy of Anhalt",
+      "Schwarzburg-Rudolstadt",
+      "Principality of Waldeck and Pyrmont",
+      "Principality of Lippe",
+      "Free City of Lübeck",
+      "Free City of Hamburg",
+      "Free City of Bremen",
+      "Kingdom of Württemberg",
+      "Grand Duchy of Baden",
+      "Grand Duchy of Hesse"
+     ],
+     "add": {
+      "poly": "Austrian Empire",
+      "in": [
+       [
+        8.5,
+        53.4
+       ],
+       [
+        11.3,
+        53.4
+       ],
+       [
+        11.3,
+        54.6
+       ],
+       [
+        8.5,
+        54.6
+       ]
+      ]
+     },
+     "y": 1865,
+     "checked": true,
+     "label": [
+      "GERMAN EMPIRE",
+      18.55,
+      53.25,
+      33
+     ],
+     "grow": 0,
+     "dt": -0.45,
+     "ok": [
+      "Duchy of Mecklenburg",
+      "Free City of Lübeck",
+      "Duchy of Brunswick",
+      "Grand Duchy of Hesse",
+      "Duchy of Oldenburg",
+      "Free City of Bremen",
+      "Principality of Waldeck and Pyrmont",
+      "Principality of Lippe",
+      "Austrian Empire"
+     ]
+    }
+   ],
+   "props": [
+    {
+     "k": "crown",
+     "id": "cr",
+     "at": [
+      13.4,
+      55.62
+     ],
+     "on": "German",
+     "size": 104,
+     "color": "#e6b800"
+    }
+   ],
+   "guide": [
+    {
+     "at": [
+      13.4,
+      52.52
+     ],
+     "on": 0.1,
+     "pose": "rest"
+    },
+    {
+     "on": "Empire",
+     "pose": "wow",
+     "look": [
+      0,
+      -0.8
+     ]
+    }
+   ],
+   "drift": 0.06
+  },
+  {
+   "text": "And [Bavaria]? It says yes *three days later.*",
+   "say": "And Bavaria? It says yes, three days later!",
+   "mark": "#1f78ad",
+   "year": 1871,
+   "y": 1865,
+   "checked": true,
+   "reveal": 0.55,
+   "cam": [
+    14.4,
+    51.4,
+    6.17,
+    800
+   ],
+   "fly": 0.6,
+   "unprop": "all",
+   "props": [
+    {
+     "k": "palace",
+     "id": "neu",
+     "at": [
+      9.95,
+      47.72
+     ],
+     "on": "yes",
+     "size": 82,
+     "color": "#3aa0d8"
+    }
+   ],
+   "guide": [
+    {
+     "at": [
+      11.75,
+      48.35
+     ],
+     "on": "Bavaria",
+     "as": "king",
+     "pose": "rest",
+     "look": [
+      0,
+      0
+     ],
+     "size": 0.5
+    },
+    {
+     "on": "yes",
+     "pose": "wave"
+    }
+   ],
+   "drift": 0.05,
+   "unwash": [
+    "ba"
+   ],
+   "washes": [
+    {
+     "id": "b7",
+     "color": "#2aa3e0",
+     "poly": "Kingdom of Bavaria",
+     "y": 1845,
+     "checked": true,
+     "grow": 0,
+     "dt": -0.45,
+     "light": 0.62,
+     "ok": [
+      "nobody"
+     ]
+    }
+   ],
+   "big": {
+    "text": "BAVARIA",
+    "at": [
+     11.9,
+     46.45
+    ],
+    "on": "Bavaria",
+    "size": 112
+   }
+  }
+ ],
+ "end": {
+  "type": "follow",
+  "question": "Bavaria: German,\nor *Bavarian?*",
+  "say": "So, is Bavaria German, or Bavarian? One word.",
+  "sub": "Tomorrow’s city: Baghdad",
+  "cam": [
+   14.4,
+   51.4,
+   6.0,
+   930
+  ],
+  "y": 1865,
+  "unprop": "all",
+  "unpin": [],
+  "guide": [
+   {
+    "at": [
+     11.75,
+     48.35
+    ],
+    "on": 0.5,
+    "pose": "shrug",
+    "look": [
+     0,
+     0
+    ],
+    "size": 0.5
+   }
+  ],
+  "unbig": true
+ }
+}

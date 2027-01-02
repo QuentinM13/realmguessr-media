@@ -758,6 +758,65 @@
    "note": "ASK THE MAP dans le jeu (30,3 s, voix) : réponse à @thessaloniceus (TikTok, novembre : nos quiz se devinent « just by the names »). Son commentaire, cité mot pour mot, ouvre la vidéo avec son pseudo et une pastille à son initiale. Trois villes grecques, aucune réponse ne contient le nom de sa ville ; Thèbes → duché d’Athènes : le nom trompe. Pas de @ dans la légende : sur Instagram, ce pseudo est peut-être quelqu’un d’autre. Source pour Mistra (30 mai 1460) : en.wikipedia.org/wiki/Ottoman_conquest_of_the_Morea. Case IA à cocher sur les deux réseaux. Fiche : specs/play_harder_greece.json."
   },
   {
+   "file": "62_sat_germany_39_countries.mp4",
+   "url": "https://raw.githubusercontent.com/QuentinM13/realmguessr-media/main/v/62_sat_germany_39_countries.mp4",
+   "due": "2027-01-09T20:00:00+01:00",
+   "end": "follow",
+   "caption": "Germany was 39 countries. Which one joined last? Write your guess before the end. 👇\n\nIn 1815, the German Confederation had 39 members: kingdoms, duchies, and four free cities. In 1866, Prussia swallowed its neighbours. Then the map lost its colours, one by one.\n\nFollow for tomorrow’s city: Baghdad.\n\n#history #geography #maps #germany #deutschland\n\nThe answer: Bavaria. Its parliament voted on 21 January 1871, three days after the German Empire was proclaimed at Versailles. Austria, Luxembourg and Liechtenstein never joined.\n\nBorders: Cliopatria / Seshat (CC BY 4.0), simplified. For Austria, only its lands inside the Confederation are coloured.",
+   "tiktok": null,
+   "instagram": null,
+   "status": "todo",
+   "note": "Valeur sûre n° 2, samedi 9 janv., 20 h (29,7 s, voix A, l’épingle en kaiser puis en roi de Bavière) : ouvre la semaine allemande. « Le dernier debout » à l’envers : 26 États en 26 couleurs dès la première image, ils prennent la couleur de la Prusse un à un, et la Bavière reste seule ; le mot-réponse BAVARIA tombe en doré. Fin : « Bavaria: German, or Bavarian? » (« La Bavière : allemande, ou bavaroise ? »), un débat bon enfant, sans moquerie. Vise l’Allemagne et l’Autriche. Carte : États de 1845 (la base n’a pas le Hanovre en 1815) ; le Holstein à part ; l’Autriche limitée à ses terres de la Confédération, tracé à la main côté Tyrol et Carniole. À programmer TikTok ET Instagram, mention IA sur les deux (isAiGenerated: true). Sources : en.wikipedia.org/wiki/German_Confederation (39 États ; annexions de 1866 ; l’Autriche, le Luxembourg, le Limbourg et le Liechtenstein n’entrent pas dans l’Empire), en.wikipedia.org/wiki/November_Treaties (Wurtemberg, Bade et Hesse ratifient en décembre 1870, la Bavière le 21 janvier 1871), en.wikipedia.org/wiki/North_German_Confederation. Fiche : specs/germany_39.json."
+  },
+  {
+   "file": "63_one_city_baghdad_slide1-7.jpg",
+   "url": [
+    "https://raw.githubusercontent.com/QuentinM13/realmguessr-media/main/v/63_one_city_baghdad_slide1.jpg",
+    "https://raw.githubusercontent.com/QuentinM13/realmguessr-media/main/v/63_one_city_baghdad_slide2.jpg",
+    "https://raw.githubusercontent.com/QuentinM13/realmguessr-media/main/v/63_one_city_baghdad_slide3.jpg",
+    "https://raw.githubusercontent.com/QuentinM13/realmguessr-media/main/v/63_one_city_baghdad_slide4.jpg",
+    "https://raw.githubusercontent.com/QuentinM13/realmguessr-media/main/v/63_one_city_baghdad_slide5.jpg",
+    "https://raw.githubusercontent.com/QuentinM13/realmguessr-media/main/v/63_one_city_baghdad_slide6.jpg",
+    "https://raw.githubusercontent.com/QuentinM13/realmguessr-media/main/v/63_one_city_baghdad_slide7.jpg"
+   ],
+   "due": "2027-01-10T13:00:00+01:00",
+   "end": "game",
+   "caption": "Baghdad was born a circle. Swipe to see who held it next.\n\nIn 762, the caliph al-Mansur began a round city by the Tigris, with four gates and a palace in the middle. Five maps later, it is the capital of Iraq.\n\nWhich city should we map next? Comment one.\n\n1 city + 1 date = guess who ruled it → realmguessr.com\n\n#history #geography #maps #baghdad #بغداد\n\nBetween these maps, the city also passed to the Buyids, the Jalayirids, the Qara Qoyunlu and the Safavids.\n\nBorders: Cliopatria / Seshat (CC BY 4.0), simplified. Round city: approximate drawing.",
+   "tiktok": null,
+   "instagram": null,
+   "status": "todo",
+   "note": "Carrousel ONE CITY, MANY MAPS #3, dimanche 10 janv., 13 h, TikTok (1080×1920) ET Instagram (1080×1350), sans l’épingle, 7 diapos au lieu de 9 (les carrousels courts sont lus jusqu’au bout deux fois plus souvent, relevé du 30 déc.). Première image nouvelle : la ville ronde de 762 vue de tout près, avec ses remparts, ses quatre portes et le Tigre. Puis 795 (Abbassides ; pas 800 : la base donne déjà la Tunisie aux Aghlabides, et Haroun al-Rachid s’installe à Raqqa en 796), 1100, 1260, 1500, 1700, et l’Irak de 1932. Bords estompés côté désert et steppe. Rien sur les guerres récentes ni sur le sac de 1258 au-delà du fait. Pas de case IA (des images de cartes). Sources : en.wikipedia.org/wiki/Round_City_of_Baghdad (cercle d’environ 1 km de rayon, quatre portes, 762-766), wikiwand.com (Timeline of Baghdad : 1055, 1258, 1468, 1508, 1638, 1917), iranicaonline.org (Iraq iii). Fiche : specs/one_city_baghdad.json.",
+   "alt": [
+    "Cover: Baghdad was born a circle. The round city of 762 by the Tigris, with walls, four gates and a palace in the middle.",
+    "795, the Abbasid Caliphate: from Baghdad, Harun al-Rashid rules from Tunisia to the Indus.",
+    "1100, the Great Seljuk Empire: Turkic sultans hold the power, the caliph keeps his palace.",
+    "1260, the Mongol Empire: Hulagu Khan took the city in 1258; now it is a dot on a giant map.",
+    "1500, the Aq Qoyunlu, whose name means White Sheep.",
+    "1700, the Ottoman Empire: won back from the Safavids in 1638, kept until 1917.",
+    "1932, Iraq. Which city next? realmguessr.com"
+   ],
+   "url_instagram": [
+    "https://raw.githubusercontent.com/QuentinM13/realmguessr-media/main/v/63_one_city_baghdad_insta_slide1.jpg",
+    "https://raw.githubusercontent.com/QuentinM13/realmguessr-media/main/v/63_one_city_baghdad_insta_slide2.jpg",
+    "https://raw.githubusercontent.com/QuentinM13/realmguessr-media/main/v/63_one_city_baghdad_insta_slide3.jpg",
+    "https://raw.githubusercontent.com/QuentinM13/realmguessr-media/main/v/63_one_city_baghdad_insta_slide4.jpg",
+    "https://raw.githubusercontent.com/QuentinM13/realmguessr-media/main/v/63_one_city_baghdad_insta_slide5.jpg",
+    "https://raw.githubusercontent.com/QuentinM13/realmguessr-media/main/v/63_one_city_baghdad_insta_slide6.jpg",
+    "https://raw.githubusercontent.com/QuentinM13/realmguessr-media/main/v/63_one_city_baghdad_insta_slide7.jpg"
+   ]
+  },
+  {
+   "file": "64_sun_sunday_run_9.mp4",
+   "url": "https://raw.githubusercontent.com/QuentinM13/realmguessr-media/main/v/64_sun_sunday_run_9.mp4",
+   "due": "2027-01-10T20:00:00+01:00",
+   "end": "game",
+   "caption": "4 cities, 4 traps: it’s never who you think. How many did you get: 0, 1, 2, 3 or 4? 👇\n\nPlay free, in your browser → realmguessr.com\n\n#history #geography #maps #quiz #naples\n\nAnswers: 1. Naples 1700 → Spanish Empire. Austria took the city in 1707. 2. Tangier 1670 → Kingdom of England. It came with Catherine of Braganza, the Portuguese wife of Charles II. 3. Stralsund 1700 → Kingdom of Sweden, from 1648 to 1815. 4. Dunkirk 1661 → Kingdom of England. Charles II sold it to Louis XIV a year later.\n\nBorders: Cliopatria / Seshat (CC BY 4.0), simplified",
+   "tiktok": null,
+   "instagram": null,
+   "status": "todo",
+   "note": "JEU FILMÉ, SUNDAY RUN #9, dimanche 10 janv., 20 h (32,6 s, voix A). Reprend les trois questions de SUNDAY RUN #8 (jamais publié) et Dunkerque 1661. Première image : la carte de l’Europe en couleurs et « 4 cities. 4 traps. » (« 4 villes, 4 pièges »). La réponse n’est jamais celle qu’on attend ; l’Angleterre tombe deux fois. Fin « How many out of 4? », un chiffre. Vise l’Italie, le Royaume-Uni, la Suède. Vérifié : les quatre empires tiennent en entier dans l’image, aucune bonne réponse ne contient le nom de sa ville, « Papal States » écarté pour Naples (fief du pape). Pas de hashtag qui donne une réponse. Case IA à cocher sur les deux réseaux. Sources : les explications du jeu (data/jeu.json), wikiwand.com/en/Spanish_Succession_War (Naples prise par les Impériaux). Fiche : specs/play_sunday_run9.json."
+  },
+  {
    "file": "42b_whose_hero_1_marie_curie.mp4",
    "url": "https://raw.githubusercontent.com/QuentinM13/realmguessr-media/main/v/42b_whose_hero_1_marie_curie.mp4",
    "due": "2027-01-13T13:00:00+01:00",

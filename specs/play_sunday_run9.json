@@ -1,0 +1,86 @@
+{
+ "name": "sunday_run_9",
+ "title": "Sunday run #9",
+ "voice": {
+  "name": "af_heart",
+  "speed": 1.12
+ },
+ "questions": [
+  {
+   "id": "naples-1700",
+   "think": 2.4,
+   "choices": [
+    "Ottoman Empire",
+    "Spanish Empire",
+    "Republic of Venice",
+    "Republic of Genoa"
+   ],
+   "say": "Naples, 1700.",
+   "sayAfter": "Spain! It lost the city seven years later.",
+   "hold": 2.4
+  },
+  {
+   "id": "tanger-1670",
+   "think": 2.4,
+   "choices": [
+    "Alaouite Sultanate",
+    "Ottoman Empire",
+    "Kingdom of France",
+    "Kingdom of England"
+   ],
+   "say": "Tangier, 1670.",
+   "sayAfter": "England! It came with a Portuguese princess.",
+   "hold": 2.4
+  },
+  {
+   "id": "stralsund-1700",
+   "think": 2.4,
+   "choices": [
+    "Kingdom of Sweden",
+    "Kingdom of Prussia",
+    "Polish-Lithuanian Commonwealth",
+    "Dutch Republic"
+   ],
+   "say": "Stralsund, 1700.",
+   "sayAfter": "Sweden! For a hundred and sixty-seven years.",
+   "hold": 2.4
+  },
+  {
+   "id": "dunkerque-1661",
+   "think": 2.8,
+   "choices": [
+    "Kingdom of France",
+    "Spanish Netherlands",
+    "Kingdom of England",
+    "Dutch Republic"
+   ],
+   "say": "Last one. Dunkirk, 1661.",
+   "sayAfter": "England, again! The king sold it to France a year later.",
+   "hold": 2.9
+  }
+ ],
+ "end": {
+  "q": "How many\nout of 4?",
+  "sub": "0, 1, 2, 3 or 4",
+  "say": "How many did you get, out of four?",
+  "map": 1700,
+  "box": [
+   -13,
+   36,
+   25,
+   57
+  ]
+ },
+ "intro": {
+  "type": "title",
+  "title": "4 cities.\n4 traps.",
+  "say": "Four cities. Four traps.",
+  "map": 1700,
+  "box": [
+   -13,
+   36,
+   25,
+   57
+  ]
+ }
+}
