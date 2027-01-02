@@ -714,6 +714,17 @@
    "note": "CITY QUIZ #9 (28,8 s, voix), filmé dans le vrai jeu, sur le thème de l’article du vendredi 8. Nicosie 1900 remplacée par Corfou 1763 : pour Chypre, « Ottoman Empire » est aussi accepté par le jeu, il ne pouvait pas être une mauvaise réponse. Case IA à cocher sur les deux réseaux. Fiche : specs/play_city9_ottoman.json."
   },
   {
+   "file": "60_thu_vienna_1683.mp4",
+   "url": "https://raw.githubusercontent.com/QuentinM13/realmguessr-media/main/v/60_thu_vienna_1683.mp4",
+   "due": "2027-01-07T20:00:00+01:00",
+   "end": "follow",
+   "caption": "Who saved Vienna in 1683: Poland, or Austria? One word in the comments. 👇\n\nFor two months, the Ottoman army tunnelled under the walls, and the emperor had already left the city. Then, on 12 September, a relief army came down from the hills.\n\nFollow for tomorrow’s city: Belgrade.\n\n#history #geography #maps #poland #austria\n\nThe facts: John III Sobieski, King of Poland and Grand Duke of Lithuania, held the command. Most of the soldiers came from Austria and the German states (Bavaria, Saxony, Franconia, Swabia).\n\nBorders: Cliopatria / Seshat (CC BY 4.0), simplified. Walls, river and camp drawn by hand.",
+   "tiktok": null,
+   "instagram": null,
+   "status": "todo",
+   "note": "Récit du jeudi 7 janv., 20 h, avec la voix A et l’épingle (23,6 s). Décision 1 du bilan de fin d’année : la question en deux camps sur la première image (« Who saved Vienna? Poland, or Austria? »), le retournement dans les dernières secondes : un roi polonais commande, mais la plupart des soldats viennent d’Autriche et des États allemands. Un objet toutes les quatre secondes : tentes, mines, la couronne de l’empereur qui s’enfuit, la charge des hussards ailés (dessins nouveaux du moteur v6.3). Vise la Pologne, l’Autriche, l’Allemagne, la Turquie. On ne tranche pas, on n’écrit jamais « saved Europe », rien sur la religion. Carte de 1682 : celle de 1683 compte comme ottoman le terrain occupé jusqu’aux murs de Vienne. Le serpent caché passe à la 21e seconde dans la Baltique : ne jamais en parler. À programmer TikTok ET Instagram, mention IA sur les deux (isAiGenerated: true). Sources : en.wikipedia.org (Battle of Vienna ; Battle of Vienna order of battle : Sobieski commandant en chef), historynet.com/hallowed-ground-kahlenberg-vienna (30 000 Polonais, 20 000 Bavarois, Souabes et Franconiens, 9 000 Saxons, plus l’armée impériale), warfarehistorynetwork.com (18 000 Polonais sur 66 600 ; les mines ; les tentes en croissant au sud-ouest ; l’empereur à Passau), visitingvienna.com (siège dès le 14 juillet), wikiwand.com/en/Battle_of_Vienna (« the largest known cavalry charge in history »). Fiche : specs/vienna_1683.json."
+  },
+  {
    "file": "58_fri_flag_quiz_2.mp4",
    "url": "https://raw.githubusercontent.com/QuentinM13/realmguessr-media/main/v/58_fri_flag_quiz_2.mp4",
    "due": "2027-01-08T13:00:00+01:00",
@@ -723,6 +734,17 @@
    "instagram": null,
    "status": "todo",
    "note": "FLAG QUIZ #2 (31,2 s, voix), filmé dans le vrai jeu : « presque le même drapeau » (pris dans la réserve à la place de « One country, four flags » : plus intrigant, et la Russie a déjà sa vidéo mercredi). Monaco n’est pas proposé contre la Hesse (drapeau identique : la réponse serait vraie aussi), ni l’ordre de Malte contre la Savoie. La Crète fait le lien avec l’article ottoman du même jour. Case IA à cocher sur les deux réseaux. Fiche : specs/play_flags2.json."
+  },
+  {
+   "file": "61_fri_who_kept_belgrade.mp4",
+   "url": "https://raw.githubusercontent.com/QuentinM13/realmguessr-media/main/v/61_fri_who_kept_belgrade.mp4",
+   "due": "2027-01-08T20:00:00+01:00",
+   "end": "article",
+   "caption": "Who kept Belgrade: the Ottomans, or the Habsburgs? Write your guess before the end. 👇\n\nIn about 100 years, this fortress changed hands six times: 1688, 1690, 1717, 1739, 1789, 1791.\n\nHow to tell if a city was still Ottoman: realmguessr.com/articles/ottoman-retreat-1683-1923\n\n#history #geography #maps #belgrade #beograd\n\nThe answer: neither. In April 1867, the last Ottoman garrison handed over the keys to Prince Mihailo of Serbia. Serbian insurgents had already held the city from 1806 to 1813.\n\nBorders: Cliopatria / Seshat (CC BY 4.0), simplified. Walls and rivers drawn by hand.",
+   "tiktok": null,
+   "instagram": null,
+   "status": "todo",
+   "note": "Vidéo de l’article du vendredi 8 janv., 20 h, avec la voix A et l’épingle (24,2 s, fin article avec la vraie page). Remplace la roulette à sept maîtres, qui énumérait sans mystère. La question est sur la première image, la réponse (aucun des deux : la Serbie) tombe après un compte à rebours. À chaque date, la ville change de couleur, l’épingle de costume (turban, tricorne autrichien, nouveau) et un petit drapeau s’ajoute : les gens comptent avec nous. Explosions seulement aux vrais sièges (1688, 1690, 1717, 1789) ; 1739 et 1791 sont des traités. Vise la Serbie, l’Autriche, la Hongrie, la Turquie. Pas de #serbia dans la légende : il donnerait la réponse. Rien sur le Kosovo (hors de la carte de 1867). À programmer TikTok ET Instagram, mention IA sur les deux (isAiGenerated: true). Sources : beograd.rs/cms/view.php?id=201239 (site officiel de la ville : 1688, 1690, 1717, 1739, 1789, 1791, 1806, 1813, 1867), en.wikipedia.org/wiki/Keys_Handover_Memorial, data/content.json du site (l’article). Fiche : specs/belgrade_six_times.json ; la photo de la page (~/rg/phone_ottoman.png) se refait avec le serveur d’essai du site et une date avancée au 8 janvier (brief, Production)."
   },
   {
    "file": "59_sat_harder_greece.mp4",
